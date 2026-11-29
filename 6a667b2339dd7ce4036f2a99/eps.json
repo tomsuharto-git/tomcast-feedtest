@@ -541,5 +541,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261128-art1.png",
     "show": "culture",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261128.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261129",
+    "title": "Work: Sun Nov 29. Coke Ditches AI, Creator Agency Boom, Kalshi vs Polymarket, Coinbase Sets the Bar, Not Oxbridge Planners",
+    "description": "Work (Bea and Jack): Coke Ditches AI, Creator Agency Boom, Kalshi vs Polymarket, Coinbase Sets the Bar and Not Oxbridge Planners.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129.mp3",
+    "audio_bytes": 14253810,
+    "duration_s": 1188,
+    "published_utc": "2026-11-29T09:39:11.703622Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129.episode.json"
   }
 ]

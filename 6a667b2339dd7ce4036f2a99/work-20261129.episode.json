@@ -1,0 +1,916 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261129",
+ "show": "work",
+ "title": "Coca-Cola drops AI for its holiday ad and goes back to live action",
+ "date": "2026-11-29",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129-art1.png",
+ "duration_s": 1188,
+ "published_utc": "2026-11-29T09:39:11.703622Z",
+ "hosts": [
+  "bea",
+  "jack"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "coke-drops-ai",
+   "tag": "Coke Ditches AI",
+   "headline": "Coca-Cola drops AI for its holiday ad and goes back to live action",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "creator-agency-deals",
+   "tag": "Creator Agency Boom",
+   "headline": "Creator agencies are 2026's hottest acquisition target",
+   "start_s": 330.004
+  },
+  {
+   "n": 3,
+   "story_id": "kalshi-rivalry-week",
+   "tag": "Kalshi vs Polymarket",
+   "headline": "Kalshi casts Danny McBride and outbids Polymarket on rivalry-week promo codes",
+   "start_s": 498.97
+  },
+  {
+   "n": 4,
+   "story_id": "coinbase-earned-engine",
+   "tag": "Coinbase Sets the Bar",
+   "headline": "Coinbase handles AI-cryptography rumours, and its CEO calls $400K Bitcoin",
+   "start_s": 733.419
+  },
+  {
+   "n": 5,
+   "story_id": "lightning",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 917.265
+  },
+  {
+   "n": 6,
+   "story_id": "planner-edition",
+   "tag": "Not Oxbridge Planners",
+   "headline": "Rob Campbell: different like everyone else, planner edition",
+   "start_s": 991.868
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Jack! Hi. Before anything else. You made me promise to text you when I got to my mom's in Fresno. Did I, or did I not, text you?",
+   "start_s": 8.995,
+   "end_s": 18.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "You texted. Nine-forty in the morning. One word. \"Here.\"",
+   "start_s": 18.195,
+   "end_s": 22.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That's a complete sentence! The subject is implied!",
+   "start_s": 22.275,
+   "end_s": 25.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I spent three hours picturing you in a ditch with a pie in your lap. Then: \"Here.\"",
+   "start_s": 25.435,
+   "end_s": 30.995,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "The pie survived. Store-bought, crust intact, and my mom very kindly pretended not to notice. What about you? Please tell me you saw a human being.",
+   "start_s": 30.995,
+   "end_s": 41.715,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I saw humans. Mine's not interesting. Did your mom ask the question?",
+   "start_s": 41.715,
+   "end_s": 45.635,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "You always do that.",
+   "start_s": 45.635,
+   "end_s": 47.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Do what?",
+   "start_s": 47.155,
+   "end_s": 47.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Skip yourself. Fine. Yes. Before my coat was off. \"Are you still doing the computer thing?\" But this year I was ready. I practiced in the car! \"I help companies make ads, and I build the tools they make them with.\" Clean. Short. I was so proud. Twenty minutes later I hear her in the kitchen telling my aunt, \"She fixes the computers for the commercials.\"",
+   "start_s": 47.875,
+   "end_s": 72.115,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Ha! You know what, I'd take that. She repeated it to somebody. That's all a sentence has to do.",
+   "start_s": 72.115,
+   "end_s": 77.715,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "That's the most strategist thing you've ever said to me. And it's weirdly perfect for Coke.",
+   "start_s": 77.715,
+   "end_s": 83.315,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "I saw the Coke headline and didn't read past it. Fill me in.",
+   "start_s": 83.315,
+   "end_s": 86.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "So for two years Coke made its big holiday ads with generative AI. In 2024 they remade \"Holidays Are Coming,\" the old red-trucks spot from the nineties, with AI. Last year, again. Both years the internet tore into them. Headlines calling it soulless, calling it slop. This year the spot's called \"Enjoy Joy.\" Real actors. Friends and family playing football, somebody deep-frying a turkey, a big dinner. It ends on the word \"Enjoy\" in their new tall serif type. No generative AI anywhere in it.",
+   "start_s": 86.595,
+   "end_s": 121.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So what I actually want to know. Did the AI ads cost them a single can? Or just a couple of bad weeks online?",
+   "start_s": 121.875,
+   "end_s": 128.995,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Nobody's shown a hole in sales. One of their creative people called last year's one of their top-tested ads ever. Revenue was up seven percent last quarter. And their official line is that this doesn't signal a broader shift.",
+   "start_s": 128.958,
+   "end_s": 142.478,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Then I think the reason is boring, and boring is right. Holiday is the one thing people already carry around in their heads about Coke. The trucks, Santa, the song. That memory is worth more than anything else they own. Two Decembers running, people talked about how the ad got made. And when people argue about how it was made, the drink is standing in the back holding everybody's coats. So you take the method out of the conversation and put your own type on screen at the end.",
+   "start_s": 142.478,
+   "end_s": 170.798,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "I agree with every word of that. I'm saying it out loud so you can enjoy it.",
+   "start_s": 170.798,
+   "end_s": 175.278,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "I'm enjoying it a lot.",
+   "start_s": 175.278,
+   "end_s": 178.158,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "Good. Now my half. The AI look is a tell now. That smooth, kind of melty glow? Your brain files it under cheap before the story even starts. Apple, Levi's, Prada, they all went out of their way this year to make ads that look handmade, basically to prove no machine touched them. Cousins in a backyard is the hot signal in 2026, because somebody had to actually show up.",
+   "start_s": 178.158,
+   "end_s": 205.198,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Okay, but here's my question. Somebody can roll their eyes at an ad and still grab the Coke at the gas station. What worries me more is memory. If holiday is Coke's best memory, an ad that people file under cheap is a bad tenant in your best real estate. And still, my bet, just a hunch: AI's back in next Christmas. Somewhere you can't see it.",
+   "start_s": 205.198,
+   "end_s": 227.918,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "So your memory study and my poll point the same way. I hate when that happens. Which gets uncomfortable, Tom. Your agency's own story names \"AI slop making forgettable content faster\" as one of the enemies. Same month, you've got Claude writing prompts and driving Firefly, Adobe's image and video generator, and you're planning an AI training for the whole agency in December. I love both! I fall for every demo. And then there's the Adobe Super Bowl idea. Creator plus Firefly equals a what-if about the game.",
+   "start_s": 227.881,
+   "end_s": 262.441,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "So where's the line? AI in the process, fine, nobody boos a pipeline they never see. But those what-ifs put the AI right on screen.",
+   "start_s": 262.441,
+   "end_s": 271.721,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "Ugh. Yeah. My first try was a neat rule about process versus screen, and the Adobe idea breaks it in about four seconds. Maybe it's whether you can see a person's point of view driving the thing? I don't know. It doesn't fit in one breath yet.",
+   "start_s": 271.721,
+   "end_s": 287.721,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "I think you've got two rules tangled. One's about where the tool sits. The other's about what the viewer believes. Coke's AI ads had plenty of people behind them. They still looked like a machine made them. So the viewer decides, and you can't control the viewer. What you can control is the credit. Whose name is on it. Whose idea it was. Who's holding it up to the camera.",
+   "start_s": 287.721,
+   "end_s": 311.161,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "bea",
+   "text": "Huh. The credit is something you can actually design. Okay. I'll take that.",
+   "start_s": 311.161,
+   "end_s": 316.601,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "And it's on a clock, because the first hard question from any reporter is going to be about AI. So, Tom: can you say where your agency's line sits, and whose name goes on the work, in one sentence?",
+   "start_s": 316.601,
+   "end_s": 329.241,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Everybody. Private equity firms. Serial buyers doing deal after deal. Publicis, one of the big holding companies. And the targets keep widening. Podcast agencies. B2B creator shops. TikTok Shop specialists.",
+   "start_s": 330.004,
+   "end_s": 345.204,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "bea",
+   "text": "TikTok Shop's where you buy the thing right inside the video?",
+   "start_s": 345.204,
+   "end_s": 348.324,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "That's it. The joke going around is: want to sell your agency? Start a creator firm.",
+   "start_s": 348.324,
+   "end_s": 353.444,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Okay, money question, since money's your side of the table. Are they paying for something real? Or for the sticker on the box?",
+   "start_s": 353.444,
+   "end_s": 361.124,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Honestly, I don't know. Nobody's said what they paid against profits, just rough deal sizes. My hunch is a lot of it is the label. When money chases a category, being in the right bucket at the right time does half the work. What's your read? You know more of these people than I do.",
+   "start_s": 361.124,
+   "end_s": 378.404,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "bea",
+   "text": "I think it's a bubble. A little one. Because what a buyer gets is a roster of people who can leave. Creators aren't employees. The good ones walk the minute a deal feels off. But the skill under the label is real. Creators know the room. They know what their people find cringe before the brand does. Culture gets made there now, and that part doesn't pop.",
+   "start_s": 378.404,
+   "end_s": 402.644,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Okay, so defend that. If it's a bubble, why would you tell Tom to go anywhere near it?",
+   "start_s": 402.644,
+   "end_s": 408.084,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Because I'd want the skill and run from the label. Picture that Ad Age interview. If the first big word out of your agency is \"creators,\" you're standing next to a whole crowd of shops that got bought this year saying the exact same word. Wallpaper. So the skill shows up in how the work gets made, and nobody turns it into a division with a logo.",
+   "start_s": 408.084,
+   "end_s": 430.804,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Maybe. And here's the money side. \"We're great with creators\" is a story holding companies understand instantly, especially when new business is thin. Tom, you know better than I do whether that pressure is real for your agency. That's the temptation. But I'd test it before anybody brags. Look at Gates. The direction there is to launch through parent creators and take over parenting channels instead of buying big TV. Lovely. Do those creators reach new parents who don't already follow them? Or the same twelve thousand moms who already agree? Show me reach and I'll happily lose this one.",
+   "start_s": 430.767,
+   "end_s": 467.487,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "bea",
+   "text": "That's the one I'd hate to get asked in a pitch, because I can't answer it from here. And Gates is still a plan they're talking through. There aren't numbers to test yet.",
+   "start_s": 467.487,
+   "end_s": 476.847,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Then the thing worth knowing before any interview is what your agency owns when the creator's in the middle of the work. Because that's the only part a buyer, or a reporter, can't get somewhere else.",
+   "start_s": 476.847,
+   "end_s": 487.967,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "bea",
+   "text": "For Adobe, I know my answer. Somebody picks which what-ifs make the cut. If that's your team's taste, that's the story. A list of names, anybody can buy.",
+   "start_s": 487.967,
+   "end_s": 498.207,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Did anybody at your table get into it over a game this week?",
+   "start_s": 498.97,
+   "end_s": 502.25,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "There's always one guy. Why?",
+   "start_s": 502.25,
+   "end_s": 504.89,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Because Kalshi made an ad about that exact guy. Kalshi's a prediction market. You buy a yes or a no on whether something happens, a game, an election, and the price works as the odds. Same business as Polymarket, Tom's client. The ad's a minute long. Danny McBride, the comedy actor who's built a whole career on loud, confident idiots, plays the insufferable uncle at Thanksgiving. His niece checks every claim he makes against the Kalshi odds on her phone. The product is the punchline! Nobody has to explain what a prediction market is.",
+   "start_s": 504.89,
+   "end_s": 538.89,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Who made it?",
+   "start_s": 538.89,
+   "end_s": 539.69,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "McBride wrote it himself. Kalshi did it in-house with an agency called Es Muy Good. Which has four people.",
+   "start_s": 539.69,
+   "end_s": 546.81,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Four?",
+   "start_s": 546.81,
+   "end_s": 547.53,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Four! I want to frame that and hang it over my desk.",
+   "start_s": 547.53,
+   "end_s": 550.97,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "So that's the fame half. I saw the other half by accident. Over rivalry weekend, the local sports sites were wall-to-wall promo codes. Kalshi offering a fifty-five dollar bonus, Polymarket twenty-five. On the Iron Bowl, that's Alabama against Auburn, the big in-state grudge game. On Washington-Oregon. Louisville-Kentucky. Even Premier League soccer. And I've become an Oregon guy this fall, don't ask, so I'm reading the Oregon paper's site, and there's a Polymarket code that's literally just OREGON.",
+   "start_s": 550.97,
+   "end_s": 581.663,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "That's like a stranger at the park using your dog's name.",
+   "start_s": 581.663,
+   "end_s": 585.21,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "It felt a lot like that. But look at what Kalshi bought. Fame on TV, so you think of them when the game's on. And the bigger offer in every slot where somebody's already deciding. Being thought of, and being easy to buy. That's most of what makes a brand grow, and they're paying for both in the same week. The moment people reach for this whole category is \"the game is on.\" Kalshi's trying to own that moment from both ends.",
+   "start_s": 585.21,
+   "end_s": 610.81,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Does fifty-five versus twenty-five really move people, though?",
+   "start_s": 610.773,
+   "end_s": 614.933,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Okay, now I'll argue against myself. Promo codes are the weakest kind of advertising. You're renting people who'd take the same deal from whoever pays more. A lot of folks grab the bonus and disappear the day it's spent. Some of that money's just a bill.",
+   "start_s": 614.933,
+   "end_s": 629.893,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Then why worry? If it's a leaky bucket, getting outbid matters less than it looks. The uncle's the part that lasts.",
+   "start_s": 629.893,
+   "end_s": 637.093,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Because the game page is where a lot of people meet the whole category for the first time. And fifty-five against twenty-five is a number anybody reads in half a second. The gap's real, even if half the people it buys leave.",
+   "start_s": 637.093,
+   "end_s": 649.733,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Okay, so Tom's work. Polymarket is his client, and I only know it from his brief, so Tom, tell me where Check Poly fits. But my gut says Kalshi going big and goofy makes a smart, surprising placement more valuable. Goofy uncle is taken. If Polymarket goes goofy too, it's the second uncle at the table, and nobody remembers the second uncle. And speed is the weapon. A small team could have something that reacts to the game ready in a weekend.",
+   "start_s": 649.733,
+   "end_s": 679.813,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "jack",
+   "text": "I'm mostly with you. But sharper and smaller than what? \"The game is on\" is the biggest room in sports. A clever placement gets noticed, and then the guy goes and signs up with whoever's paying fifty-five.",
+   "start_s": 679.813,
+   "end_s": 692.213,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 16,
+   "speaker": "bea",
+   "text": "And does Polymarket even want the dinner-table crowd? Or a sharper, smaller one? I'd pick sharper. I just wouldn't try to also win the uncle crowd on twenty-five bucks.",
+   "start_s": 692.213,
+   "end_s": 702.693,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 17,
+   "speaker": "jack",
+   "text": "I keep landing on the same split. On game day, is Check Poly there to get people to open the app, or just to remember the name? Those are two different budgets, and I honestly can't tell which one Polymarket thinks it has. And there's a bigger cloud over all of it. A local paper ran an op-ed this week defending prediction markets. People still feel they need defending. The funnier and bigger the ads get, the more people ask whether this stuff should exist at all, and that question follows everybody in the category.",
+   "start_s": 702.656,
+   "end_s": 732.656,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Speaking of things that need defending. Jack, you read the money pages. What happened with Coinbase? I saw \"AI breaks cryptography\" and closed the tab out of self-preservation.",
+   "start_s": 733.419,
+   "end_s": 744.699,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Coinbase, the big crypto exchange. Over the weekend a rumor went around that AI had found a fast way to crack RSA. That's the math that locks up a lot of the internet. Coinbase didn't wait for Monday. They put out a calm blog post: we don't think this is a real threat right now, and here's how we protect your money. When you're holding that much of other people's money, calm is the job. And it turns out Bitcoin uses a different kind of math, so the rumored trick wouldn't reach it directly anyway.",
+   "start_s": 744.699,
+   "end_s": 774.219,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That's fast. I'm the last person to make fun of a shrinking prediction. Mine shrink in public every week. But this is what an earned engine looks like to me. The stuff that gets you in the news without buying the space. Coinbase has two muscles. One answers the scary thing fast. The other throws a number into the world that people argue about. Both warm, same weekend. Most brands have neither.",
+   "start_s": 774.219,
+   "end_s": 799.459,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "jack",
+   "text": "So who read the calm post? Mostly people who already keep money at Coinbase, and they were staying anyway. Does Coinbase get any credit with somebody new, or does the whole category just get \"crypto's fine\"?",
+   "start_s": 799.459,
+   "end_s": 811.579,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. Okay. I think the post builds Coinbase. Somebody's scared at midnight. They search. The calm answer on top has Coinbase's name and Coinbase's voice. That's a name getting glued to a feeling. The four-hundred-K line, though, builds Bitcoin. Any holder can repeat it at a party without saying Coinbase once.",
+   "start_s": 811.579,
+   "end_s": 835.819,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I'll buy that split. Which matters for Tom, because his agency runs the campaign for XRP, Ripple's crypto token. Big two-day workshop with the client Wednesday and Thursday in San Francisco, regroup tomorrow. The client picked Coinbase as the ceiling, the best case XRP gets measured against. And the uncomfortable point sitting in the deck is that XRP may not have much of an earned engine next to Coinbase and Solana, another big crypto network. My instinct was to show that as a gap. XRP here, Coinbase up there. Done.",
+   "start_s": 835.782,
+   "end_s": 868.582,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "bea",
+   "text": "See, I'd treat it as a habit to build. What Coinbase showed this weekend is a reflex. Who answers first, how fast, in what voice. You can't put a reflex on a chart and admire it. It belongs in the part of the room where the client decides what it's going to do next year, so somebody walks out owning it.",
+   "start_s": 868.582,
+   "end_s": 887.062,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. A gap makes people nod. A habit makes somebody responsible. You win that one. The reach problem doesn't go away, though. A fast answer only helps if it gets past people who already follow crypto.",
+   "start_s": 887.062,
+   "end_s": 901.462,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "bea",
+   "text": "And the lawyers already flagged anything that ties XRP's future to a reason to invest. So the four-hundred-K kind of line is exactly what XRP can't say. Borrow Coinbase for the speed. Leave the price talk in Austin.",
+   "start_s": 901.462,
+   "end_s": 916.102,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Lightning round! Unilever has cut about ninety-two percent of what it spends on Channel 4, one of the big British TV networks. Its UK TV spend overall is down by more than half.",
+   "start_s": 917.265,
+   "end_s": 929.265,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "jack",
+   "text": "When the biggest advertiser in the room walks out, every other buyer at that network starts asking for a discount on Monday.",
+   "start_s": 929.265,
+   "end_s": 936.185,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Anthropic, the company behind Claude, is putting real money into its brand. The argument is that AI companies need more than better models.",
+   "start_s": 936.185,
+   "end_s": 945.025,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Tom, the tool you live in all day is now a brand client like anybody else.",
+   "start_s": 945.025,
+   "end_s": 949.905,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Garage Beer is the light beer from football brothers Travis and Jason Kelce. Okay, picture this: a simple light beer with two famous faces on every shelf.",
+   "start_s": 949.905,
+   "end_s": 960.385,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Simple beer, famous faces, on every shelf. Rough week to be in the hard seltzer aisle. That's a tight money climate to be planning a Gates campaign in. Tom, what does the scope and rollout document need to say?",
+   "start_s": 960.385,
+   "end_s": 973.985,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "bea",
+   "text": "And Bill Gates is warning that open-source AI can now break the software running hospitals, banks and power grids.",
+   "start_s": 973.985,
+   "end_s": 981.105,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "jack",
+   "text": "And Gates getting louder on scary AI makes the question of how visible he should be in that campaign harder. Tom, has anyone on the client side said where they land on that?",
+   "start_s": 981.105,
+   "end_s": 991.105,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Last one's about Tom's actual job. Who's Rob Campbell?",
+   "start_s": 991.868,
+   "end_s": 995.948,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "jack",
+   "text": "He runs strategy at Colenso BBDO, a big agency in New Zealand. Before that, Wieden+Kennedy in Asia, the Portland shop famous for Nike, and R/GA in Europe, the digital-heavy agency. He writes a funny blog, and this week it's about the planner stereotype. Bald, English, glasses, went to Oxford or Cambridge, lives in London, over-thinks everything from frameworks to sandwich fillings.",
+   "start_s": 995.948,
+   "end_s": 1021.468,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "bea",
+   "text": "I've worked with that man. Several of him.",
+   "start_s": 1021.468,
+   "end_s": 1025.148,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "jack",
+   "text": "And his team has almost none of it. No Oxford, no Cambridge, nobody in London, one English person, which is him, and he's half Italian. Their only cliché, apparently, is everybody dresses in brown and blue.",
+   "start_s": 1025.148,
+   "end_s": 1038.508,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Ha. Okay, so what's under the joke?",
+   "start_s": 1038.508,
+   "end_s": 1041.708,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Who sits in the strategy room decides what the agency even notices. If nobody in there has ever been in a Raiders group chat in Sydney, that fan never shows up as a signal, and nobody even feels the gap.",
+   "start_s": 1041.708,
+   "end_s": 1053.708,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Wait, that's my argument! I had it all ready! Okay. Every brief should ask who actually lives in this world. The XRP subcultures. Adobe's creator worlds. Raiders fans in Australia, Mexico, the UAE. They've all got their own jokes, their own idea of what's cringe. Skip that and you get the generic answer, and AI will hand you the generic answer faster than anybody.",
+   "start_s": 1053.708,
+   "end_s": 1080.348,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Sure, but seven views with no shared idea of what counts as proof is seven vibes in a nicer room. And who wins that room? Usually the most senior person. In Tom's room, that's Tom. So agree what counts as evidence before you start. Range tells you where to look. Evidence tells you whether what you found is real.",
+   "start_s": 1080.348,
+   "end_s": 1101.068,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "bea",
+   "text": "I'll give you that. But the order matters. Evidence gathered by one kind of person tends to prove what that kind of person already thought. So the question comes first, then you count.",
+   "start_s": 1101.031,
+   "end_s": 1112.871,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 9,
+   "speaker": "jack",
+   "text": "That's fair. There was a kid once, a young athlete every brand wanted. I talked a client out of signing him. Too raw, too risky. He became a star, and somebody else built ten years on him. Everyone at that table looked like me. Nobody in there knew where that kid came from or who was already watching him.",
+   "start_s": 1112.871,
+   "end_s": 1132.791,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 10,
+   "speaker": "bea",
+   "text": "You still think about it.",
+   "start_s": 1132.791,
+   "end_s": 1134.231,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Every time I hear myself say I know how something ends. So, the small version. Your agency's been talking about a standard fifteen-to-thirty-minute kickoff for every brief, because briefs keep showing up half-finished in chat. Make one question required in it: whose view of this culture is missing?",
+   "start_s": 1134.231,
+   "end_s": 1154.311,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 12,
+   "speaker": "bea",
+   "text": "And if the answer is a real person, go get them, even for a twenty-minute call. Cheapest thing you'll ship all month.",
+   "start_s": 1154.311,
+   "end_s": 1161.271,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So, for your week, Tom. Decide whose name goes on the AI work. And in the Raiders and XRP rooms, ask who's missing before you decide what counts as proof.",
+   "start_s": 1161.271,
+   "end_s": 1171.511,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 14,
+   "speaker": "bea",
+   "text": "And I'm going to go practice my job sentence on my mom again. Bye, Tom!",
+   "start_s": 1171.511,
+   "end_s": 1176.071,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Good luck with the aunt. See you next time, Tom.",
+   "start_s": 1176.071,
+   "end_s": 1178.551,
+   "chapter": 6
+  }
+ ],
+ "cost": {
+  "real_usd": 1.4586,
+  "api_usd": 12.4416,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 86599,
+    "cache_write": 294666,
+    "api_usd": 4.0939,
+    "cache_read": 22842,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 135,
+    "input_tokens": 294,
+    "output_tokens": 150985,
+    "cache_read": 1044819,
+    "cache_write": 1155711,
+    "api_usd": 6.2378,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 306334,
+    "output_tokens": 22543,
+    "api_usd": 0.1919,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 13,
+    "chars": 18232,
+    "real_usd": 1.4586,
+    "api_usd": 1.4586
+   },
+   {
+    "kind": "background",
+    "calls": 5,
+    "real_usd": 0.0,
+    "api_usd": 0.4594,
+    "since": "2026-11-25T09:40:51Z",
+    "until": "2026-11-29T09:39:11Z"
+   }
+  ]
+ }
+}
