@@ -565,5 +565,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261130-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261130.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261130",
+    "title": "Builder: Mon Nov 30. OpenAI Dots vs nod, Mods + Repair Shop, Artifacts as apps, Claude sabotage claims, Riemann + \u03c9 = 9/4, Gemini 4 Neon, Jensen is back",
+    "description": "Builder (Christina and Bea): OpenAI Dots vs nod, Mods + Repair Shop, Artifacts as apps, Claude sabotage claims, Riemann + \u03c9 = 9/4, Gemini 4 Neon and Jensen is back.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261130.mp3",
+    "audio_bytes": 13444432,
+    "duration_s": 1120,
+    "published_utc": "2026-11-30T09:33:32.304996Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261130-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261130.episode.json"
   }
 ]
