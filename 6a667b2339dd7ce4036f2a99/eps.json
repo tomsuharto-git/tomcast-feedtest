@@ -553,5 +553,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261129.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261130",
+    "title": "Sports: Mon Nov 30. Ja's Return, Ugly Win, Deni Hurt, Depth Test, Trey Murphy Trade Price, Lightning round",
+    "description": "Sports (Mikey and Jack): Ja's Return, Ugly Win, Deni Hurt, Depth Test, Trey Murphy Trade Price and Lightning round.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261130.mp3",
+    "audio_bytes": 7683492,
+    "duration_s": 640,
+    "published_utc": "2026-11-30T09:26:10.299336Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261130-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261130.episode.json"
   }
 ]
