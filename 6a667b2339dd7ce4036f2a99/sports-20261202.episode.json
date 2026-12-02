@@ -1,0 +1,552 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261202",
+ "show": "sports",
+ "title": "Wolves bully Portland on the offensive glass, and the backup bigs can't hold",
+ "date": "2026-12-02",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202-art1.png",
+ "duration_s": 560,
+ "published_utc": "2026-12-02T09:21:12.755685Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "glass_and_big_depth",
+   "tag": "Wolves Own The Glass",
+   "headline": "Wolves bully Portland on the offensive glass, and the backup bigs can't hold",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "threes_without_dame",
+   "tag": "8-for-38 from three",
+   "headline": "8-for-38 from three: Camara was the only one who shot",
+   "start_s": 224.304
+  },
+  {
+   "n": 3,
+   "story_id": "wolves_without_ant",
+   "tag": "Short-handed Wolves keep",
+   "headline": "Short-handed Wolves keep winning: Kuminga, Bones and a bench that wins minutes",
+   "start_s": 376.55
+  },
+  {
+   "n": 4,
+   "story_id": "next_up",
+   "tag": "Lightning",
+   "headline": "Lightning: what's next",
+   "start_s": 488.476
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. You sound like a guy who watched an eleven o'clock tip from New York.",
+   "start_s": 10.175,
+   "end_s": 14.255,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Eight your time, eleven mine. Final buzzer around one-thirty. I had cereal at halftime. Standing over the sink.",
+   "start_s": 14.255,
+   "end_s": 21.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Over the sink. That might be the saddest thing you've ever said on this show.",
+   "start_s": 21.215,
+   "end_s": 26.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "It's efficient! No chair to push back in. And it was the plain bran stuff, the box with the fiber number printed huge on the front. So really it was a health decision.",
+   "start_s": 26.175,
+   "end_s": 35.695,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Hold on. You pick your cereal by the fiber number now? Since when?",
+   "start_s": 35.695,
+   "end_s": 39.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I'm in my fiber-number years, Mikey. Let me have them. How'd you watch it?",
+   "start_s": 39.855,
+   "end_s": 44.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Couch. Alone. Yelling. And I've been staring at my phone since I woke up, because my dad hasn't sent the text yet. One word after every loss, that's his whole postgame show. Worst one I ever got was just 'Why.' With a period. No question mark. I didn't sleep that night. This one I already know. 'Boxout.'",
+   "start_s": 44.175,
+   "end_s": 64.335,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I'll take the other side of that. 'Threes.'",
+   "start_s": 64.335,
+   "end_s": 66.735,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Ha. Okay. Loser buys next time you're at the bar.",
+   "start_s": 66.735,
+   "end_s": 69.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Deal. But your dad's got a case. Twenty-one offensive boards for them, thirteen for us. And that rookie big of theirs, Beringer, four-for-four with three blocks in eighteen minutes. So was it effort? Because that's the easy read, they wanted it more. And Nori came out after and said flat no. He disagrees it was effort, and he hopes it was an anomaly.",
+   "start_s": 69.855,
+   "end_s": 91.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "On effort I'm with Nori all the way. Clingan had seventeen and thirteen in thirty-five minutes, and he was hunting every miss. Nobody quit. You could see the legs go late. But anomaly? That's where I get off. That looked like a team that found something that works on us, and I'm not going to call it a weird night just to feel better. And honestly Beringer is the guy I'd be gushing about if he were ours. Skinny kid, nothing for a highlight, just in the right spot every time, and every time he was, they got another trip.",
+   "start_s": 91.818,
+   "end_s": 120.858,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "And then put him next to our guy. Potter, oh-for-three, minus sixteen in twelve minutes. Their backup big helped them win and ours didn't. That's the whole bench gap in one comparison.",
+   "start_s": 120.858,
+   "end_s": 133.338,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Yeah. The fourth-quarter Potter stretch is where it got away, I'll own that. But I'm not ready to draw the depth chart up like a crime scene. Carlson played nine minutes and was plus six. And we won the paint, sixty to fifty. A team with no backup five doesn't win the paint.",
+   "start_s": 133.338,
+   "end_s": 148.938,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Okay, then explain Clingan. Minus thirteen on a seventeen-and-thirteen night. So they were winning his minutes too. How many of those twenty-one came with him out there? Because if the boxouts broke with your starter on the floor, a better backup doesn't fix it.",
+   "start_s": 148.938,
+   "end_s": 163.978,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Hm. That's fair. I don't have that split. My guess is the guards. Gobert's leaning on Clingan all night, so somebody smaller has to come down and put a body on Lyles, and on tired legs nobody did. So, fine, partly a whole-team thing. But the backup spot is still real. And here's me being loyal and probably wrong: when Yang's healthy, give our kid a look. Everybody says he needs time. He's two years away! I'd rather find out.",
+   "start_s": 163.978,
+   "end_s": 190.458,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Two years away, so you throw him at Gobert? That's a brutal audition. Let the kid find out against literally anybody else.",
+   "start_s": 190.421,
+   "end_s": 198.901,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "Okay, that's the optimism talking. Not against Gobert. Fine.",
+   "start_s": 198.901,
+   "end_s": 203.221,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "So here's where I land. Real hole, with an asterisk. Rob Williams was out sick and Yang's hurt, so we saw the worst version of that bench. If Rob's back and the glass still looks like this, then I start worrying. If it looks fine, I'll eat it.",
+   "start_s": 203.221,
+   "end_s": 218.981,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "I'm holding you to the eating. And nobody goes shopping for a big until Rob's back.",
+   "start_s": 218.981,
+   "end_s": 223.541,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Can I take one small lap before the ugly part?",
+   "start_s": 224.304,
+   "end_s": 227.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "On a nine-point loss? Go ahead.",
+   "start_s": 227.264,
+   "end_s": 229.824,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "When Ja came back, I said his turnovers were rust, and I promised that if he was still giving it to the other team in two weeks I'd say so on here. Last night? Two turnovers. That's my lap.",
+   "start_s": 229.824,
+   "end_s": 240.624,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "You're taking a lap on a four-for-fourteen night. Bold. Fine, he took care of it. But he also didn't hit anything, so I'm calling it half a lap.",
+   "start_s": 240.624,
+   "end_s": 250.304,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Now the ugly part. Eight for thirty-eight from three, and Toumani made six of them. So everybody else went two for twenty-eight. Deni oh-for-five, Sidy oh-for-four, Jrue one-for-six. So is that because Dame's out, or is that Minnesota?",
+   "start_s": 250.304,
+   "end_s": 265.344,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I lean Minnesota, and I'll probably be wrong about some of it. That defense makes every trip a fight. When everybody goes cold at once against that, I'd bet a lot of those were shots nobody wanted. Clock running down, hand in the face. And this is just a feel thing, but nobody looked sure whose shot it was. That's on the coaches as much as the players.",
+   "start_s": 265.344,
+   "end_s": 286.144,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Wait. How is that on the coaches? They can't make Deni hit a three.",
+   "start_s": 286.144,
+   "end_s": 289.944,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "No. But they decide who the shooter is when Dame's out. Who the play's drawn for, who's supposed to let it go when the ball swings to him. Last night the answer felt like Camara, and then a shrug. Guys passed up the first open look and rushed the second one.",
+   "start_s": 289.944,
+   "end_s": 304.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "See, I'd put that on nerve more than coaching. And Dame fixes nerve just by standing there. Somebody has to follow him out to half court, so the floor gets bigger and the next guy's shot gets easier. I'm giving that more credit than you are. Minnesota made it hard, sure. But oh-for-five and oh-for-four? I can't hang all of that on their defense.",
+   "start_s": 304.264,
+   "end_s": 323.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Then answer me this. Were Camara's six the same shots everybody else got? If they were, I win, Minnesota just made everybody miss. If his were cleaner, then it's about who gets the good looks, and that's your Dame argument. You can't have both.",
+   "start_s": 323.227,
+   "end_s": 338.347,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Ha. Honestly? I don't know. His felt like rhythm shots, catch and go, no thinking. Which maybe means cleaner. Ugh. Put me down for Dame. A little. What I'm keeping is Toumani letting it fly when everybody around him stopped. And Deni went to the line thirteen times on a night his jumper was dead. That travels.",
+   "start_s": 338.347,
+   "end_s": 359.307,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Camara I'll give you flat out. And the crowd that wants Ja more selfish in the fourth? He took fourteen shots, a few games back from a long layoff. I'd take better shots from him before I'd take more of them.",
+   "start_s": 359.307,
+   "end_s": 371.067,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Agreed. Let him get his legs back before anybody writes a column about his personality.",
+   "start_s": 371.067,
+   "end_s": 375.787,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Can I say something I hate? I watched Minnesota last night and I got jealous. No Anthony Edwards since October. No LaMelo Ball either, the flashy point guard, out with his ankle. And they walk in and do it to us again.",
+   "start_s": 376.55,
+   "end_s": 389.91,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "I like this group more than I want to. Kuminga, twenty points and three steals. Bones Hyland off the bench, sixteen and eight assists. And then Zyon Pullin.",
+   "start_s": 389.91,
+   "end_s": 400.79,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Okay, who is Zyon Pullin? Because I had to look him up mid-game.",
+   "start_s": 400.79,
+   "end_s": 404.95,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "End-of-the-bench guard. Thirteen minutes, and they were plus seventeen with him out there. And his first NBA three ever? Banked in. Over Clingan.",
+   "start_s": 404.95,
+   "end_s": 414.55,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Banked! The fans were doing bank-shot jokes before the game was even over, which is how you know it was a rough night. Somebody said they're kind of a better us, and I hate that I half agree. They play like they mean it with their best player in a suit. That's the thing I always say I love, and it's wearing the other jersey. So yeah, I'm calling them a playoff problem for us. Which is rare pessimism from me.",
+   "start_s": 414.55,
+   "end_s": 437.39,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. They made fifteen threes to our eight. Some nights that flips. And they shot twelve for twenty-three at the line and still won. So in April, without Edwards, who takes the last shot? Bones? In a series, you get a week to plan for Pullin.",
+   "start_s": 437.39,
+   "end_s": 454.71,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Sure, but that's my point. There's nobody to plan for. Last night it was Kuminga. Next night it's somebody else. You can take away one guy. It's a lot harder to take away a whole bench that just wants to guard you. You walk into a series with a plan for their star, and they don't have one.",
+   "start_s": 454.71,
+   "end_s": 470.71,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. The thing I'd call their weakness might be why they're so hard to scout. That's annoying. And they did it leaving eleven points at the free-throw line.",
+   "start_s": 470.71,
+   "end_s": 481.03,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Good news, we don't see them again until February. I'll take every week of that. The kids get a winter to grow.",
+   "start_s": 480.993,
+   "end_s": 487.713,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Thursday it's Utah, at home. On paper, a get-right game. But they just won on the road at Golden State last night. So which Utah walks in?",
+   "start_s": 488.476,
+   "end_s": 498.156,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "The loose one. Young team, nothing to lose, feeling good off a road win. We beat them on Halloween, and I want us to play like we remember it. I'm telling you, it's a bounce-back night.",
+   "start_s": 498.156,
+   "end_s": 508.316,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Who've they even got? Markkanen, their big scoring forward, is out. Jaren Jackson, their shot-blocker, is out.",
+   "start_s": 508.316,
+   "end_s": 515.036,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "The kids. Ace Bailey just went off on the Warriors. That's exactly the kind of team that shows up loose. And we're thin too. No Dame, no Sharpe, no Rob. Forty-eight minutes, please. Not forty.",
+   "start_s": 515.036,
+   "end_s": 527.516,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Text me the score Thursday. Wait. Is that your phone?",
+   "start_s": 527.516,
+   "end_s": 531.036,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Hang on. It's him. One word. 'Tou.'",
+   "start_s": 531.036,
+   "end_s": 534.316,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Neither of us. We both lose.",
+   "start_s": 534.316,
+   "end_s": 537.036,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "He found the one guy who played well. That's supposed to be my job. I'm texting back 'Boxout,' just so he knows I was right anyway.",
+   "start_s": 537.036,
+   "end_s": 544.316,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "jack",
+   "text": "You still owe me a drink. Go eat something, Mikey.",
+   "start_s": 544.316,
+   "end_s": 547.196,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Says the sink guy. Thursday, Jazz. See you then.",
+   "start_s": 547.196,
+   "end_s": 551.116,
+   "chapter": 4
+  }
+ ],
+ "cost": {
+  "real_usd": 0.713,
+  "api_usd": 7.8405,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 76,
+    "input_tokens": 152,
+    "output_tokens": 86315,
+    "cache_write": 1014651,
+    "api_usd": 4.9551,
+    "cache_read": 330373,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 49316,
+    "cache_write": 147382,
+    "api_usd": 2.1724,
+    "cache_read": 34651,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 8,
+    "chars": 8913,
+    "real_usd": 0.713,
+    "api_usd": 0.713
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-11-30T09:26:10Z",
+    "until": "2026-12-02T09:21:12Z"
+   }
+  ]
+ }
+}

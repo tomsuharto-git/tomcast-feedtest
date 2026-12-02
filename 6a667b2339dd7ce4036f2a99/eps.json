@@ -577,5 +577,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261130-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261130.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261202",
+    "title": "Sports: Wed Dec 2. Wolves Own The Glass, 8-for-38 from three, Short-handed Wolves keep, Lightning",
+    "description": "Sports (Mikey and Jack): Wolves Own The Glass, 8-for-38 from three, Short-handed Wolves keep and Lightning.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202.mp3",
+    "audio_bytes": 6723648,
+    "duration_s": 560,
+    "published_utc": "2026-12-02T09:21:12.755685Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202.episode.json"
   }
 ]
