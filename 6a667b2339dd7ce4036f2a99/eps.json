@@ -589,5 +589,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261202.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261202",
+    "title": "Work: Wed Dec 2. Keep the first draft human, XRP walks into a depeg week, Adobe's AI-traffic record, Protein, AI, or proof",
+    "description": "Work (Bea and Jack): Keep the first draft human, XRP walks into a depeg week, Adobe's AI-traffic record and Protein, AI, or proof.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202.mp3",
+    "audio_bytes": 12776742,
+    "duration_s": 1065,
+    "published_utc": "2026-12-02T09:39:46.888776Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202.episode.json"
   }
 ]

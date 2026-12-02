@@ -1,0 +1,864 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261202",
+ "show": "work",
+ "title": "A creative leader says don't let AI write your first draft, as Expedia rebuilds its marketing around AI",
+ "date": "2026-12-02",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202-art1.png",
+ "duration_s": 1065,
+ "published_utc": "2026-12-02T09:39:46.888776Z",
+ "hosts": [
+  "bea",
+  "jack"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "industry-ai-first-draft",
+   "tag": "Keep the first draft human",
+   "headline": "A creative leader says don't let AI write your first draft, as Expedia rebuilds its marketing around AI",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "clients-ripple-stablecoin-week",
+   "tag": "XRP walks into a depeg week",
+   "headline": "A Trump-linked stablecoin depegs and draws an OCC exam as stablecoin rules slip, on the day of XRP's 2027 workshop",
+   "start_s": 417.647
+  },
+  {
+   "n": 3,
+   "story_id": "clients-adobe-cyber-monday",
+   "tag": "Adobe's AI-traffic record",
+   "headline": "Adobe reports a record $15.6B US Cyber Monday with AI traffic to retail sites up 91%, and gets AI-governance certified",
+   "start_s": 630.613
+  },
+  {
+   "n": 4,
+   "story_id": "lightning-round",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 837.019
+  },
+  {
+   "n": 5,
+   "story_id": "thinking-ambulance-chasing",
+   "tag": "Protein, AI, or proof",
+   "headline": "Rob Campbell on 'ambulance chasing innovation': when every product claims to be protein or AI",
+   "start_s": 946.822
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Hi Jack. Okay, before anything else. Thursday night you sent me a photo of a slice of pie. No caption. Just pie.",
+   "start_s": 8.995,
+   "end_s": 18.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Hi, Bea. That was a very good pie.",
+   "start_s": 18.275,
+   "end_s": 20.915,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "It looked like evidence. Like a crime scene photo.",
+   "start_s": 20.915,
+   "end_s": 24.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Ha. It kind of was. I went to the diner on my corner for the turkey special. Table for one. The waitress brings out a second slice I didn't order. \"On the house, hon.\" I've spent a week trying to figure out if that was kindness or a diagnosis.",
+   "start_s": 24.195,
+   "end_s": 39.395,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Both. It's definitely both. Did you eat it?",
+   "start_s": 39.395,
+   "end_s": 42.915,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Both slices. Where I'm from, you don't send pie back. How was Fresno? Loud?",
+   "start_s": 42.915,
+   "end_s": 48.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "So loud. My uncle spent the whole meal explaining crypto to me. With his hands. I nodded like I was in a client meeting. And I did text you when I got there, like I promised.",
+   "start_s": 48.515,
+   "end_s": 59.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "You did. One word. \"Alive.\"",
+   "start_s": 59.955,
+   "end_s": 62.675,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Okay. Did you read the rant I sent you? My whole thing about not letting AI write your first draft.",
+   "start_s": 62.675,
+   "end_s": 68.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "I read it. And I've heard \"AI writing is bad\" about four hundred times this year. What's he saying that's different?",
+   "start_s": 68.275,
+   "end_s": 74.755,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Nothing, it's my rant, so it's me. And I think the writing's fine, actually. The output can be totally decent. What worries me is the part you skip. The first draft is where you find out what you think. It's ugly. It's slow. It's wrong in interesting ways. And doing that over and over is how you end up with a voice. If a machine hands you a clean draft at minute two, you never do the reps. So the work comes out decent, and you slowly turn into nobody.",
+   "start_s": 74.755,
+   "end_s": 104.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Hm. And on the same day there's a guy who went all the way the other direction and got an award for it. Jochen Koedijk. He runs marketing at Expedia, the travel booking site. He reorganized the whole department around AI. And honestly, nobody needs a human lovingly crafting the four-hundredth hotel clip.",
+   "start_s": 104.435,
+   "end_s": 123.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Nobody's soul lives in hotel clip four hundred.",
+   "start_s": 123.155,
+   "end_s": 126.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "That's versioning, and machines are good at versioning. But two things bug me. One: when he laid all this out publicly, there were no numbers on results. So I buy the logic, and I'm still waiting on the proof. Two: what's he really after? Back in May, Expedia moved its ad business, the part that sells ads on Expedia's own sites, into marketing under him. So media, loyalty, customer data, all one boss. My bet is the reorg is mostly about owning the data and the money. AI is the reason you can put in the press release.",
+   "start_s": 126.558,
+   "end_s": 161.358,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Huh. So AI's the costume the org chart wears.",
+   "start_s": 161.358,
+   "end_s": 165.358,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Maybe. I could be wrong. But it leaves you with two models side by side. AI as the org chart. And AI kept away from the blank page. I think both are half right, which is annoying.",
+   "start_s": 165.358,
+   "end_s": 177.998,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "So where's the line for you? Where does it earn its keep, and where does it flatten everything?",
+   "start_s": 177.998,
+   "end_s": 183.518,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Once somebody's decided what the thing is, it's great. Stretch it, version it, scale it. Before that, at the blank page, I get nervous. For a brand, looking like yourself is most of the game. That's how you get remembered when somebody's standing there about to buy. And a machine trained on everybody's average is a very efficient way to look like everybody.",
+   "start_s": 183.518,
+   "end_s": 204.878,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "Yes. Years ago I was on a sneaker pitch, and the junior writer's first page was a mess. Crossed out, half wrong. Halfway down there was one strange sentence about her dad's work boots. That sentence became the whole campaign. A machine draft would've been competent and a little beige. The whole room would have edited the beige, and her dad's boots never show up, because nobody wrote them.",
+   "start_s": 204.878,
+   "end_s": 230.078,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "So Tom, here's where this gets uncomfortable for you. Your December training on Claude Code and Firefly. The plan is to skip teaching prompts and build skills instead, saved instructions Claude follows for a task, which write the prompts for people. Smart. Prompts go stale. But what does that choice protect? Walk me through that, Bea. You're the builder.",
+   "start_s": 230.041,
+   "end_s": 252.121,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "If the skill is the thing that starts the thinking, then...",
+   "start_s": 252.121,
+   "end_s": 256.121,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "Then the first draft's gone, and nobody noticed.",
+   "start_s": 256.121,
+   "end_s": 259.481,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "Yeah. And the people it costs most are the juniors.",
+   "start_s": 259.481,
+   "end_s": 262.761,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "The hardest thing a young strategist learns is getting from a spark, some odd thing a respondent said, to an actual insight. That ugly middle step is the muscle. A skill that hands them a tidy paragraph does their homework for them. This industry already burns young people out. Now we'd automate the part that makes them good. Okay. That's a little dramatic.",
+   "start_s": 262.761,
+   "end_s": 285.401,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "bea",
+   "text": "A little. But I'm with you. My first fix is a gate. The skill asks for the person's take first. No take, no draft.",
+   "start_s": 285.401,
+   "end_s": 294.121,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "I like a gate, I'll say that plainly. But play it forward a week. A junior opens the skill. It asks for their take. They type three lazy sentences to get past the bouncer. The machine drafts anyway. You kept the ritual and lost the work. So I'd say it only counts if their version gets written before they've seen anything from the machine, and somebody puts the two side by side afterwards.",
+   "start_s": 294.121,
+   "end_s": 317.641,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "bea",
+   "text": "Hmm. Yeah, a gate you can get through in thirty seconds just teaches people to get through gates. So I'd change what the skill does. The junior brings the messy sparks. The skill refuses to offer an insight. It asks what they think it means. It pushes back when all they've got is a description with no tension in it. It makes them say the insight in their own words. It only asks questions.",
+   "start_s": 317.641,
+   "end_s": 342.121,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "jack",
+   "text": "Honestly, I like that better than mine. So who decides when the draft counts as theirs? Tom? Whoever runs the account?",
+   "start_s": 342.084,
+   "end_s": 349.804,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. I think... the person who wrote it, saying it out loud to someone else. If you can't defend it in a room, you don't own it yet.",
+   "start_s": 349.804,
+   "end_s": 361.164,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 29,
+   "speaker": "jack",
+   "text": "Last push. Would anyone actually do this on the Raiders pitch, presenting cold on the seventh, with a week to go? Rules like this die in exactly that week.",
+   "start_s": 361.164,
+   "end_s": 371.044,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 30,
+   "speaker": "bea",
+   "text": "Fair. So shrink it. Ten minutes at a whiteboard, one sentence, no ceremony. And I'm fussy about this because I feel it. Thursday nights I throw pots. Everything I make collapses. It's the only place I've learned anything this month. Nothing in a code editor collapses on you that slowly.",
+   "start_s": 371.044,
+   "end_s": 390.684,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 31,
+   "speaker": "jack",
+   "text": "Tom, twice now I've asked you where your agency's AI line sits, and I haven't heard it yet. So here's a smaller version, just for the training. Your vision deck calls AI the agency's nervous system, for amplifying. Amplifying needs something to amplify. One rule: the point of view comes out of a person first, written down before they've seen anything the machine made. After that, everything's fair game.",
+   "start_s": 390.684,
+   "end_s": 416.084,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Speaking of rooms. Tom, you're in one right now. San Francisco, day one of the XRP planning workshop for next year. And crypto picked this exact week to be extremely irresponsible. Jack, explain the stablecoin thing. Slowly. I nodded through it all Thanksgiving.",
+   "start_s": 417.647,
+   "end_s": 438.287,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Your uncle didn't cover it?",
+   "start_s": 438.287,
+   "end_s": 439.807,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "My uncle covered a lot. Accuracy wasn't on the list.",
+   "start_s": 439.807,
+   "end_s": 443.807,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Okay. A stablecoin is a crypto token that's supposed to always be worth exactly one dollar, because there's real money sitting in reserve behind it. There's one called USD1, from World Liberty Financial, the crypto project tied to the Trump family. Over the weekend it lost its peg. That means it slipped below a dollar.",
+   "start_s": 443.807,
+   "end_s": 463.607,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "The coin whose one job is to be a dollar. Wasn't a dollar.",
+   "start_s": 463.607,
+   "end_s": 467.967,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "And regulators are circling the company behind it. Meanwhile the rulebook's running late. The GENIUS Act, the new federal stablecoin law, kicks in January eighteenth, and the rules to go with it may not be finished in time. So yes, a messy week. And Crypto Responsibly, your client's creative platform, looks very smart today.",
+   "start_s": 467.967,
+   "end_s": 488.447,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "But.",
+   "start_s": 488.447,
+   "end_s": 489.407,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "But. There's a scary number going around about how much of USD1's reserves fall short of the new rules. The research behind it actually covers the whole market, and most of the big dollar stablecoins come up short. Ripple's own stablecoin, RLUSD, is in that conversation too. So if anyone in that room waves the scary number around, it lands on your client too.",
+   "start_s": 489.407,
+   "end_s": 511.967,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Wait, so XRP and RLUSD are two different things?",
+   "start_s": 511.967,
+   "end_s": 516.767,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Two different things. XRP is the token your agency's campaign is about. RLUSD is Ripple's dollar coin. Same company, two products. And that's the problem. Nobody out there sorts coins into good ones and bad ones. They hear crypto and they flinch. When one wobbles, the whole shelf gets splashed.",
+   "start_s": 516.767,
+   "end_s": 537.087,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "That's depressing. And also maybe the opening? Okay, picture this. Everyone in the category looks shaky this week. And one brand just behaves like the adult. Doesn't comment on anybody else. Plain, a bit boring, checkable. Crypto Responsibly turns into a behavior people can see. Culture rewards whoever stays calm while the feed is on fire.",
+   "start_s": 537.05,
+   "end_s": 562.25,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "I like the instinct. So what does the brand actually do that the room can point to? Anything that sounds like a reason to invest sets off legal. If the answer is a claim, it's out. If it's a behavior, give me one example.",
+   "start_s": 562.25,
+   "end_s": 575.69,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "I honestly don't know. Tom, you'd know. Or the room would.",
+   "start_s": 575.69,
+   "end_s": 580.41,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "And if nobody can name one by the end of today, that's the real finding for day two. Worth more than any clever line.",
+   "start_s": 580.41,
+   "end_s": 587.37,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Then put it in the day two guardrails prompt, the must-include and fully-off-the-table list. Must include: the idea works on a bad-news day and a quiet week. And a clear line between the category and the brand. Off the table: price. XRP traders are heading for the exits, so price will be in the air. Also off: naming a rival coin as the villain, and anything that implies XRP is the safe one.",
+   "start_s": 587.37,
+   "end_s": 615.53,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "jack",
+   "text": "One more for the off list. If an idea only works because of this week's headline, it's dead by Friday. Tom, who in that room owns the line between the stablecoin and XRP? If the answer is nobody, that's your job before lunch.",
+   "start_s": 615.53,
+   "end_s": 629.85,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay, happier client. Adobe tracks US online spending every holiday season, and Cyber Monday set a record. And the stat everybody's quoting: AI-referred traffic to retail sites, up ninety-one percent.",
+   "start_s": 630.613,
+   "end_s": 645.493,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "AI-referred meaning what, exactly?",
+   "start_s": 645.493,
+   "end_s": 648.373,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Somebody asks a chatbot for a gift idea, clicks the link, lands on a store. That's the world GEO lives in. GEO is making sure a brand shows up when people ask an AI assistant instead of a search engine. Tom, your agency still has one or two GEO videos to finish for Adobe. Now there's a number behind that brief.",
+   "start_s": 648.373,
+   "end_s": 667.413,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Let me be the annoying one. Ninety-one percent of what? AI is still a small slice of shopping traffic, growing from a low base, and the report doesn't say how many of those dollars came through a chatbot. I'd use it to show which way things are going. I wouldn't put it on a slide as the size of anything.",
+   "start_s": 667.413,
+   "end_s": 685.333,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Fine. Though the people who came in from AI bought a lot more often than everybody else. That part isn't small.",
+   "start_s": 685.333,
+   "end_s": 692.293,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Fair. That's the stat I'd lead with.",
+   "start_s": 692.293,
+   "end_s": 694.613,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Second thing. Adobe got certified on ISO 42001.",
+   "start_s": 694.613,
+   "end_s": 699.173,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Which means absolutely nothing to me.",
+   "start_s": 699.173,
+   "end_s": 701.653,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Ha. It's an international standard for how a company runs its AI, and it's audited. Here's why it matters, Tom. The Super Bowl idea your agency is pitching, version one, is creators using Firefly to reimagine the Super Bowl through their own subculture. A whole set of what-ifs. Now there's a certificate to point at on whether it's safe to use. Great for the deck. But nobody in history has ever shared a certificate. The idea has to feel hot. Certified is the opposite of hot.",
+   "start_s": 701.653,
+   "end_s": 733.813,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Keep it off the screen, sure. On the deck, I'd push. IP questions are what kill creator ideas late. Usually week six, with legal in the room. That certificate is what lets legal say yes at nine so the creators can go wild at ten. Keep it off screen. Give it an owner.",
+   "start_s": 733.776,
+   "end_s": 752.096,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Fine, I'll take that. Back pocket, with a name on it.",
+   "start_s": 752.096,
+   "end_s": 755.856,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "And the report itself is Adobe doing something smart every year. Every December a reporter needs a number, and Adobe's is sitting right there. It keeps Adobe in people's heads whenever they think about shopping online. That's your client's machine, though, Tom. It isn't your brief. Don't let it eat your week.",
+   "start_s": 755.856,
+   "end_s": 773.776,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "bea",
+   "text": "See, I'd fight you there. That machine only works because people repeat it. Within hours, somebody had already published a whole \"what PR can copy\" piece about it. A distinctive thing nobody shares is wallpaper. Adobe built one people pass around every December. That's culture doing your reach for you, Jack. The reporters are the distribution.",
+   "start_s": 773.776,
+   "end_s": 796.256,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. I'd filed it under PR. But you're right, the reach comes from it getting picked up. The same number in a release nobody quotes is worth nothing. So when the briefs land, this week or next, ask whether any of them needs something people will repeat.",
+   "start_s": 796.256,
+   "end_s": 812.656,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "bea",
+   "text": "And your other test. Does the brief name a product? Because which products have budget keeps moving.",
+   "start_s": 812.656,
+   "end_s": 818.736,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Good one. Tom, if a brief names the product, it's framing. If it just says \"Adobe, but creative,\" it goes in the strategy pile. Adobe is a data publisher, an AI governance company and a creative brand all at once. One Super Bowl idea can't carry all three.",
+   "start_s": 818.736,
+   "end_s": 836.256,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Lightning round. Six quick ones. Why do you sound so awake?",
+   "start_s": 837.019,
+   "end_s": 841.099,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Second slice of pie. Still running on it. Go.",
+   "start_s": 841.099,
+   "end_s": 844.059,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "bea",
+   "text": "One. Kalshi, the prediction market where people bet on real-world outcomes, is in a fight over its sports contracts and who gets to trade them. It's Polymarket's closest rival.",
+   "start_s": 844.059,
+   "end_s": 854.539,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "jack",
+   "text": "And Polymarket's your client, Tom. The rules are drawing the edges of their category one state at a time. A real loss. Okay, but here's my question. Tom, with that giving gone, what does a foundation that size do about how much Gates himself shows up next year?",
+   "start_s": 854.539,
+   "end_s": 871.019,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Three. Travis and Jason Kelce, the football brothers, own a beer called Garage Beer. It just got a twenty million dollar credit line while craft brewers are shrinking. It's in all fifty states now.",
+   "start_s": 871.019,
+   "end_s": 883.099,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Simple beer, famous faces, on every shelf. That's the fight High Noon, the canned seltzer your agency pitched, is in.",
+   "start_s": 883.099,
+   "end_s": 890.299,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Four. Royal Mail, the British postal service, brought back its 1970s logo in new ads from Uncommon, a London agency.",
+   "start_s": 890.299,
+   "end_s": 898.379,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "jack",
+   "text": "A logo people already knew, back at work. Jenni Romaniuk, the researcher who wrote the book on brand assets, would frame that.",
+   "start_s": 898.379,
+   "end_s": 906.059,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "bea",
+   "text": "A new study. A hundred and sixty young adults drank one sugary drink a day for weeks. Their brains started reacting faster to that drink's logo, even though they didn't say they liked it any more.",
+   "start_s": 906.059,
+   "end_s": 917.259,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Lab proof that showing up the same way every time builds memory. I'm framing that one too.",
+   "start_s": 917.259,
+   "end_s": 922.459,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "bea",
+   "text": "You're running out of wall. Six. Ad Age's CMO Impact Awards, their yearly list of marketing chiefs who actually moved the business. Etsy, Eli Lilly, Disney, Expedia's Koedijk from earlier, and Adobe's Lara Balazs.",
+   "start_s": 922.459,
+   "end_s": 938.059,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Your client's top marketer on the list, Tom. Worth a congratulations note before the briefs land. And Koedijk made it, so the press release worked.",
+   "start_s": 938.059,
+   "end_s": 946.059,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay, last one. Who's Rob Campbell? You sent me his post with three exclamation marks.",
+   "start_s": 946.822,
+   "end_s": 953.062,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "jack",
+   "text": "He runs strategy at Colenso BBDO in New Zealand. Before that, Wieden+Kennedy and a couple of other big shops. He writes a blunt blog. This week's point: every product is now sold as full of protein or full of AI, and \"full\" is doing a lot of work. His example is a food brand calling itself \"protein positive.\" Except you've got the protein, Tom. A clay-style Firefly ad made without ever opening Firefly. An RFP turned into a usable start on a pitch deck in about an hour. A website demo built in an afternoon that beat the live site. Faking innovation costs more than doing it, and you've done it. So before the leadership interview: one opinion, three proofs. And the opinion has to cost something. If nobody at another shop would argue with it, keep looking.",
+   "start_s": 953.062,
+   "end_s": 1003.302,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "bea",
+   "text": "And make the proofs things a reporter can open. The clay ad's a video, it travels. The site's a link. The deck one is the weak one, because \"about an hour\" is just a sentence. Show what came out of that hour next to the finished deck, with the cuts visible. Tom, which of the three had the ugliest first draft? That's the one I'd believe.",
+   "start_s": 1003.302,
+   "end_s": 1025.462,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "jack",
+   "text": "That's where a reporter's first question goes, too. Who finished it? Have the answer ready.",
+   "start_s": 1025.462,
+   "end_s": 1030.902,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "bea",
+   "text": "So, for your week. One: in the training, a person writes the point of view before seeing anything the machine made, and the skill only asks questions.",
+   "start_s": 1030.902,
+   "end_s": 1040.982,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Two: rebuild the interview around one opinion somebody would fight you on, plus three receipts they can open. Good luck in the room today, Tom.",
+   "start_s": 1040.982,
+   "end_s": 1049.222,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "bea",
+   "text": "And Jack, eat a vegetable. Bye, Tom.",
+   "start_s": 1049.222,
+   "end_s": 1052.182,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Pie has fruit in it. See you next time.",
+   "start_s": 1052.182,
+   "end_s": 1055.462,
+   "chapter": 5
+  }
+ ],
+ "cost": {
+  "real_usd": 1.2812,
+  "api_usd": 11.0146,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 84493,
+    "cache_write": 232018,
+    "api_usd": 3.551,
+    "cache_read": 24477,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 126,
+    "input_tokens": 276,
+    "output_tokens": 146373,
+    "cache_read": 916352,
+    "cache_write": 997700,
+    "api_usd": 5.5467,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 344607,
+    "output_tokens": 22473,
+    "api_usd": 0.2657,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 10,
+    "chars": 16015,
+    "real_usd": 1.2812,
+    "api_usd": 1.2812
+   },
+   {
+    "kind": "background",
+    "calls": 5,
+    "real_usd": 0.0,
+    "api_usd": 0.37,
+    "since": "2026-11-29T09:39:11Z",
+    "until": "2026-12-02T09:39:46Z"
+   }
+  ]
+ }
+}
