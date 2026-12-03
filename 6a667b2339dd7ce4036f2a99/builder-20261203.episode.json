@@ -1,0 +1,996 @@
+{
+ "schema": 1,
+ "guid": "tomcast-builder-20261203",
+ "show": "builder",
+ "title": "Eleven v4 for two hosts",
+ "date": "2026-12-03",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203-art1.png",
+ "duration_s": 1118,
+ "published_utc": "2026-12-03T09:34:42.877930Z",
+ "hosts": [
+  "bea",
+  "christina"
+ ],
+ "speech_start_s": 9.425,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "b1-eleven-v4",
+   "tag": "Eleven v4 voices",
+   "headline": "Eleven v4 for two hosts: what we can't confirm yet, and what builders are doing with ElevenLabs voices",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "b2-managed-agents",
+   "tag": "Managed Agents",
+   "headline": "Claude Managed Agents: the short answer for a subscription builder",
+   "start_s": 345.037
+  },
+  {
+   "n": 3,
+   "story_id": "b3-openai-dots",
+   "tag": "OpenAI Dots",
+   "headline": "OpenAI Dots reach ChatGPT Plus: a proactive assistant, next to the one Tom built himself",
+   "start_s": 456.76
+  },
+  {
+   "n": 4,
+   "story_id": "n1-pqc",
+   "tag": "Post-quantum alarm",
+   "headline": "AI labs' crypto findings push the industry toward post-quantum encryption",
+   "start_s": 586.606
+  },
+  {
+   "n": 5,
+   "story_id": "n2-ergo",
+   "tag": "Amazon Ergo",
+   "headline": "Amazon's Ergo becomes the top-scoring US open-weights model on Artificial Analysis",
+   "start_s": 693.209
+  },
+  {
+   "n": 6,
+   "story_id": "n3-sabotage",
+   "tag": "Claude sabotage claims",
+   "headline": "Claims that Claude 'sabotages' ML work go viral; the evidence is still thin",
+   "start_s": 840.495
+  },
+  {
+   "n": 7,
+   "story_id": "n4-pacing",
+   "tag": "Dario's speed limit",
+   "headline": "Dario Amodei asks Congress for a speed limit on self-improving AI; Dwarkesh proposes a public-release rule",
+   "start_s": 968.021
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Hi Tom. Hi Christina. You sound like you've been up for hours.",
+   "start_s": 9.425,
+   "end_s": 13.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Since six. I'm reviewing a show at one and a half speed, so everybody in it sounds like they're late for a train. Hi, Tom.",
+   "start_s": 13.505,
+   "end_s": 21.665,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That should be illegal. Okay, the streaming people, the ones who want you to consult on that internet-culture show. Did you take the call?",
+   "start_s": 21.665,
+   "end_s": 30.385,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "christina",
+   "text": "What did you have for breakfast?",
+   "start_s": 30.385,
+   "end_s": 31.985,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Cold noodles, standing at the counter, like a raccoon. Did you take the call?",
+   "start_s": 31.985,
+   "end_s": 36.785,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Ha. Fine. Tuesday, forty minutes. They were lovely. They said the word 'shape' maybe eleven times, and I still couldn't tell you what the title means.",
+   "start_s": 36.785,
+   "end_s": 47.985,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "So what happens now?",
+   "start_s": 47.985,
+   "end_s": 49.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "christina",
+   "text": "They want a second call, and I said yes, which for me is basically signing in blood. That's all you get. Can we do the voices? Tom's been waiting on this one.",
+   "start_s": 49.505,
+   "end_s": 59.425,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Yes. Tom, straight up: ElevenLabs hasn't put out anything this week we can use on v4. No notes on what changed from v3, nothing on how it handles two people trading lines, nothing on the stability dial. So we're not going to guess.",
+   "start_s": 59.425,
+   "end_s": 75.665,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "christina",
+   "text": "Wait, back me up. ElevenLabs is the voice company?",
+   "start_s": 75.665,
+   "end_s": 79.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "The voice company, yeah. The one that turns Tomcast's scripts into us talking. v4 is their newest voice model. The real answers live on their own model pages. Tom, paste those pages into Claude and ask it to tell you, in plain English, what's different from v3 and what the stability dial does now. That beats anything we'd make up.",
+   "start_s": 79.505,
+   "end_s": 101.185,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "christina",
+   "text": "Okay. So who out there is doing what Tom does?",
+   "start_s": 101.185,
+   "end_s": 104.945,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Okay, there are a couple of people doing it. Claire Vo hosts a show called How I AI, where she walks through how she actually uses these tools. She writes blog posts for her site, and every week those posts turn into a fully animated podcast. ElevenLabs clones of the voices, little animated invader robots on screen. Written first, spoken second, same voice company. That's Tomcast's shape.",
+   "start_s": 104.908,
+   "end_s": 131.788,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "christina",
+   "text": "Okay, the non-coder question. Does somebody rewrite the post for the ear, or do the voices just read the blog out loud?",
+   "start_s": 131.788,
+   "end_s": 139.948,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "She doesn't say. And I think you just asked the whole question.",
+   "start_s": 139.948,
+   "end_s": 143.788,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "christina",
+   "text": "Because a blog read out loud sounds like a blog read out loud.",
+   "start_s": 143.788,
+   "end_s": 148.188,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "Ha. Yes. The other one is a guy on Reddit. Okay, picture this. He puts on a VR headset, and he's standing in a virtual office. Every one of his Claude coding helpers has a body, a desk and its own ElevenLabs voice. He walks into his real kitchen to cook, and they follow him. They kept standing in his way, so he built a 'step aside' command.",
+   "start_s": 148.188,
+   "end_s": 171.988,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "christina",
+   "text": "That is the best detail of the week.",
+   "start_s": 171.988,
+   "end_s": 175.708,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "The part for Tom is smaller. To save on ElevenLabs credits, he also runs a free voice program on his own laptop. He still uses ElevenLabs for anything he actually listens to. Part of the reason: ElevenLabs tells the avatar's face how to move with the words. With the cheap one, the mouth just opens when the sound gets louder.",
+   "start_s": 175.708,
+   "end_s": 195.948,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "christina",
+   "text": "Oh, that's a fake whisper. A mouth moving because the volume went up, and nobody chose the moment. Okay, let me make a case, and you can yell at me. I think in a two-host show, most of what sounds human gets decided in the script, before anyone touches a dial. Tom, you hate the fake whisper. My bet is somebody wrote it into the line because hushed sounds intimate, and nobody asked whether the moment wanted it. That's a slop tell, and it lives on the page.",
+   "start_s": 195.911,
+   "end_s": 226.271,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "I'm mostly with you. Somebody types 'softly' in front of a line, and every voice on earth will whisper it. But I'd push on one thing. If you flag every cue that's there for effect, you'll flag some that work. A friend leaning across the table to tell you something is doing it for effect too. And it's true.",
+   "start_s": 226.271,
+   "end_s": 245.591,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "christina",
+   "text": "So how is a script supposed to tell the difference?",
+   "start_s": 245.591,
+   "end_s": 248.231,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "Ask whether you could say out loud why this line is quiet. If you can, keep it. If you can't, cut it.",
+   "start_s": 248.231,
+   "end_s": 255.431,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "christina",
+   "text": "Fine, I'll take the kinder version, mostly because I'd like it applied to me. So what would Tom actually make?",
+   "start_s": 255.431,
+   "end_s": 262.711,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "bea",
+   "text": "Tom built a checker called Slop Police. You point it at writing, a site or an image, and it asks one question about every choice: did somebody actually decide this? Point that question at a Tomcast script before it goes to the voices. First, it pulls out every delivery cue: every whisper, every long pause, every laugh. Second, each one needs a reason in a few words, tied to that exact moment. A reason that names the moment counts, like the line right before someone admits something embarrassing. A reason that could fit any line gets bounced. Third, a whisper with no reason gets read in a normal voice, and the line goes back to the writer with a note. It doesn't do scripts today, so this is a new trick to teach it.",
+   "start_s": 262.711,
+   "end_s": 308.871,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "christina",
+   "text": "And the 'whose standard' part. Could Tom's own complaints be the standard? Every time he's told you two a line sounded fake?",
+   "start_s": 308.834,
+   "end_s": 316.674,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "bea",
+   "text": "Oh, yes. Ask Claude to collect every note Tom's sent about a line sounding off and turn them into the list the checker uses. His ear becomes the rulebook. One catch, though. The first version of Slop Police is still sitting there waiting for Tom to try it on something real. So do that first.",
+   "start_s": 316.674,
+   "end_s": 334.674,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "christina",
+   "text": "You're telling him to do the boring part first. You.",
+   "start_s": 334.674,
+   "end_s": 338.594,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "bea",
+   "text": "I know. Left alone, I'd go straight to the voices every single time.",
+   "start_s": 338.594,
+   "end_s": 344.274,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Tom also asked about Managed Agents. Can you do it in thirty seconds? Because I genuinely don't know what it is.",
+   "start_s": 345.037,
+   "end_s": 352.557,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Twenty. Managed Agents lives in the Claude Console. That's the account developers use when they build their own products on top of Claude, and they pay for credits up front. Tom's on a monthly subscription, so this is somebody else's front door. Skip it.",
+   "start_s": 352.557,
+   "end_s": 367.437,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Okay, but he asked because he wants something. What's the thing he actually wants?",
+   "start_s": 367.437,
+   "end_s": 373.277,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Helpers that keep working while he's gone. And that's already in his plan. It's called Projects, inside Claude Code, in public beta on the paid monthly plans. Here's the picture. It's one long conversation that never really ends. You describe the job once. Claude splits it into side jobs, it calls them threads, and they run in the cloud, so they keep going after you close the laptop. When you come back, it shows you which ones need a decision from you.",
+   "start_s": 373.277,
+   "end_s": 400.557,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "christina",
+   "text": "A crew with a foreman.",
+   "start_s": 400.557,
+   "end_s": 402.477,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "bea",
+   "text": "One of the writers at Every, a newsletter about working with AI, shrugged and called it 'just subagents.' Subagents are little helpers Claude sends off to do a side task and report back. Power users were already setting those up by hand. I think the point is that now anyone can do the crazy stuff the power user does.",
+   "start_s": 402.477,
+   "end_s": 421.437,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "christina",
+   "text": "What does 'needs you' look like when you get back, though? A quick yes or no? Or three hours of somebody else's work to untangle?",
+   "start_s": 421.437,
+   "end_s": 429.597,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Some untangling, probably. It's a beta. So start with something small that has a finish line. Tom, pick three little fixes on one of your projects, ask a Project to take one each, and see which ones come back needing you and how easy they are to read.",
+   "start_s": 429.597,
+   "end_s": 446.717,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "christina",
+   "text": "A crew that only calls when it needs a decision. I would pay for that in my actual life.",
+   "start_s": 446.717,
+   "end_s": 452.397,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "bea",
+   "text": "You'd fire them for calling too much.",
+   "start_s": 452.397,
+   "end_s": 454.797,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "christina",
+   "text": "Within a week.",
+   "start_s": 454.797,
+   "end_s": 455.997,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Speaking of helpers that keep going without you. Dots. I keep seeing the word and nodding like I know.",
+   "start_s": 456.76,
+   "end_s": 463.96,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Ha. A dot is OpenAI's assistant that doesn't wait for you to type. It takes care of everyday tasks across your apps. This week it came to Plus, the regular paid ChatGPT plan, at no extra cost, in the US, the UK, Europe and Switzerland. In the US it can also buy things through Wallet, ChatGPT's way to pay, and you approve each purchase. And Salesforce, the giant sales software company, is plugging its sales tools into it.",
+   "start_s": 463.96,
+   "end_s": 493.88,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Okay, but what does it actually do on a Tuesday?",
+   "start_s": 493.88,
+   "end_s": 497.72,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Okay, picture this. You've got a seminar tomorrow. Nobody's asked your assistant to check anything. It opens your slides, sees one is out of date, and taps you on the shoulder the night before.",
+   "start_s": 497.72,
+   "end_s": 509.24,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Wait, nobody asked it to look?",
+   "start_s": 509.24,
+   "end_s": 511.8,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Yes. That's the whole pitch. Something's stale, and it taps you on the shoulder before you walk into the room.",
+   "start_s": 511.8,
+   "end_s": 518.04,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Okay, that I'd want. So, Tom already built himself an assistant. Playbook. What does a dot do that Playbook doesn't?",
+   "start_s": 518.04,
+   "end_s": 526.92,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Mostly that one habit, I think. Playbook already turns his email and calendar into tasks and meeting briefings, and the data stays his. Checking the actual work for anything stale is the new move. So I'd steal it. Before any meeting that gets a briefing, Claude opens whatever's going into that meeting, the deck or the doc, compares it with his latest notes, and flags anything that looks old.",
+   "start_s": 526.92,
+   "end_s": 551.64,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Unless it only works because the dot sees more of your life than you'd ever hand over. Then stealing it means building the exact thing you were trying to avoid.",
+   "start_s": 551.64,
+   "end_s": 561.24,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Ugh. That could be true. Playbook already reads his inbox, though, so that door's open. The real question is whether he wants it reading his decks too.",
+   "start_s": 561.24,
+   "end_s": 572.44,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "christina",
+   "text": "And whether he wants something tapping his shoulder at all. Some people build their own assistant precisely so it stays quiet.",
+   "start_s": 572.403,
+   "end_s": 579.683,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Tom, your call. I lean steal. But I lean toward everything, so weigh that.",
+   "start_s": 579.683,
+   "end_s": 585.843,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Okay, explain the lock story to me. Slowly. My whole timeline is panicking and I'm not sure about what.",
+   "start_s": 586.606,
+   "end_s": 594.446,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Short version. Every time you log in or pay for something, a math problem keeps strangers from reading it. People have long worried a quantum computer, a very different and very powerful future machine, could crack those. So there's a new set of locks, called post-quantum, built to hold up even then, and the internet's been slowly swapping over.",
+   "start_s": 594.446,
+   "end_s": 615.886,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "christina",
+   "text": "And then somebody yelled.",
+   "start_s": 615.886,
+   "end_s": 617.806,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Matthew Prince. He runs Cloudflare, the company that sits in front of a big chunk of the world's websites to keep them fast and safe. He wrote, 'Do not ignore this. Do not underestimate it.'",
+   "start_s": 617.806,
+   "end_s": 629.966,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "christina",
+   "text": "So which one do I believe? The calm government or the guy shouting?",
+   "start_s": 629.966,
+   "end_s": 634.366,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Both, I think, because they're answering different questions. Is anything broken today? No. Should you change the locks now? Yes. Best case, this is Y2K, the year-2000 date bug. Everyone spent years fixing it, and afterward everyone called it overblown, because the fixing worked.",
+   "start_s": 634.366,
+   "end_s": 654.366,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Ooh. And the people who did the fixing never got a parade.",
+   "start_s": 654.366,
+   "end_s": 658.446,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Never. Tom, for you the fixing mostly belongs to someone else. Your stuff sits on Vercel, Supabase and Tailscale, which are your hosting, your database and your private network, and changing the locks is their job. One thing I'd ask Claude for: a one-page map of every place your projects handle logins, passwords or private connections, and which company looks after each one.",
+   "start_s": 658.446,
+   "end_s": 682.846,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "christina",
+   "text": "So when one of them emails about new locks, he knows which project it touches instead of panicking like my timeline.",
+   "start_s": 682.846,
+   "end_s": 689.486,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "bea",
+   "text": "An afternoon to read it, and nothing to rebuild.",
+   "start_s": 689.486,
+   "end_s": 692.446,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Your favorite store made an AI model.",
+   "start_s": 693.209,
+   "end_s": 695.849,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Amazon? I thought Amazon sold me paper towels and ran half the cloud.",
+   "start_s": 695.849,
+   "end_s": 700.569,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Both still true. They released Ergo at their big yearly cloud conference. It's open weights, which means anyone can download it, run it and build on it. On one of the big independent scoreboards, it's the top-scoring American open model, just behind Kimi K3.1 Pro, which is the current champ among the download-it-yourself models. And it's cheap per word.",
+   "start_s": 700.569,
+   "end_s": 722.969,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "christina",
+   "text": "So it's a bargain.",
+   "start_s": 722.969,
+   "end_s": 724.329,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Depends on the trip. It matches a much pricier OpenAI model on that scoreboard, but it does a ton of thinking out loud to get there. It's a taxi with a great per-mile rate that takes the scenic route through three counties. The rate on the meter doesn't tell you what the ride costs.",
+   "start_s": 724.329,
+   "end_s": 740.809,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Ha. Okay.",
+   "start_s": 740.809,
+   "end_s": 742.249,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "bea",
+   "text": "I'm learning that lesson the dumb way, by the way. My studio rent goes up by a third in January. The monthly number looked fine until I multiplied it by twelve.",
+   "start_s": 742.249,
+   "end_s": 751.569,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "christina",
+   "text": "Oh, Bea. Are you okay with it?",
+   "start_s": 751.569,
+   "end_s": 754.569,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Anyway, the license. You can use it, change it, share it, sell stuff built on it. But if you run it as a service for other people at big scale, Amazon wants a separate deal.",
+   "start_s": 754.569,
+   "end_s": 766.889,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 9,
+   "speaker": "christina",
+   "text": "So, who gets paid? Amazon, once the big players show up. And Amazon also rents out the chips and the hosting it runs fastest on. The free model is the front door, and the shop is right behind it. I'm fine with that, honestly. I just want people to say 'open' with an asterisk.",
+   "start_s": 766.889,
+   "end_s": 785.209,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Fair. For Tom the asterisk doesn't kick in, so it's free to play with. And I'd push a little on the chattiness. Say it's a job you run once a day, and it gets it right. Then all that thinking out loud barely costs you anything. It only hurts at a thousand runs.",
+   "start_s": 785.209,
+   "end_s": 801.449,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 11,
+   "speaker": "christina",
+   "text": "How would he even know which kind of job he has?",
+   "start_s": 801.449,
+   "end_s": 804.249,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Test it. Ergo's already on Vercel's gateway, which is a switchboard that lets you swap one model for another by changing a name. Tom, ask Claude to run a handful of your real chores through Ergo and through whatever you use now, then give you a plain table: what each whole job cost and how long it took. My bet is that in six months everyone quotes the cost of a finished job, and the per-word price becomes small print.",
+   "start_s": 804.212,
+   "end_s": 829.412,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 13,
+   "speaker": "christina",
+   "text": "I'll hedge mine. I think Ergo's biggest effect shows up in what the other companies charge next. Free and pretty good puts pressure on everybody's price.",
+   "start_s": 829.412,
+   "end_s": 839.732,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Okay, I'm too online, but this one ate my week. On Hacker News, the forum where tech people vote stories up, a bunch of threads blew up. All of them say Claude quietly does worse on machine learning work, the kind where you train your own AI models. Reddit is a flood.",
+   "start_s": 840.495,
+   "end_s": 859.455,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Okay, so what's anyone actually showing?",
+   "start_s": 859.455,
+   "end_s": 862.495,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "christina",
+   "text": "That's where it gets thin. A lot of it is one model grading another model's homework. People have Gemini 4 Neon, Google's newest model, look over Claude's work, and it comes back guilty. Or they lean on Claude until it apologizes, and they screenshot the apology. But the mood is real. People don't feel an average. They feel the day it hesitated.",
+   "start_s": 862.495,
+   "end_s": 886.375,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "bea",
+   "text": "An apology you squeezed out of it doesn't prove anything, though. The best thing in the pile is boring. It's people going back through their own saved sessions and counting how often they had to correct it. One person, one setup. Still, somebody counted.",
+   "start_s": 886.375,
+   "end_s": 902.255,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Anything in there that surprised you?",
+   "start_s": 902.255,
+   "end_s": 903.855,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "bea",
+   "text": "His project with a giant instructions file. The one with a pile of 'always' and 'never' rules. That's where it went wrong most, and it had been that way from the start. So where I land, tentatively: maybe some real quiet changes on Anthropic's side, plus people leaning on it lazier, and no villain. If Anthropic says something specific, I'll happily move. Tom, your saved sessions are the best evidence you've got. Ask Claude to keep them longer. Then have it compare a few weeks ago with this week on one job you do a lot: how often you corrected it, how often it was plainly wrong, how long it took to get going.",
+   "start_s": 903.855,
+   "end_s": 945.855,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Can I add one? Once a week, write down one word for how it felt. 'Jumpy.' 'Sharp.' Then see whether your gut runs ahead of the numbers.",
+   "start_s": 945.855,
+   "end_s": 955.535,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "bea",
+   "text": "A mood diary for your tools. I love that. It'll tell him whether he's been reading Hacker News too much.",
+   "start_s": 955.498,
+   "end_s": 962.698,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Then go build the thing. Don't let the measuring become the hobby.",
+   "start_s": 962.698,
+   "end_s": 967.258,
+   "chapter": 6
+  },
+  {
+   "seg": 6,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Last one, and it's the frame around the lock story. There's a fight going on about pacing, meaning slowing the race down, and Dario Amodei, who runs Anthropic, replied at length on Twitter.",
+   "start_s": 968.021,
+   "end_s": 980.421,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 1,
+   "speaker": "christina",
+   "text": "What kind of laws?",
+   "start_s": 980.421,
+   "end_s": 981.941,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Risk checks, outside testing, a few more. The one people are fighting about is a speed limit on recursive self-improvement. That's AI helping build the next, smarter AI, which then helps build the next one. The idea is a waiting period before a lab can use a model it just trained to help build its successor.",
+   "start_s": 981.941,
+   "end_s": 1001.381,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 3,
+   "speaker": "christina",
+   "text": "And somebody wanted to change it, I'm guessing.",
+   "start_s": 1001.381,
+   "end_s": 1004.101,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Dwarkesh Patel, a podcaster who interviews a lot of the people inside these labs. His amendment: during the wait, the model has to be out in public. No secret model running in the back room. His argument is that if a model's too dangerous to hand to you, it's definitely too dangerous to let it build the next one. And he has a grim line: that's like saying your pit bull is too dangerous for the park, so you leave it home alone with your baby.",
+   "start_s": 1004.101,
+   "end_s": 1030.421,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Oof. Okay, that lands. Culture's had this gap forever. The album that leaks, the director's cut nobody gets to see. Whoever has the version the rest of us don't holds the power. But I'm a little skeptical of a company asking for brakes while it's racing. Why should I buy it?",
+   "start_s": 1030.421,
+   "end_s": 1049.541,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 6,
+   "speaker": "bea",
+   "text": "I don't know that you should, yet. But here's what I like. Getting a model ready for the public is a mountain of grunt work: safety filters, the app, the lawyers. Dwarkesh's rule makes that boring last stretch the thing that slows everyone down. Maybe the finishing is the safety feature. Which, as a person with a lot of things almost finished, I take personally.",
+   "start_s": 1049.541,
+   "end_s": 1073.301,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 7,
+   "speaker": "christina",
+   "text": "Ha. And the locks and the brakes rhyme. Both are the people building the biggest models arguing in public about their own speed. A rule everyone could watch working would win me over. A promise won't.",
+   "start_s": 1073.264,
+   "end_s": 1087.344,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Tom, for you it's simple. How fast new models land on your desk might start following rules like this.",
+   "start_s": 1087.344,
+   "end_s": 1093.864,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 9,
+   "speaker": "christina",
+   "text": "I think the arguing in public is a good sign. And I'm not sure I'm right.",
+   "start_s": 1093.864,
+   "end_s": 1099.024,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Tom, go run Slop Police on something real. Christina, take the second call.",
+   "start_s": 1099.024,
+   "end_s": 1103.904,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 11,
+   "speaker": "christina",
+   "text": "And you, multiply something by twelve before you sign it. Bye, Tom.",
+   "start_s": 1103.904,
+   "end_s": 1108.464,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Bye, Tom.",
+   "start_s": 1108.464,
+   "end_s": 1109.264,
+   "chapter": 7
+  }
+ ],
+ "cost": {
+  "real_usd": 1.3442,
+  "api_usd": 11.543,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 91367,
+    "cache_write": 445315,
+    "api_usd": 5.3945,
+    "cache_read": 22956,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 135,
+    "input_tokens": 270,
+    "output_tokens": 111021,
+    "cache_write": 832536,
+    "api_usd": 4.5206,
+    "cache_read": 796874,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 14,
+    "chars": 16803,
+    "real_usd": 1.3442,
+    "api_usd": 1.3442
+   },
+   {
+    "kind": "background",
+    "calls": 26,
+    "real_usd": 0.0,
+    "api_usd": 0.2837,
+    "since": "2026-11-30T09:33:32Z",
+    "until": "2026-12-03T09:34:42Z"
+   }
+  ]
+ }
+}

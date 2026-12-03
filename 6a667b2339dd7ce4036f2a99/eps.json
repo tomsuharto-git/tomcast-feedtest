@@ -601,5 +601,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261202.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261203",
+    "title": "Builder: Thu Dec 3. Eleven v4 voices, Managed Agents, OpenAI Dots, Post-quantum alarm, Amazon Ergo, Claude sabotage claims, Dario's speed limit",
+    "description": "Builder (Bea and Christina): Eleven v4 voices, Managed Agents, OpenAI Dots, Post-quantum alarm, Amazon Ergo, Claude sabotage claims and Dario's speed limit.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203.mp3",
+    "audio_bytes": 13414026,
+    "duration_s": 1118,
+    "published_utc": "2026-12-03T09:34:42.877930Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203.episode.json"
   }
 ]
