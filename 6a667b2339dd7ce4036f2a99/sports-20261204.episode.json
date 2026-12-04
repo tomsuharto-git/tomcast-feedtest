@@ -1,0 +1,624 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261204",
+ "show": "sports",
+ "title": "Blazers bury a 13-point first quarter and still beat Utah 118-109",
+ "date": "2026-12-04",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204-art1.png",
+ "duration_s": 554,
+ "published_utc": "2026-12-04T09:25:11.798245Z",
+ "hosts": [
+  "jack",
+  "mikey"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "comeback",
+   "tag": "Blazers bury a 13-point",
+   "headline": "Blazers bury a 13-point first quarter and still beat Utah 118-109",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "scoot_ja",
+   "tag": "Scoot over Ja?",
+   "headline": "Scoot goes for 26 and +24 while Ja plays 26 minutes",
+   "start_s": 197.301
+  },
+  {
+   "n": 3,
+   "story_id": "arena",
+   "tag": "Arena deal fight",
+   "headline": "Ownership goes after the city two weeks before the arena vote",
+   "start_s": 324.107
+  },
+  {
+   "n": 4,
+   "story_id": "utah_cup",
+   "tag": "Peterson, then Memphis",
+   "headline": "Peterson's six blocks in a Jazz loss, and Memphis in the Cup Saturday",
+   "start_s": 459.553
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Mikey. Morning. For the record, I'm doing this on about four hours of sleep.",
+   "start_s": 10.175,
+   "end_s": 15.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Morning! You stayed up for the whole thing?",
+   "start_s": 15.055,
+   "end_s": 17.535,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "jack",
+   "text": "After the first quarter I said, out loud, to an empty apartment, \"I'm going to bed.\" Then I sat there for two more hours.",
+   "start_s": 17.535,
+   "end_s": 25.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "Who were you announcing that to?",
+   "start_s": 25.215,
+   "end_s": 27.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "jack",
+   "text": "The bookshelf. It wasn't impressed either. Did your dad text?",
+   "start_s": 27.615,
+   "end_s": 31.375,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "At halftime. One thing. \"13.\" With a period.",
+   "start_s": 31.375,
+   "end_s": 35.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "jack",
+   "text": "The first quarter. That's the warmest silence I've ever heard about.",
+   "start_s": 35.615,
+   "end_s": 40.655,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "The bar was worse. The bartender, the over-under guy, takes the over on our total every single game. We start the night like that, so he turns his back to the TV and starts wiping glasses. I get a whole speech about never trusting a Thursday again. Second quarter we're raining threes and he still won't turn around.",
+   "start_s": 40.655,
+   "end_s": 59.135,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Did he ever look?",
+   "start_s": 59.135,
+   "end_s": 60.255,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "At halftime. Looked at the score like it owed him money.",
+   "start_s": 60.255,
+   "end_s": 63.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Ha. Okay, so you start that badly and still win by nine. What flipped it for you?",
+   "start_s": 63.415,
+   "end_s": 69.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "The glass. 52 to 34 on the boards. And you could see it on the very first possession. Utah coughs it up, Camara's gone, dunk. Then the shots stop falling for a while, and he just keeps flying around anyway. Clingan keeps going up into bodies. That's what I watch for. When we're getting embarrassed, does anybody stop running? Nobody stopped running.",
+   "start_s": 69.055,
+   "end_s": 89.962,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "jack",
+   "text": "I'll push on that a little. When you miss that many shots, there's a lot of ball lying around. Some of that 52 is just the bricks.",
+   "start_s": 89.962,
+   "end_s": 97.375,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "Some of it. But somebody still has to go take it off Utah's bigs. They didn't hand it over.",
+   "start_s": 97.375,
+   "end_s": 102.895,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "jack",
+   "text": "Fine, I'll give you that. And the thing that kept me up, besides the bookshelf, is what those rebounds were paying for. That first quarter was a pile of turnovers and missed shots.",
+   "start_s": 102.895,
+   "end_s": 112.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "mikey",
+   "text": "Don't.",
+   "start_s": 112.815,
+   "end_s": 113.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Twenty-one turnovers for the game. A team that does that should lose. They didn't, because every extra board bought back a possession they'd already thrown away. The rebounding paid the turnover bill. Which makes me nervous about any team that doesn't miss much. Then there's nothing to grab, and the bill comes due.",
+   "start_s": 113.578,
+   "end_s": 131.858,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "mikey",
+   "text": "Huh. So the effort I love is basically covering for the hands.",
+   "start_s": 131.858,
+   "end_s": 136.938,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "jack",
+   "text": "Covering for them, yeah. Same effort. Different job than you think it's doing.",
+   "start_s": 136.938,
+   "end_s": 141.498,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "mikey",
+   "text": "Okay, that's a little scary and I hate it. And I won't dress up the first quarter. Worst I've seen us play in a long time. A real team goes up twenty-five on us and we never climb out. Utah's a young team that's struggling. They let us back in.",
+   "start_s": 141.498,
+   "end_s": 155.818,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "jack",
+   "text": "Is that the Dame thing, or is that just them right now?",
+   "start_s": 155.818,
+   "end_s": 158.938,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "mikey",
+   "text": "I go back and forth. Some of it's the calf. With Dame out, nobody out there scares them from thirty feet, so every look gets a little tighter. Throwing it away late with a lead, though, that one's on us. We got careless.",
+   "start_s": 158.938,
+   "end_s": 171.018,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "jack",
+   "text": "And Deni. 27, 8 and 10, plus-28. But early he looked lost. That's a lot of house sitting on one beam.",
+   "start_s": 171.018,
+   "end_s": 179.738,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "mikey",
+   "text": "Watch how he got there, though. Early every touch went sideways, and he just didn't care. Kept attacking. Twelve of fourteen at the line, and the late ones were on a string. Toughness or warning? Both. I'm fine saying both.",
+   "start_s": 179.738,
+   "end_s": 192.858,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "jack",
+   "text": "I'll take both. I'd just like both with fewer turnovers.",
+   "start_s": 192.858,
+   "end_s": 196.538,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "And then Scoot. A month ago half this town wanted him glued to the bench. Last night everybody's cold, and he's the one who gets us back in it by half. Twenty-six points, plus-24 for the night. Only Deni was better.",
+   "start_s": 197.301,
+   "end_s": 210.741,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "What got you, though? The shots falling?",
+   "start_s": 210.741,
+   "end_s": 212.901,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "The drives. Same speed he's always had, except now he knows where he's going before he gets there. He used to hit the gas and figure it out in the air. So I'd put Scoot next to Deni, and let Ja run the second group when Deni sits.",
+   "start_s": 212.901,
+   "end_s": 225.541,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Why Scoot there? Ja's the bigger name.",
+   "start_s": 225.541,
+   "end_s": 228.021,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Fit. Ja and Deni together, nobody's stretching the floor, it gets crowded, and Ja ends up taking threes that aren't his game. Two of six last night. The floaters not dropping, I can live with, that's his shot. Scoot hitting from outside gives Deni room to get downhill.",
+   "start_s": 228.021,
+   "end_s": 242.981,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "See, I'd flip it. The minutes you're handing Ja, with Deni on the bench, that's the start of the fourth. Worst stretch of the night after the first quarter. You want the new guy running that? I'd put Ja next to Deni with real shooters around them, and give Scoot the bench minutes while he's hot. And I'd bet a lot of Scoot's plus-24 came with Deni standing right next to him.",
+   "start_s": 242.981,
+   "end_s": 263.381,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Okay. The fourth. I hadn't lined those up, and that's fair. But Ja's been here about five minutes. Everybody else has a season of reps together. I'm not deciding anything about Ja until his legs are under him. And Scoot's been good for weeks now. That's a pattern, and I'm telling you, he's earned the bigger role.",
+   "start_s": 263.381,
+   "end_s": 280.701,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "You know he's two years away from being two years away.",
+   "start_s": 280.701,
+   "end_s": 284.061,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "That's what my dad said about me at twenty-five.",
+   "start_s": 284.061,
+   "end_s": 287.141,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Ha. And how'd that turn out?",
+   "start_s": 287.141,
+   "end_s": 288.981,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Ask me in two years.",
+   "start_s": 288.981,
+   "end_s": 290.261,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "I'll admit why I'm careful with young guys, and it's dumb. A long time back I talked a brand out of signing a kid. Too raw, I said. Couple years later I'm on my couch, and there he is in a commercial for the other guys. I turned the TV off. Like he could see me.",
+   "start_s": 290.224,
+   "end_s": 306.544,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Wait, you turned off the TV? You never told me that.",
+   "start_s": 306.544,
+   "end_s": 309.984,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "It doesn't come up at parties. So no, I'm not writing Scoot off. I just won't hand him a starting job off one night against Utah.",
+   "start_s": 309.984,
+   "end_s": 318.464,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Fair. We'll fight about it for real when Dame's back and there are three guys for two spots.",
+   "start_s": 318.464,
+   "end_s": 323.344,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Okay, I need you on the letter, because it ruined my coffee Thursday. Before the game, the ownership group, Tom Dundon's people who bought the team in March, posts a letter to fans saying the city changed the deal on them. Two weeks before the council vote. And now the council says they won't hit the deadline anyway. I want to get mad. I just want to get mad at the right people. What are they actually fighting about?",
+   "start_s": 324.107,
+   "end_s": 347.067,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Start with the building. The Moda Center hasn't been redone since it opened in '95, and the lease runs out in 2030. The team wants it fixed up, mostly with public money, and in return it signs a long lease. The state already put its money in, back in March. The city's share is the fight. In August the city sent its terms, and the team says it counted more than twenty places where they break from the state deal.",
+   "start_s": 347.067,
+   "end_s": 372.187,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "What's on the list?",
+   "start_s": 372.187,
+   "end_s": 373.227,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Rent on the building, a little over three million a year. Property taxes that go up every year. Free transit to games. Union labor on the construction and the arena jobs. The city's line is that the state deal doesn't set its terms, because the council answers to Portland. Now, the team first asked the public for six hundred million in renovations. Next to that, rent is small money. So my hunch is they're fighting about year ten. Agree to pay rent once and it's on the table forever. Both sides are protecting the next negotiation, and I don't think either one's the villain.",
+   "start_s": 373.227,
+   "end_s": 408.107,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Okay, but look who they addressed it to. Fans. Two weeks before a vote, somebody wants the people in the seats mad at City Hall. That makes us the bargaining chip. I'd like to pick who I'm mad at myself, thanks.",
+   "start_s": 408.107,
+   "end_s": 421.547,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "That's fair, I'll give you that one. The flip side is they put in writing that they intend to stay and sign long-term, and you can't really walk that back. So who blinks? Whoever can wait longer. What I honestly don't know is what happens to the state money if they never agree.",
+   "start_s": 421.51,
+   "end_s": 438.47,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Me neither. My gut says nobody walks, and it's ugly for a few weeks. My dad had seats for thirty years. He gave them up because the stairs got hard. He made his peace with the stairs. If the team left, he wouldn't.",
+   "start_s": 438.47,
+   "end_s": 451.67,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Yeah. I'd hate for you to spend this winter reading lease terms when the team's finally this fun to watch.",
+   "start_s": 451.67,
+   "end_s": 458.79,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Before we go. The Jazz kid. Peterson. I kept asking the bookshelf who that was.",
+   "start_s": 459.553,
+   "end_s": 465.633,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Darryn Peterson, their rookie. Twenty-two points and six blocks, as a guard. For a few minutes in the third nobody on our side wanted to go to the rim. And think about where he is. Their team is losing, the night is slipping away, and he's still coming from the weak side like it's a playoff game. That's my favorite kind of kid. Blocks like that are timing and nerve, and nobody teaches either one.",
+   "start_s": 465.633,
+   "end_s": 487.713,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "jack",
+   "text": "So why'd it stop? Did he run out of gas, or did we adjust? He played thirty-seven minutes.",
+   "start_s": 487.713,
+   "end_s": 494.193,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "My guess is we just stopped going at him. I'll know when I rewatch the third. Either way, somebody in this league is going to hate seeing him for the next ten years. I'd kind of like it not to be us.",
+   "start_s": 494.193,
+   "end_s": 504.833,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Then Memphis Saturday in the Cup. Quarterfinal, so you lose and you're out. They're right behind us in the West, and they beat us pretty badly back in October. Cameron Boozer led them that night, and he's out with the ankle. But this goes back to the bill. They're a team that doesn't miss much.",
+   "start_s": 504.833,
+   "end_s": 521.713,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "So less to chase.",
+   "start_s": 521.713,
+   "end_s": 523.233,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Less to chase. If we throw it around like last night, there's no pile of rebounds to bail us out.",
+   "start_s": 523.233,
+   "end_s": 528.753,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "And no Dame again. Honestly? I kind of like watching them figure it out without him. Ask me again at halftime.",
+   "start_s": 528.753,
+   "end_s": 535.473,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Ten o'clock tip my time. So I'll be up talking to furniture again.",
+   "start_s": 535.473,
+   "end_s": 539.393,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Tell the bookshelf I said hi. That's the show. Go Blazers.",
+   "start_s": 539.393,
+   "end_s": 543.633,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "jack",
+   "text": "See you Saturday, Mikey.",
+   "start_s": 543.633,
+   "end_s": 544.993,
+   "chapter": 4
+  }
+ ],
+ "cost": {
+  "real_usd": 0.7164,
+  "api_usd": 8.0382,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 94,
+    "input_tokens": 188,
+    "output_tokens": 103219,
+    "cache_write": 959436,
+    "api_usd": 4.9185,
+    "cache_read": 481585,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 57090,
+    "cache_write": 157057,
+    "api_usd": 2.4033,
+    "cache_read": 25004,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 7,
+    "chars": 8955,
+    "real_usd": 0.7164,
+    "api_usd": 0.7164
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-02T09:21:12Z",
+    "until": "2026-12-04T09:25:11Z"
+   }
+  ]
+ }
+}

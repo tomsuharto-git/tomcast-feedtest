@@ -613,5 +613,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261203.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261204",
+    "title": "Sports: Fri Dec 4. Blazers bury a 13-point, Scoot over Ja?, Arena deal fight, Peterson, then Memphis",
+    "description": "Sports (Jack and Mikey): Blazers bury a 13-point, Scoot over Ja?, Arena deal fight and Peterson, then Memphis.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204.mp3",
+    "audio_bytes": 6650297,
+    "duration_s": 554,
+    "published_utc": "2026-12-04T09:25:11.798245Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204.episode.json"
   }
 ]
