@@ -625,5 +625,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261204.episode.json"
+  },
+  {
+    "guid": "tomcast-culture-20261205",
+    "title": "Culture: Sat Dec 5. The past is a better, Ishiguro on why an AI",
+    "description": "Culture (Christina and Jack): The past is a better and Ishiguro on why an AI.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205.mp3",
+    "audio_bytes": 13011217,
+    "duration_s": 1084,
+    "published_utc": "2026-12-05T09:26:39.041346Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205-art1.png",
+    "show": "culture",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205.episode.json"
   }
 ]

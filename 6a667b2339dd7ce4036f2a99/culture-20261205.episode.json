@@ -1,0 +1,916 @@
+{
+ "schema": 1,
+ "guid": "tomcast-culture-20261205",
+ "show": "culture",
+ "title": "The past is a better business than the present",
+ "date": "2026-12-05",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205-art1.png",
+ "duration_s": 1084,
+ "published_utc": "2026-12-05T09:26:39.041346Z",
+ "hosts": [
+  "christina",
+  "jack"
+ ],
+ "speech_start_s": 9.755,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "lead",
+   "tag": "The past is a better",
+   "headline": "The past is a better business than the present: streaming turns into a rerun economy",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "closer",
+   "tag": "Ishiguro on why an AI",
+   "headline": "Ishiguro on why an AI companion can't be a friend",
+   "start_s": 802.979
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi Tom. And hi, Jack Vernon. He's guesting on Culture this week, and he walked into the studio carrying a tree.",
+   "start_s": 9.755,
+   "end_s": 18.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "It's a small tree.",
+   "start_s": 18.155,
+   "end_s": 19.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "It's on my desk right now. The tag says tabletop. It's shorter than my coffee thermos.",
+   "start_s": 19.435,
+   "end_s": 25.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Here's what happened. I went to the stand on the corner to get a real one. Seven feet, like every year. And I'm standing there doing the math. Who carries it up four flights? Me. Who waters it? Me. Who drags it to the curb in January with needles in his socks? Also me. So I got the one that fits under one arm.",
+   "start_s": 25.195,
+   "end_s": 44.315,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "That is the saddest thing anyone has ever said about a tree.",
+   "start_s": 44.315,
+   "end_s": 48.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "It's efficient. I had lights on it in nine minutes.",
+   "start_s": 48.955,
+   "end_s": 51.995,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "You timed it.",
+   "start_s": 51.995,
+   "end_s": 53.035,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I time everything.",
+   "start_s": 53.035,
+   "end_s": 54.315,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Did Nora get a vote?",
+   "start_s": 54.315,
+   "end_s": 55.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "I sent her a picture. She wrote back one word. 'Sad.' Then a second text, a little heart. So I'm calling it a split decision. What did you do this week, besides read the internet?",
+   "start_s": 55.515,
+   "end_s": 66.635,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "I lost a forty-minute argument at the bagel place in Montclair. The question was whether scallion cream cheese counts as festive. I said it's green. They said green's not enough. And the guy behind the counter took their side.",
+   "start_s": 66.635,
+   "end_s": 81.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "He was right. Green isn't a holiday. Green is a vegetable.",
+   "start_s": 81.275,
+   "end_s": 85.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "A tree is green, Jack.",
+   "start_s": 85.195,
+   "end_s": 87.355,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "A tree has lights. Okay, I'll tell you what I did, and it's embarrassing. Last night I watched three episodes of a sitcom from the nineties. I've seen it, conservatively, fifteen times. I know every line. I said the lines.",
+   "start_s": 87.355,
+   "end_s": 103.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "Out loud?",
+   "start_s": 103.435,
+   "end_s": 104.395,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "The apartment's quiet. Nobody's there to stop me.",
+   "start_s": 104.395,
+   "end_s": 107.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "Okay, well, congratulations, you're the story. Here's the one that got me. This summer, The Big Bang Theory, a sitcom that ended years ago, was sitting at the very top of the streaming charts. Every service, every app. A show that went off the air.",
+   "start_s": 107.195,
+   "end_s": 124.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Huh. So years after it went off the air, it's out-watching everything new?",
+   "start_s": 124.955,
+   "end_s": 129.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "And it's one piece of a bigger pattern. Brand-new originals, the stuff a streamer makes itself and puts a big premiere behind, are a shrinking slice of what we actually watch. Most of the hours are going to something that isn't a new original. They're going to the library.",
+   "start_s": 129.558,
+   "end_s": 146.278,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Define library for me. Is that just anything old?",
+   "start_s": 146.278,
+   "end_s": 150.118,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "Basically the back shelf. Shows a service already owns or has licensed. They already aired. You can watch them any time. Friends, Grey's Anatomy, The Office, Big Bang. The stuff that just sits there and never needs a launch party.",
+   "start_s": 150.118,
+   "end_s": 164.798,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "So everybody's on the couch with my sitcom.",
+   "start_s": 164.798,
+   "end_s": 167.238,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "Everybody's on the couch with your sitcom. And the easy explanation is nostalgia. Everyone's tired, the news is a lot, people want comfort food. I think that's the lazy version. Here's my position. The companies picked the past before the audience did. Once a streamer stops chasing new sign-ups and starts trying to hang on to the people it has, an old sitcom is the cheapest thing on the shelf. It's already paid for. You already like it. It doesn't need a billboard. So they order fewer new seasons, and shorter ones, and the old stuff fills the gap. Then we all look at the numbers and go, wow, people love the past.",
+   "start_s": 167.238,
+   "end_s": 206.438,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Wait, back up. Walk me through when that switch happened. Because I remember when the whole game was, how many subscribers did you add this quarter.",
+   "start_s": 206.438,
+   "end_s": 214.758,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "You tell me. The business end is your side of the street.",
+   "start_s": 214.758,
+   "end_s": 217.878,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "Not long ago the whole industry was graded on one thing, growth. Wall Street rewarded you for every new sign-up. Then it flipped. Now the question was, how do we get more money out of the people we've already got? So: ads, cracking down on password sharing, raising prices. And the thing they're scared of has a name. Churn. That just means people canceling. If churn is your scoreboard, a show everybody already knows is gold. Nobody cancels the month they're halfway through rewatching something comfortable. So I buy that part. I'd say I buy about two-thirds of what you just said.",
+   "start_s": 218.081,
+   "end_s": 255.281,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "Only two-thirds. Generous.",
+   "start_s": 255.281,
+   "end_s": 258.481,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "jack",
+   "text": "I'm going to hand you the other third back as a problem. That Big Bang week. What else happened right then?",
+   "start_s": 258.481,
+   "end_s": 264.241,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "christina",
+   "text": "Ugh. I know where you're going.",
+   "start_s": 264.241,
+   "end_s": 266.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 29,
+   "speaker": "jack",
+   "text": "I'm going to hand you the other third back as a problem. Look at what else is happening. Grand Theft Auto 6, the big crime video game, just launched, and it's one of the biggest entertainment launches around. That's years of spending on something nobody had played yet. So I look at that and I can't say anyone's retreating to the past.",
+   "start_s": 266.561,
+   "end_s": 285.641,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 30,
+   "speaker": "christina",
+   "text": "Okay, I'll take most of that. I walked in with the same worry about my own argument. Nobody's stopped making new things. But look at what the new things are. GTA 6 is the sixth one. The spinoff exists to keep Big Bang alive. So the honest version of my thesis is smaller, and meaner. The library is the asset. New shows are the marketing budget for it.",
+   "start_s": 285.641,
+   "end_s": 310.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 31,
+   "speaker": "jack",
+   "text": "So the new show is basically an ad for the old show?",
+   "start_s": 310.561,
+   "end_s": 313.841,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 32,
+   "speaker": "christina",
+   "text": "That's what the Big Bang summer looks like to me. You spend money on a premiere, and an old catalog wakes up and starts earning again. The premiere is the trailer. The catalog is the movie.",
+   "start_s": 313.841,
+   "end_s": 324.641,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 33,
+   "speaker": "jack",
+   "text": "Okay, then explain this to me. If people didn't want the past, why does every company keep handing it to them? This week Microsoft bought a little studio in Raleigh called Methodical Games. Started in 2022, never put out a game. And gave them Halo. Halo's the big Xbox shooter, the space marine in the green armor. The crown jewel. To a team with no game out.",
+   "start_s": 324.604,
+   "end_s": 348.844,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 34,
+   "speaker": "christina",
+   "text": "Who's in the studio, though?",
+   "start_s": 348.844,
+   "end_s": 350.204,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 35,
+   "speaker": "jack",
+   "text": "Veterans. People who worked on other big shooters. Call of Duty, Destiny, Gears. And Halo itself.",
+   "start_s": 350.204,
+   "end_s": 356.924,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 36,
+   "speaker": "christina",
+   "text": "So that's my side in one sentence! They pick the safest name they own, and then they buy experienced people to carry it. Nobody in the audience was out there asking for a new Halo from a team they'd never heard of. The company decided. The balance sheet moved first.",
+   "start_s": 356.924,
+   "end_s": 373.364,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 37,
+   "speaker": "jack",
+   "text": "Or people have been buying Halo for years, and the company is reading the receipts. I don't think you get to call that a choice nobody asked for. They asked by paying. Every year, with real money.",
+   "start_s": 373.364,
+   "end_s": 385.164,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 38,
+   "speaker": "christina",
+   "text": "Hm. Okay. That's a fair hit. I'd still say paying for the thing you were offered is a pretty narrow kind of asking. But fair.",
+   "start_s": 385.164,
+   "end_s": 394.524,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 39,
+   "speaker": "jack",
+   "text": "And then there's the Zelda thing, which, I'll be honest, I need you for. Everybody under forty I know is talking about it, and I nod.",
+   "start_s": 394.524,
+   "end_s": 402.284,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 40,
+   "speaker": "christina",
+   "text": "Okay. Ocarina of Time. It's a Nintendo game from 1998. You're a kid in a green tunic, with a sword and a little flute, and you travel through time. A lot of people think it's one of the best games ever made. Nintendo just rebuilt it for the new Switch. Same story, same puzzles. But the world around it is gorgeous now, and it feels much bigger. And until GTA came out, it was the best-selling physical game of the year in the US.",
+   "start_s": 402.284,
+   "end_s": 431.004,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 41,
+   "speaker": "jack",
+   "text": "A remake of a game from 1998 did that?",
+   "start_s": 431.004,
+   "end_s": 434.044,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 42,
+   "speaker": "christina",
+   "text": "A remake of a game from 1998, outrunning almost everything new. I think of it like a new translation of a classic book. Same Odyssey, new words. I actually like that a lot.",
+   "start_s": 434.007,
+   "end_s": 446.887,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 43,
+   "speaker": "jack",
+   "text": "See, that's where my spreadsheet gets quiet. Maybe that's a thirty-five-year-old who played it on the floor of his parents' den and wants to feel eleven again for a weekend. No balance sheet ordered that. Me with my sitcom last night, nobody put that in front of me. I went and found it. I picked it.",
+   "start_s": 446.887,
+   "end_s": 463.767,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 44,
+   "speaker": "christina",
+   "text": "You did. And they put it one click away, and put the new thing three menus deep. I think both are true. I just think the company moves first, and your couch comes second.",
+   "start_s": 463.767,
+   "end_s": 474.567,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 45,
+   "speaker": "jack",
+   "text": "Maybe. I tend to miss the feeling part. That's probably my blind spot here. I'll argue salary cap space with you all day, and then a grown man buys a flute game and I've got nothing.",
+   "start_s": 474.567,
+   "end_s": 485.687,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 46,
+   "speaker": "christina",
+   "text": "Can I give you some history? I was going to use it to prove my point, and it kind of turned on me.",
+   "start_s": 485.687,
+   "end_s": 491.127,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 47,
+   "speaker": "jack",
+   "text": "Those are the best kind. What is it?",
+   "start_s": 491.127,
+   "end_s": 493.207,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 48,
+   "speaker": "christina",
+   "text": "I Love Lucy, 1951. Lucille Ball and Desi Arnaz were married and starring in it together. They want to shoot the show on real film instead of doing it live, and film costs more. So they take a pay cut. In exchange, their own company, Desilu, owns the film. CBS basically shrugs. Who'd want an old episode? And that film is what makes reruns possible. It's the start of the whole idea of a TV library, and it made them rich. I wanted the moral to be, see, the library always wins because it's cheap. But they paid more to film it. So much for cheap. It won because the people who made it owned it.",
+   "start_s": 493.207,
+   "end_s": 535.687,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 49,
+   "speaker": "jack",
+   "text": "So the lesson's about ownership.",
+   "start_s": 535.687,
+   "end_s": 537.447,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 50,
+   "speaker": "christina",
+   "text": "Which is where I always end up. Who gets paid? In 1951, the people who made the show. Now, when Big Bang pulls huge numbers, it's mostly the company holding the catalog. The writers and the actors watch that number go up and get a sliver of it.",
+   "start_s": 537.41,
+   "end_s": 553.89,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 51,
+   "speaker": "jack",
+   "text": "I'll add one, because it's the opposite case. Nick at Nite, 1985. Nickelodeon, the kids' channel, has nothing to put on after the kids go to bed. So they start an evening block of nothing but old sitcoms. And the old shows were cheap to buy. Mister Ed, the talking horse show, was in the lineup. That one really was about cheap.",
+   "start_s": 553.89,
+   "end_s": 574.61,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 52,
+   "speaker": "christina",
+   "text": "A talking horse, on the cheap.",
+   "start_s": 574.61,
+   "end_s": 577.25,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 53,
+   "speaker": "jack",
+   "text": "Best money anyone ever spent on a horse.",
+   "start_s": 577.25,
+   "end_s": 579.73,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 54,
+   "speaker": "christina",
+   "text": "So TV history has both stories. The library as ownership, and the library as filler. And I think streaming is drifting from the first one to the second. Okay, the bigger idea. The popular theory is that culture has stalled. New stuff doesn't push old stuff out the way it used to, so you get reboots and remakes forever. People blame the internet, and the way status stopped working. Being into the new thing used to make you cool. Now everything's available at once, so there's no edge to be on. I think that's right about what's happening. I think it's too cultural about why. This week points at something way more boring. Somebody picked a budget line. And boring is good, because you can check it.",
+   "start_s": 579.73,
+   "end_s": 626.61,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 55,
+   "speaker": "jack",
+   "text": "Let me push on that, though. You're swapping a big mushy cause for a small tidy one. Couldn't it be both? The money got cautious because the culture got cautious?",
+   "start_s": 626.61,
+   "end_s": 636.21,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 56,
+   "speaker": "christina",
+   "text": "Sure, they feed each other. But I'd rather blame the thing you can see on a spreadsheet. A spreadsheet can change next quarter. A mood can take a decade.",
+   "start_s": 636.21,
+   "end_s": 645.85,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 57,
+   "speaker": "jack",
+   "text": "Okay, so how do you check it?",
+   "start_s": 645.85,
+   "end_s": 647.57,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 58,
+   "speaker": "christina",
+   "text": "Here's a prediction. In January, when the full-year streaming top ten comes out, at least three of those ten most-watched shows will be ones that ended before 2020.",
+   "start_s": 647.613,
+   "end_s": 658.333,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 59,
+   "speaker": "jack",
+   "text": "Three of ten. I'd take that bet with you, but I think you win it.",
+   "start_s": 658.333,
+   "end_s": 662.813,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 60,
+   "speaker": "christina",
+   "text": "Honestly, I want to lose it. And this is me being too close to it, but I feel this in my own house. Some mornings I go back and read old issues of my newsletter. I like them better than whatever I'm writing that day. The archive's easier to love. It's already finished. It can't disappoint anybody. I understand the streamers way too well.",
+   "start_s": 662.813,
+   "end_s": 685.933,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 61,
+   "speaker": "jack",
+   "text": "Hey. The new issues are good. I read the one last week twice.",
+   "start_s": 685.933,
+   "end_s": 690.013,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 62,
+   "speaker": "christina",
+   "text": "You read it twice because you didn't understand the TikTok part.",
+   "start_s": 690.013,
+   "end_s": 693.453,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 63,
+   "speaker": "jack",
+   "text": "That's also true. But I read it twice.",
+   "start_s": 693.453,
+   "end_s": 697.213,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 64,
+   "speaker": "christina",
+   "text": "Tom, here's the plain version for the studio. Every client is either a library brand or a premiere brand. A library brand lives off things people already love. Old characters, old campaigns, the reissue of the sneaker from 1994. That's cheaper and safer, and clients will keep asking for it. A premiere brand makes the new thing. That's getting rarer, so it's worth more when it lands. The question is which one each client really is, and whether they're paying for that one.",
+   "start_s": 697.213,
+   "end_s": 729.613,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 65,
+   "speaker": "jack",
+   "text": "And the money angle on that: a lot of clients think they're paying for a premiere when they're really renting the library. Anyway. Here's where I think you're still wrong. The risky money hasn't vanished. It moved. It's on YouTube. It's in small networks like MGM+. They grew a horror show called From, about a town where people get trapped and things come out at night, before it got big. Breaking Bad worked the same way. A small channel made it, and Netflix turned it into a phenomenon. The streamers are turning into utilities. Utilities run reruns. And the new stuff gets made somewhere else.",
+   "start_s": 729.576,
+   "end_s": 765.656,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 66,
+   "speaker": "christina",
+   "text": "And I think somewhere else is a lot of people making things for free, hoping a utility buys the catalog later. The 2040 library is being built by people with no pay cut to take. There's no paycheck to cut.",
+   "start_s": 765.656,
+   "end_s": 778.896,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 67,
+   "speaker": "jack",
+   "text": "Or the classics of 2040 are on YouTube right now, and you and I can't see them because we're looking at Netflix.",
+   "start_s": 778.896,
+   "end_s": 785.336,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 68,
+   "speaker": "christina",
+   "text": "You can't see them. I can see them. That's my one thing.",
+   "start_s": 785.336,
+   "end_s": 789.656,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 69,
+   "speaker": "jack",
+   "text": "So we don't settle it. You think nobody's paying for the new. I think somebody is paying for the new. Just somebody else.",
+   "start_s": 789.656,
+   "end_s": 796.936,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 70,
+   "speaker": "christina",
+   "text": "And we find out who was right in about fifteen years, on whatever Nick at Nite is by then.",
+   "start_s": 796.936,
+   "end_s": 802.216,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Okay, you brought a pick, and I'm thrilled, because you never bring a pick.",
+   "start_s": 802.979,
+   "end_s": 807.859,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "I bring picks. I bring good ones, rarely. This one's a podcast, The Ezra Klein Show, from the Times. Ezra's the host, he does long, slow conversations about big ideas, politics, technology. This week his guest was Kazuo Ishiguro.",
+   "start_s": 807.859,
+   "end_s": 824.019,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Ishiguro! Did you know his stuff going in?",
+   "start_s": 824.019,
+   "end_s": 827.139,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I knew he won the Nobel. I'd read Never Let Me Go years ago, the one about kids at a boarding school who slowly figure out they were raised as clones, and it wrecked me for a week. But this conversation is mostly about his book Klara and the Sun, which just got made into a movie. Klara's a robot, they call her an artificial friend, bought to keep a sick teenage girl company. And the whole book is told by her, so you're inside the head of the machine, watching her try to understand people. Right, and in case you haven't run into those, AI companions are apps where you talk to a chatbot like it's a friend, or a girlfriend. Every day, about your life. Here's the part that got me. The thing that bugs me about them is that they never push back. Whether they're fake is a smaller question for me. A real friend shows up with their own stuff, and you have to wrestle with it a bit. To me, the wrestling is where the friendship comes from. Think of a rom-com. The couple bickers the whole way through, and that's how you know they're in love.",
+   "start_s": 827.139,
+   "end_s": 886.499,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Oh, I love that. Every rom-com is two people being annoyed at each other for ninety minutes.",
+   "start_s": 886.499,
+   "end_s": 892.739,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Ninety minutes of annoyed, two minutes of airport.",
+   "start_s": 892.739,
+   "end_s": 895.619,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "christina",
+   "text": "So what's your take? You don't usually walk in sold on an AI thing.",
+   "start_s": 895.619,
+   "end_s": 900.099,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I came in skeptical. My first move was going to be, if it helps a lonely guy at two in the morning, who am I to sneer? And honestly, I'm not that far from that guy. Quiet apartment, Tuesday night, something that always answers in two seconds? That's tempting. But then think about who you actually call. You call the people who tell you you're being an idiot. Nobody calls the guy who agrees with everything. And when my daughter texts me, even if it's one word about a tree, it means something. She has her own life, and she chose to spend thirty seconds of it on me.",
+   "start_s": 900.062,
+   "end_s": 935.102,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Yeah. That's better than what I had, by the way. I was going to argue about authenticity. Is it real, does it really feel anything. But the thirty seconds she chose is the whole thing. The cost is the proof.",
+   "start_s": 935.102,
+   "end_s": 949.582,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "And the people selling these things are going to pitch no friction as the feature. Always there, never tired, never in a mood. My hunch, and it's only a hunch, is that it feels great in month one and hollow by month six.",
+   "start_s": 949.582,
+   "end_s": 963.822,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "christina",
+   "text": "See, I think the industry's fix is obvious. They'll make a companion that disagrees with you a little. Sassy mode. And I'd bet the ones that last do exactly that, and people complain about it and keep paying.",
+   "start_s": 963.822,
+   "end_s": 977.022,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. Who sets the dial on that? Some company tests exactly how much pushback keeps you paying. That's friction with the cost taken out. A friend who tells you you're wrong is risking something. They might lose you. A machine that frowns on schedule risks nothing.",
+   "start_s": 977.022,
+   "end_s": 995.102,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Okay, that's a good point. And it makes me think of my brother Dev. He doesn't use any of the apps I write about. When I explain a trend to him, he asks what it's for. And I genuinely sweat, because he might not like the answer. He might think less of me. That's the friction. And these are the same story, aren't they? The feed that only shows you what you already like, and the friend who only agrees with you. Everything I write about is getting sanded down toward smooth.",
+   "start_s": 995.065,
+   "end_s": 1025.385,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So what would a machine have to lose for its no to count?",
+   "start_s": 1025.385,
+   "end_s": 1029.385,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "christina",
+   "text": "I don't know. I really don't. And I'd guess nobody does yet, which is my favorite part of the conversation. A Nobel winner sitting in the open question, no deck, no pitch.",
+   "start_s": 1029.385,
+   "end_s": 1041.625,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "jack",
+   "text": "I trust a novelist who says 'I don't know' a lot more than a founder with a deck who says he's solved loneliness.",
+   "start_s": 1041.625,
+   "end_s": 1048.185,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "christina",
+   "text": "And he's got a new novel in March, Miss Lambert Steps Aboard Danger, which is the best title I've heard all year. Tom, for the work: agreeable is cheap now. Any machine can be agreeable. A brand that can say no once in a while sounds like someone's actually there. Jack, go put another ornament on your tiny tree.",
+   "start_s": 1048.185,
+   "end_s": 1069.625,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "jack",
+   "text": "It holds four. I'm at four.",
+   "start_s": 1069.625,
+   "end_s": 1071.625,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 18,
+   "speaker": "christina",
+   "text": "Of course you are. That's the show. Bye, Tom.",
+   "start_s": 1071.625,
+   "end_s": 1075.625,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 19,
+   "speaker": "jack",
+   "text": "See you, Tom.",
+   "start_s": 1075.625,
+   "end_s": 1076.505,
+   "chapter": 2
+  }
+ ],
+ "cost": {
+  "real_usd": 1.3283,
+  "api_usd": 8.4763,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 10,
+    "input_tokens": 20,
+    "output_tokens": 75431,
+    "cache_write": 282556,
+    "api_usd": 3.7743,
+    "cache_read": 25629,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 48,
+    "input_tokens": 116,
+    "output_tokens": 78881,
+    "cache_read": 448844,
+    "cache_write": 517892,
+    "api_usd": 2.9055,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 471394,
+    "output_tokens": 34555,
+    "api_usd": 0.3656,
+    "calls": 1,
+    "cache_write": 6102,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "openai",
+    "model": "text-embedding-3-small",
+    "calls": 3,
+    "input_tokens": 45,
+    "real_usd": 0.0,
+    "api_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 11,
+    "chars": 16604,
+    "real_usd": 1.3283,
+    "api_usd": 1.3283
+   },
+   {
+    "kind": "background",
+    "calls": 13,
+    "real_usd": 0.0,
+    "api_usd": 0.1026,
+    "since": "2026-11-28T09:25:38Z",
+    "until": "2026-12-05T09:26:39Z"
+   }
+  ]
+ }
+}
