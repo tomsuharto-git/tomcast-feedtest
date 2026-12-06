@@ -649,5 +649,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261206",
+    "title": "Work: Sun Dec 6. ChatGPT ads at $3B, Fallon goes West, CFTC sports contracts, Claude vs Adobe, Know who you talk to",
+    "description": "Work (Bea and Jack): ChatGPT ads at $3B, Fallon goes West, CFTC sports contracts, Claude vs Adobe and Know who you talk to.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261206.mp3",
+    "audio_bytes": 11124132,
+    "duration_s": 927,
+    "published_utc": "2026-12-06T09:32:42.110177Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261206-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261206.episode.json"
   }
 ]
