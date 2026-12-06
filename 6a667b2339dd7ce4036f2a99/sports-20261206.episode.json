@@ -1,0 +1,518 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261206",
+ "show": "sports",
+ "title": "Blazers' three-ball offense collapses in Cup exit",
+ "date": "2026-12-06",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206-art1.png",
+ "duration_s": 545,
+ "published_utc": "2026-12-06T09:18:27.912706Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1",
+   "tag": "Blazers' Cup flop",
+   "headline": "Blazers' three-ball offense collapses in Cup exit: 36% shooting, no easy baskets",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2",
+   "tag": "Spencer buries Portland",
+   "headline": "Cam Spencer's 5 threes and Memphis's depth bury Portland",
+   "start_s": 239.824
+  },
+  {
+   "n": 3,
+   "story_id": "s3",
+   "tag": "Lightning round",
+   "headline": "Lightning round: Cup and around the league",
+   "start_s": 406.71
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. You're alive.",
+   "start_s": 10.175,
+   "end_s": 12.015,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Barely. That thing ended after midnight my time. I watched the whole fourth quarter flat on my back on the couch. I recommend it. From that angle you physically can't throw the remote.",
+   "start_s": 12.015,
+   "end_s": 22.895,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "I got home at one and ate cold rice standing over the rice cooker. Straight out of the pot. With the little paddle.",
+   "start_s": 22.895,
+   "end_s": 28.975,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "The paddle. That's the serving paddle, Mikey.",
+   "start_s": 28.975,
+   "end_s": 32.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "It was the closest thing to my hand! Look, I'd had a night. The only happy person at the bar was the bartender. He had the under, so every brick was money in his pocket. Buzzer goes, he pours himself one and calls it 'a beautiful defensive game.' I wanted to fight him.",
+   "start_s": 32.415,
+   "end_s": 48.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "The worst part is he's kind of right. So where do you even start with fifteen for forty-seven?",
+   "start_s": 48.415,
+   "end_s": 54.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Second quarter. Memphis pulls away, and the bar gets so quiet you can hear the ice machine. And what I kept noticing was what we did after a miss. Same thing. Drive, kick, three, clank. Again. Like a guy trying the same key on a door for the fifth time. Every team has a night where the threes don't drop. I can live with that. What scared me is there was nothing else in the drawer. Five for fourteen at the line. Six fast-break points. Ja and Deni doing everything, and everybody else just cold.",
+   "start_s": 54.415,
+   "end_s": 85.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Give me one possession. The one that made you put the paddle down.",
+   "start_s": 85.055,
+   "end_s": 88.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Ha. There's one everybody's passing around this morning. Deni drives, the paint clogs, he pulls up short, and he's got an open elbow jumper. Wide open. He looks around instead, finds a guy, swings it out. Three. Miss. And I know the math loves threes. But I've watched Deni make that shot. An open look he's comfortable with has to beat a pass into a three we're hitting a third of the time. Right?",
+   "start_s": 88.415,
+   "end_s": 112.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "I actually did the arithmetic on the couch. A three at thirty-two percent is worth about ninety-six cents a shot. An open elbow jumper probably isn't much better than that. So on paper the swing-out wins by a hair. The cost is somewhere else. Memphis knows what's coming every single trip. They can sit in the paint and wait, because nothing else is getting tried.",
+   "start_s": 112.138,
+   "end_s": 134.138,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Oh. Huh. So the shot's fine by itself. The trouble is it's the only shot we've got.",
+   "start_s": 134.138,
+   "end_s": 140.218,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "That's my read. Once the defense can guess, the math stops helping you. And I came in calmer than you. Camara and Cissoko go three for eighteen between them. Two role guys, bad Saturday. No Dame again, no Jrue for the first time all year. I'm not blowing anything up over one night. What I can't shake is halftime. What did the staff see that said, keep doing this?",
+   "start_s": 140.218,
+   "end_s": 164.058,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Same. And we keep acting like we're a three-point team and we live or die by it. Fine. But last night the guys on the floor were Ja, Deni, Sidy. Those are three guys who want the rim. I kept waiting for a timeout where somebody draws up a layup. Maybe it was there and I missed it, I don't know. It felt like we were standing around waiting for the shots to come to us.",
+   "start_s": 164.058,
+   "end_s": 184.698,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So what's the counter? Concrete. Paint's clogged, nothing's falling. What do you run?",
+   "start_s": 184.698,
+   "end_s": 189.898,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Two things, and I flip on which one matters more. One, somebody tells Deni out loud: that elbow jumper is yours, take it. That's a habit, and a new play won't fix a habit. Two, Scoot. He had fifteen and looked like he belonged. A kid that fast and we barely ran? That's the cheapest Plan B we own and it stayed in the box.",
+   "start_s": 189.898,
+   "end_s": 210.325,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "I'd have said one set a quarter that ends at the rim. Is that too polite for you?",
+   "start_s": 210.325,
+   "end_s": 214.778,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "Way too polite. I want it to feel rude.",
+   "start_s": 214.778,
+   "end_s": 217.418,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Fine. Then I'll put a date on it. If I see the same shape in two weeks, forty-plus threes, barely any free throws, no running, I worry out loud. Until then it's a slump with one real crack in it.",
+   "start_s": 217.381,
+   "end_s": 230.661,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "Two weeks. Written down. And the people yelling blow it up can breathe a little. Deni was still attacking at the end. I just want a second gear.",
+   "start_s": 230.661,
+   "end_s": 239.061,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Can I say something nice about Memphis? I loved how boring they were. Ty Jerome goes one for five from three and he's plus sixteen. Zach Edey, the seven-foot-plus giant, plays twenty-two minutes and he's plus twelve. Nobody had a monster night. Everybody just did their job, and it never felt close.",
+   "start_s": 239.824,
+   "end_s": 259.344,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Except Cam Spencer. Off the bench, five of eight from deep, twenty-four and seven assists. The one I can't get out of my head is the loose ball. He scoops it, spins, and buries a three right in Deni's face. Zero hesitation. Like he'd already decided before he touched it.",
+   "start_s": 259.344,
+   "end_s": 275.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "That's a guy with nothing on his mind.",
+   "start_s": 275.264,
+   "end_s": 277.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "And then somebody asks him if he's the best shooter in the league, and he says, 'I think Steph is still in the league, so I gotta give it to him.' Then he goes and says hi to Ja. If he played anywhere else I'd hate him. But a role player who found his one thing and keeps sharpening it? That's my whole religion. It's just Memphis's turn.",
+   "start_s": 277.264,
+   "end_s": 294.064,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "That's very generous for nine in the morning.",
+   "start_s": 294.064,
+   "end_s": 296.811,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "I'm generous to everybody but the glass. Fifty-nine rebounds. That's effort and attention, and it felt soft, and I hate that word.",
+   "start_s": 296.811,
+   "end_s": 304.864,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second, because this surprised me. Portland won the offensive boards, thirteen to eleven. The whole gap is Memphis cleaning up on defense, forty-eight of them. And why forty-eight? Portland missed sixty shots. Miss sixty and somebody's collecting a lot of rebounds. So most of that fifteen-rebound gap is the bad shooting again, just showing up in another column.",
+   "start_s": 304.864,
+   "end_s": 328.664,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Wait, really? So it's the same problem wearing a different hat?",
+   "start_s": 328.664,
+   "end_s": 332.064,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Mostly. Which is awkward, because I came in ready to yell about the glass, and the sheet keeps pointing back at the jumpers.",
+   "start_s": 332.064,
+   "end_s": 338.784,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "See, I'm only half buying it. Edey's out there twenty-two minutes and every board felt like his. They blocked five shots, we blocked two. They were bigger and they played like they knew it. Maybe the number's mostly misses. But watching it, it felt like we were getting moved.",
+   "start_s": 338.747,
+   "end_s": 355.467,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Fair. I'll give you how it felt. The free throws I won't give you. Memphis shot sixteen, Portland shot fourteen. Basically even trips. Memphis made thirteen. You made five. Deni went one for six. That's just cold hands.",
+   "start_s": 355.467,
+   "end_s": 370.987,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Okay, that one I'll eat. One for six is a bad night. Still cost us, though. Make seven of those and it's a fourth quarter instead of a funeral.",
+   "start_s": 370.987,
+   "end_s": 379.387,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Hey, how's your dad taking it?",
+   "start_s": 379.387,
+   "end_s": 381.467,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "That's the weird part. Nothing. He always sends me one word after a loss, and this time, no text. I checked, like, four times.",
+   "start_s": 381.467,
+   "end_s": 389.947,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "jack",
+   "text": "Huh. Good silence or bad silence?",
+   "start_s": 389.947,
+   "end_s": 393.067,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "mikey",
+   "text": "I honestly don't know. Either he's too mad to type one word, or he's saving it for my face. Sunday dinner's tonight. I'll find out over the rice. Sitting down. At a table. Like a person.",
+   "start_s": 393.067,
+   "end_s": 405.947,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Quick Cup stuff before you go practice sitting. The Cup's the in-season tournament, the one where they hand out a trophy in December. They've moved the semis to home courts this year, which is why Memphis gets the Spurs at their place Tuesday. The other semi is Boston at Atlanta, same night. Final's Friday in Indianapolis. Boston got there by beating Detroit, who had no Cade Cunningham and no Jalen Duren, their big man, and Boston won one quarter on the glass thirteen to three.",
+   "start_s": 406.71,
+   "end_s": 434.55,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Thirteen to three. Okay, that's a rebounding problem I'll call one with a straight face.",
+   "start_s": 434.55,
+   "end_s": 439.83,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "jack",
+   "text": "That's what a real glass problem looks like. They've been getting pushed around inside since Duren hurt his hamstring the first week of the season. Ours last night was mostly a jumper problem. I'm sticking with that.",
+   "start_s": 439.83,
+   "end_s": 451.057,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "I'll let you have it until I rewatch the Edey minutes. Okay, the one I actually care about. Steph's expected back Monday in New Orleans, nine games out with a torn oblique. And I want him to play thirty.",
+   "start_s": 451.057,
+   "end_s": 462.07,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Thirty? Off a torn oblique? The guy did one twelve-minute scrimmage.",
+   "start_s": 462.07,
+   "end_s": 466.83,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Hear me out. They went three and six without him. They're eleven and ten, ninth in the West. Ninth means you're not saving anybody for March. March might not come. If you're scared of the injury, sit him. If he's healthy, play him like the season's on fire, because it kind of is.",
+   "start_s": 466.83,
+   "end_s": 482.337,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "jack",
+   "text": "I'll take the other end of that. He scores a lot in very few minutes, which is a ridiculous thing to say about a human being. So you don't need thirty from him. Give him twenty-two and he still gives you plenty. And a guy coming back from an oblique who tweaks it again in December costs you the whole season, ninth place and all.",
+   "start_s": 482.337,
+   "end_s": 500.55,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Okay, the points-per-minute thing is annoying. That's a good argument.",
+   "start_s": 500.55,
+   "end_s": 503.67,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'll meet you somewhere, though. Short leash Monday, then open it up fast. He should be all the way back soon, because a ninth-place team can't afford to ease anybody in for long.",
+   "start_s": 503.633,
+   "end_s": 513.713,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Fine. Twenty-two Monday, thirty by the end of the trip. And he's going to hate every second on that bench. I'm telling you, he'll be pacing in a warmup by the second quarter. I'll watch with one eye on my phone.",
+   "start_s": 513.713,
+   "end_s": 525.153,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Both eyes on the phone. You'll be waiting on one word.",
+   "start_s": 525.153,
+   "end_s": 528.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Ha. Yeah. Both eyes. Okay, that's us. Get up off the couch, Jack.",
+   "start_s": 528.273,
+   "end_s": 533.233,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Go find out what the silence means. Talk soon.",
+   "start_s": 533.233,
+   "end_s": 535.953,
+   "chapter": 3
+  }
+ ],
+ "cost": {
+  "real_usd": 0.7042,
+  "api_usd": 6.4008,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 62,
+    "input_tokens": 124,
+    "output_tokens": 72089,
+    "cache_write": 821428,
+    "api_usd": 4.0278,
+    "cache_read": 209942,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 7,
+    "input_tokens": 14,
+    "output_tokens": 37645,
+    "cache_write": 113920,
+    "api_usd": 1.6688,
+    "cache_read": 22464,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 7,
+    "chars": 8802,
+    "real_usd": 0.7042,
+    "api_usd": 0.7042
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-04T09:25:11Z",
+    "until": "2026-12-06T09:18:27Z"
+   }
+  ]
+ }
+}

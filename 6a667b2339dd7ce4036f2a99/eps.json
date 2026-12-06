@@ -637,5 +637,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205-art1.png",
     "show": "culture",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261205.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261206",
+    "title": "Sports: Sun Dec 6. Blazers' Cup flop, Spencer buries Portland, Lightning round",
+    "description": "Sports (Mikey and Jack): Blazers' Cup flop, Spencer buries Portland and Lightning round.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206.mp3",
+    "audio_bytes": 6541523,
+    "duration_s": 545,
+    "published_utc": "2026-12-06T09:18:27.912706Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261206.episode.json"
   }
 ]
