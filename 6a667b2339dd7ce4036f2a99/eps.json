@@ -661,5 +661,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261206-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261206.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261207",
+    "title": "Builder: Mon Dec 7. Eleven v4 voices, OpenAI Dots, Managed Agents, briefly, AI cracks crypto math, Amazon Ergo, Pacing the frontier, LLM UI smells",
+    "description": "Builder (Christina and Bea): Eleven v4 voices, OpenAI Dots, Managed Agents, briefly, AI cracks crypto math, Amazon Ergo, Pacing the frontier and LLM UI smells.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261207.mp3",
+    "audio_bytes": 15841533,
+    "duration_s": 1320,
+    "published_utc": "2026-12-07T09:32:20.343428Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261207-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261207.episode.json"
   }
 ]
