@@ -673,5 +673,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261207-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261207.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261209",
+    "title": "Work: Wed Dec 9. ChatGPT Ads at $3B, Conflicts Don't Matter?, Polymarket vs Kalshi, Canva Cora vs Adobe, Glass and a Half",
+    "description": "Work (Jack and Bea): ChatGPT Ads at $3B, Conflicts Don't Matter?, Polymarket vs Kalshi, Canva Cora vs Adobe and Glass and a Half.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209.mp3",
+    "audio_bytes": 12792102,
+    "duration_s": 1066,
+    "published_utc": "2026-12-09T09:34:42.342910Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209.episode.json"
   }
 ]

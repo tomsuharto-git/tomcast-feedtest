@@ -1,0 +1,889 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261209",
+ "show": "work",
+ "title": "ChatGPT ads hit a $3B run rate while OpenAI's overall growth stalls",
+ "date": "2026-12-09",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209-art1.png",
+ "duration_s": 1066,
+ "published_utc": "2026-12-09T09:34:42.342910Z",
+ "hosts": [
+  "jack",
+  "bea"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "industry-chatgpt-ads",
+   "tag": "ChatGPT Ads at $3B",
+   "headline": "ChatGPT ads hit a $3B run rate while OpenAI's overall growth stalls",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "industry-omnicom-conflicts",
+   "tag": "Conflicts Don't Matter?",
+   "headline": "Omnicom's CFO plays down client conflicts, pointing to its work for both PepsiCo and Coca-Cola",
+   "start_s": 285.524
+  },
+  {
+   "n": 3,
+   "story_id": "clients-polymarket-fundraise",
+   "tag": "Polymarket vs Kalshi",
+   "headline": "FT: Polymarket's $1B raise at a $20B-plus valuation is held up, with Kalshi's trading volume about 5x higher",
+   "start_s": 495.85
+  },
+  {
+   "n": 4,
+   "story_id": "clients-canva-cora",
+   "tag": "Canva Cora vs Adobe",
+   "headline": "Canva replaces its AI with Cora, an agent, eight months in, as Adobe reports earnings today",
+   "start_s": 669.696
+  },
+  {
+   "n": 5,
+   "story_id": "lightning",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 842.742
+  },
+  {
+   "n": 6,
+   "story_id": "thinking-cadbury",
+   "tag": "Glass and a Half",
+   "headline": "Cadbury's 'Glass and a Half in Everyone': how a belief saved the brand after Gorilla",
+   "start_s": 926.065
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Bea. You sound like you're sitting in a car.",
+   "start_s": 8.995,
+   "end_s": 11.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "I am sitting in a car. In the parking lot outside my studio. The studio is now a place I have feelings about.",
+   "start_s": 11.955,
+   "end_s": 19.635,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "jack",
+   "text": "The rent?",
+   "start_s": 19.635,
+   "end_s": 20.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "The rent. I finally called Christina last night, like I promised her. I read her the January number out loud. She went quiet for a second. Then she said, okay, what are you actually paying for in there?",
+   "start_s": 20.435,
+   "end_s": 34.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "jack",
+   "text": "That's a good friend. What'd you tell her?",
+   "start_s": 34.195,
+   "end_s": 36.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "The light. And she said, you're paying a third more for light? And I said, in January, yes. Then I hung up and just sat with that for a while. Anyway. How's your Wednesday?",
+   "start_s": 36.515,
+   "end_s": 50.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "jack",
+   "text": "I've got a small confession. There's an Adobe earnings call on my calendar, and it's the most exciting appointment I have this week. I'd ask you not to make anything of that.",
+   "start_s": 50.515,
+   "end_s": 60.715,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Oh, I'm absolutely making something of that.",
+   "start_s": 60.715,
+   "end_s": 64.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Fine. Chew on this instead. OpenAI sells ads inside ChatGPT now, and the ad business is being described with a big run rate number.",
+   "start_s": 64.475,
+   "end_s": 73.755,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Wait. Run rate. Translate that for the creative sitting in the car.",
+   "start_s": 73.755,
+   "end_s": 77.755,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Run rate means you take a slice of sales and stretch it out to a full year. Here's the catch. The slice is Cyber Monday. One giant shopping day, stretched across a whole year. That takes a while to become a steady number. So my hunch, and it's only a hunch: ads are the plan to fix the growth problem. And advertisers are being asked to pay for the fix.",
+   "start_s": 77.755,
+   "end_s": 100.035,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Ha. I fall for every demo. Every single one. And even I hear one Cyber Monday times a year and think, okay, that's a demo.",
+   "start_s": 100.035,
+   "end_s": 108.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "jack",
+   "text": "But I don't want to wave it off either. Here's what I think is going on underneath. Search advertising is moving house. For twenty years brands paid to show up when somebody typed a question into Google. Now the question goes in a chat box. If you pay to be there when the answer gets given, you're building mental availability. That just means being the brand that comes to mind when somebody's about to buy. It's distribution. Boring, and it works.",
+   "start_s": 108.558,
+   "end_s": 135.798,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Okay, I'll give you the change of address. Money follows the question. But push it one more step. If anybody with a credit card can buy a spot in the answer, everybody's in the answer. The box fills up. So how does somebody pick from that list? The name they walked in with. If I type a brand's name into the box, there's no auction at all. Paying gets you on the list. Culture gets you picked off it.",
+   "start_s": 135.798,
+   "end_s": 161.678,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "jack",
+   "text": "Okay, but here's my question. Where did people learn the name they walk in with? A lot of the time it's from being on every shelf and every TV for twenty years. You'd call that culture. I'd call a lot of it distribution that happened a long time ago.",
+   "start_s": 161.678,
+   "end_s": 177.238,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Some of it, sure. But these machines read what people say online. What gets talked about is what gets repeated back.",
+   "start_s": 177.238,
+   "end_s": 184.798,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Then the biggest brands get talked about the most. And the little guy gets named less. For a challenger, the paid slot might be the only way in. That cuts against you. But you got me on the full box. If everyone can buy the slot, the slot stops being an edge. I'll keep that part.",
+   "start_s": 184.798,
+   "end_s": 201.518,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Tom, here's where this lands on your agency. You've got lines floating around for the platform. Culture is the product. Culture that converts like ads used to. Right now those lines are a poster on the wall. A chatbot that hands out answers is where 'converts' actually gets tested. Does the machine say your client's name or not?",
+   "start_s": 201.481,
+   "end_s": 223.001,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "jack",
+   "text": "And XRP is the live case. Say a creator makes something great about it. So what's the mechanism? How does a creator change what a chatbot answers?",
+   "start_s": 223.001,
+   "end_s": 232.601,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "Honestly? I don't know, and I wouldn't tell a client it works until someone checks. So I'd test it before anyone writes a slide about it. Take the twenty questions an XRP buyer would really ask. Ask them in a few of these engines every week. Write down whether XRP gets named, and what's said around it. Do it now for a baseline, then again after the creators publish. Same test for any Adobe video that's meant to get picked up when someone asks a machine about creative tools.",
+   "start_s": 232.601,
+   "end_s": 262.721,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "jack",
+   "text": "I'd add one column. Count how many of the names that come up are big brands that would've been named anyway. And somebody at Adobe has to own that check, or those videos are a nice line on an invoice.",
+   "start_s": 262.721,
+   "end_s": 274.521,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "bea",
+   "text": "Wallpaper for robots.",
+   "start_s": 274.521,
+   "end_s": 277.001,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "jack",
+   "text": "So, Tom. Is your agency the one that gets brands named in the answer? I don't know. Neither of us does. That one's yours.",
+   "start_s": 277.001,
+   "end_s": 284.761,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Speaking of who gets named. Explain the Omnicom thing to me slowly. Holding company money talk makes my eyes go soft.",
+   "start_s": 285.524,
+   "end_s": 293.844,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Omnicom is one of the giant holding companies. It owns dozens of agencies, and it swallowed IPG, another giant, about a year ago. Now it works for rival brands under one roof, and it says clients mind that less than they used to.",
+   "start_s": 293.844,
+   "end_s": 308.084,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Both? Under one roof? How does that even work?",
+   "start_s": 308.084,
+   "end_s": 311.924,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Separate teams. Separate buildings. Walls between them. And I half believe it. I think conflicts are mostly a sales objection. Something a client pulls out when it wants a reason to say no. But a holding company gets paid to say the walls hold.",
+   "start_s": 311.924,
+   "end_s": 326.404,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Okay, at that size I'll give you the wall. Thousands of people, different floors, fine. But Tom, your agency calls itself a system for building cultural force. That comes from a point of view. Now picture the same six people in the same room. Monday they make the loud thing for one client. Tuesday they make the loud thing for its rival. The wall has to be inside their heads. And nobody builds a wall in there.",
+   "start_s": 326.404,
+   "end_s": 352.484,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Point of view is doing a lot of work in that sentence. What does a sportsbook actually need? Mostly to be remembered right when somebody's about to place a bet. Two betting brands are chasing the same person. So a lot of the thinking is shared.",
+   "start_s": 352.484,
+   "end_s": 366.244,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Which is exactly why you can't do both! If the thinking's shared, you're handing one client's best idea to the other one.",
+   "start_s": 366.244,
+   "end_s": 372.964,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Here's why it matters for you, though. Tom, Polymarket is the prediction market, where people bet on how real events turn out, and it's some of your best-known work. So picture a big sports betting app like FanDuel calling. The first thing they'd ask is who else is in the building.",
+   "start_s": 372.964,
+   "end_s": 389.044,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "So somebody else's conflict is your front door, Tom. I love that.",
+   "start_s": 389.044,
+   "end_s": 393.924,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Maybe. But that call forces the question. Are FanDuel and Polymarket rivals? I don't know. Nobody's shown me a deal between them. So you might be writing a rule for a conflict that doesn't exist.",
+   "start_s": 393.887,
+   "end_s": 406.367,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "So ask them. Early, and nicely. If FanDuel says it's a conflict, great, now you know what they think a conflict is.",
+   "start_s": 406.367,
+   "end_s": 414.367,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Then write the rule before a pitch writes it for you. My test is plain. Would the two clients be fighting for the same customer in the same week? If yes, pick one. If no, take both.",
+   "start_s": 414.367,
+   "end_s": 426.767,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "See, that's a sales question. That's the question Omnicom asks. Tom, your question should be: could your team make loud, opinionated work for both, and mean it with each one? Prediction markets, sportsbooks, crypto. That's three different fights. Run the test on each.",
+   "start_s": 426.767,
+   "end_s": 445.567,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Except the first thing the FanDuel people will ask is who else is in the building. Before a single question about the work. So I'd write it in two parts. One, which categories you won't take both sides of. Two, what you say out loud to the second client. That second part is the one that costs you the pitch.",
+   "start_s": 445.567,
+   "end_s": 464.127,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Okay. Two parts. I can live with two parts.",
+   "start_s": 464.127,
+   "end_s": 467.407,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "jack",
+   "text": "And I'll say this from my own kitchen. Some weeks my phone doesn't ring. A principle looks different when there's a number sitting next to it.",
+   "start_s": 467.407,
+   "end_s": 475.887,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "bea",
+   "text": "I read Christina a number out loud last night. I know exactly how that feels. Write it down now anyway, Tom, while it costs nothing. And here's a prediction. The first time your agency says no on principle, it ends up in the creds as a selling point.",
+   "start_s": 475.887,
+   "end_s": 491.447,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Only if the work is good enough that people think you were right to say no.",
+   "start_s": 491.447,
+   "end_s": 495.087,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "And Polymarket's having a week. You do the money part, I'll do the feelings.",
+   "start_s": 495.85,
+   "end_s": 500.17,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Polymarket is having a week, and the worry is Kalshi. Kalshi is the other big prediction market, the one that's regulated here in the US. Kalshi did about a hundred and twenty-four billion dollars of trading in November. That's the number everyone keeps putting next to Polymarket.",
+   "start_s": 500.17,
+   "end_s": 516.81,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Oof. That's a huge gap.",
+   "start_s": 516.81,
+   "end_s": 519.13,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "And Kalshi is ahead on funding too. The second worry is Washington. There's a defense bill in the Senate. It bars troops and spies from trading on classified information on these markets. And the way it defines a prediction market includes sports. So my read, and I could be wrong: a gap that size is a distribution problem. How many moments in somebody's week make them think of Polymarket? And how easy is it to place a bet once they do? A better film helps with the first question. It can't touch the second.",
+   "start_s": 519.13,
+   "end_s": 550.81,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "I hate that I agree with the diagnosis. I really do. But here's what I'd fight for. Polymarket's edge was never the plumbing. It was being the tab everybody had open when something enormous happened. That's the asset. The place where the conversation lives. And if it turns into a slightly smaller Kalshi, it's got no story left at all.",
+   "start_s": 550.81,
+   "end_s": 572.33,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. Chasing Kalshi on distribution might cost them the one thing Kalshi can't copy.",
+   "start_s": 572.33,
+   "end_s": 579.77,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Right, so the next piece of work has to keep the heat but land somewhere ordinary. A regular week. Somebody making a call about something small and normal, not an election night.",
+   "start_s": 579.77,
+   "end_s": 591.37,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Then get specific. What's the ordinary moment? Where's the person? What are they deciding? What do they do next? Because if the answer is 'they think it's cool,' that's the part I said ads can't fix.",
+   "start_s": 591.37,
+   "end_s": 603.69,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Sports is the obvious room. A game on a weeknight. A regular one, nowhere near the championship. That's a new buying situation for you, and it keeps my conversation-first thing.",
+   "start_s": 603.653,
+   "end_s": 615.173,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "And that's exactly the room the senator is looking at. That's my problem with leaning on heat. A senator reading the deck wants to know who's using this and why. Cool doesn't answer that. New people, in a situation you can name? That answers it.",
+   "start_s": 615.173,
+   "end_s": 630.213,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "bea",
+   "text": "So, Tom. Polymarket is a client of yours, and it's the one in the middle of your creds. That's worth keeping in mind for whatever you build next.",
+   "start_s": 630.213,
+   "end_s": 638.693,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Which is a headline-week number. Great on a slide. But it's a snapshot. I'd want the next piece to prove reach into moments that didn't belong to Polymarket before.",
+   "start_s": 638.693,
+   "end_s": 648.613,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "bea",
+   "text": "And I'd want it to prove it's still where the conversation happens, just in more places. I think you can fold those into one story. Jack thinks I'm early again.",
+   "start_s": 648.613,
+   "end_s": 658.373,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "jack",
+   "text": "You are a little early. But it's a good bet. Tom, before you build anything, ask their team which proof the investors keep bringing up. Then build to that.",
+   "start_s": 658.373,
+   "end_s": 668.933,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Okay, Adobe tonight. But first, Canva did something yesterday and I only half understand it. What's Cora?",
+   "start_s": 669.696,
+   "end_s": 677.496,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Okay, picture this. You open Canva, and there's a button in the top corner. You type, make me a launch campaign for my little company. And instead of painting you one flat picture, it builds the thing out of real pieces. Text boxes, shapes, photos, all stuff you can grab and drag around afterwards.",
+   "start_s": 677.496,
+   "end_s": 696.816,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "jack",
+   "text": "From one photo of water bottles?",
+   "start_s": 696.816,
+   "end_s": 699.136,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "And the backstory's kind of brutal. Their last AI launched in April. Usage tripled almost overnight. With that many people on the platform, it got too expensive to run. They paused it in August and rebuilt. Now they say Cora's ninety-five percent cheaper.",
+   "start_s": 699.136,
+   "end_s": 715.536,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Cheaper than what, though?",
+   "start_s": 715.536,
+   "end_s": 717.136,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Than their own April version. That's the only comparison.",
+   "start_s": 717.136,
+   "end_s": 720.336,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "jack",
+   "text": "So a company grading itself against its own worst quarter. Fine. Here's the move I care about. Cora goes to everybody, free users included. People who open Canva a few times a month to make a birthday flyer. When one of them needs something made, Canva is the first thing they think of and the easiest thing to open. That's reach. So my question for Adobe tonight: is Firefly, Adobe's answer to this, that easy to think of for somebody who isn't a designer? The stock's sitting around two twenty-six. That's under where it's been. Who's taste for, though? Most of those two hundred million want the first ninety percent and then they're done. If Adobe's pitch is 'the machine can't do taste,' that's a nice answer for people who already pay Adobe. It does nothing for the person with a bake sale flyer due Thursday who never thinks of Firefly.",
+   "start_s": 720.336,
+   "end_s": 770.656,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "bea",
+   "text": "But look at what Canva did. Whoever made the template you start from gets paid. That's Canva buying craft. Because the flat generated picture was the slot machine nobody wanted.",
+   "start_s": 771.019,
+   "end_s": 782.459,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Hm. Creators getting paid inside the product. So the creators are doing reach work. That's closer to your side than I'd like.",
+   "start_s": 782.459,
+   "end_s": 791.259,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "bea",
+   "text": "I'll take closer. Closer is a win.",
+   "start_s": 791.259,
+   "end_s": 793.899,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "jack",
+   "text": "So, Tom. Adobe is reorganizing, quietly. E-Man is the exec who'll run strategy, so he's the one to watch. They brought in VaynerMedia, another agency, for creator work, and that's reportedly going badly. And your agency has no December scope. That's a shaky spot.",
+   "start_s": 793.899,
+   "end_s": 811.899,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 11,
+   "speaker": "bea",
+   "text": "But Cora hands him a reason to be in the room. The Firefly-plus-creators thinking behind the Super Bowl idea, creators reimagining the game through their own little corner of culture. That's Adobe's answer to a button that makes eight of everything.",
+   "start_s": 811.899,
+   "end_s": 826.459,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 12,
+   "speaker": "jack",
+   "text": "And E-Man has ghosted you before. So don't ask for a meeting cold. After tonight's call, send him two lines on what Cora means for Firefly. Then ask him one thing. What would he want people to do differently? If he names a number he can check, you've got a meeting.",
+   "start_s": 826.459,
+   "end_s": 841.979,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Quick ones. TBWA Media Arts Lab, Apple's own dedicated agency, just named its first chief creative officers in LA. Tom, that's your backyard. They're shopping for the same kind of talent you are.",
+   "start_s": 842.742,
+   "end_s": 856.342,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Uber has a quiet holiday ad. A Christmas Eve ride home, to a Billie Eilish song. It's selling Women Preferences. That's the setting where women riders and drivers can ask to be matched with women. I like it because it tells you exactly what to go do.",
+   "start_s": 856.342,
+   "end_s": 871.062,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "bea",
+   "text": "A product feature with a heartbeat. Okay. Now a grim one. Somebody put together a list of brands that died this year and what went wrong.",
+   "start_s": 871.062,
+   "end_s": 880.742,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I'll read that one like the obituaries. Slowly. Looking for people I knew.",
+   "start_s": 880.742,
+   "end_s": 885.622,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Ha. Dark, Jack. Next. Qivalis launched a stablecoin called EURqi. It's a digital token pegged to the euro, and thirty-seven European banks are backing it.",
+   "start_s": 885.622,
+   "end_s": 897.782,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "jack",
+   "text": "So banks are walking into cross-border payments. Tom, that's the same ground XRP wants to stand on, and I'd bet its proof story just got a tougher room.",
+   "start_s": 897.782,
+   "end_s": 906.982,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Congress backed off its proposed definition of what counts as a prediction market. So the ground under Polymarket moved again.",
+   "start_s": 906.982,
+   "end_s": 914.102,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "jack",
+   "text": "It moves every week. And last one. Trump is threatening to pull foreign aid if the government shuts down. Tom, your Gates work touches that world. Does it change how you'd talk about it?",
+   "start_s": 914.102,
+   "end_s": 925.302,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay, one bigger thought to end on. Do you remember the Cadbury gorilla?",
+   "start_s": 926.065,
+   "end_s": 931.265,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Everybody in the business remembers the gorilla. 2007. A gorilla sitting at a drum kit, playing. For a chocolate bar. The agency Fallon made it, and it did what ads almost never do. People talked about it for years.",
+   "start_s": 931.265,
+   "end_s": 945.825,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "bea",
+   "text": "And then they spent years trying to make another one. Which, according to a great episode of ON Strategy, the podcast, is what knocked them off center. Add a hostile takeover by Kraft in 2010, and the brand lost the thread. Then their agency VCCP brought them back to one belief. There's a glass and a half in everyone. Generosity. They've run it since 2018. And it won the big effectiveness prize in the UK.",
+   "start_s": 945.825,
+   "end_s": 974.865,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "jack",
+   "text": "And that's the prize I care about. It means people bought more. Tom, this is where your agency comes in. Every agency wants a gorilla. The trap is chasing the next one instead of knowing what thread you're pulling.",
+   "start_s": 974.865,
+   "end_s": 988.385,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "bea",
+   "text": "And right now the creds are being rebuilt. That's the moment to decide what the thread is. But the Belief part of your framework is still blank.",
+   "start_s": 988.385,
+   "end_s": 996.945,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Audacity is a tone. Lots of agencies could say it. A belief is something you'd turn down work over. Which, hey, you're about to find out with FanDuel. Your files have candidates. Safe is the most expensive strategy. Provocation beats permission. My test: which one would a client in the room argue with? If nobody could disagree, it won't hold anything up.",
+   "start_s": 996.945,
+   "end_s": 1019.985,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "bea",
+   "text": "A couple of weeks ago I said that when your agency finally writes its sentence, it'll be about something it made. I'm sticking with that. So lay Polymarket, XRP and Firefly on a table first. Ask what they already prove. Then have the two-person conversation your framework asks for.",
+   "start_s": 1019.985,
+   "end_s": 1038.785,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "jack",
+   "text": "So, for your week. Ask the chatbots whether your clients get named, before you sell anyone on getting them named. And write down the conflict rule and the belief now, before a pitch writes them for you.",
+   "start_s": 1038.988,
+   "end_s": 1050.828,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "bea",
+   "text": "And Jack, enjoy your hot date with the earnings call.",
+   "start_s": 1050.828,
+   "end_s": 1054.668,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Go pay for your light. See you, Tom.",
+   "start_s": 1054.668,
+   "end_s": 1056.748,
+   "chapter": 6
+  }
+ ],
+ "cost": {
+  "real_usd": 1.3177,
+  "api_usd": 10.9,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 67172,
+    "cache_write": 268862,
+    "api_usd": 3.499,
+    "cache_read": 22936,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 135,
+    "input_tokens": 302,
+    "output_tokens": 138352,
+    "cache_read": 1097267,
+    "cache_write": 979457,
+    "api_usd": 5.4117,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 309624,
+    "output_tokens": 19896,
+    "api_usd": 0.2109,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 12,
+    "chars": 16471,
+    "real_usd": 1.3177,
+    "api_usd": 1.3177
+   },
+   {
+    "kind": "background",
+    "calls": 5,
+    "real_usd": 0.0,
+    "api_usd": 0.4607,
+    "since": "2026-12-06T09:32:42Z",
+    "until": "2026-12-09T09:34:42Z"
+   }
+  ]
+ }
+}
