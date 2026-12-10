@@ -1,0 +1,989 @@
+{
+ "schema": 1,
+ "guid": "tomcast-builder-20261210",
+ "show": "builder",
+ "title": "Nano Banana 3 can take an image apart and edit it piece by piece",
+ "date": "2026-12-10",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210-art1.png",
+ "duration_s": 1148,
+ "published_utc": "2026-12-10T09:28:13.236653Z",
+ "hosts": [
+  "christina",
+  "bea"
+ ],
+ "speech_start_s": 9.425,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "b1-nano-banana-calendar",
+   "tag": "Nano Banana 3 + Calendar",
+   "headline": "Nano Banana 3 can take an image apart and edit it piece by piece. That's the logo job on Tom's 2027 calendar",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "b2-ui-smells-slop-police",
+   "tag": "UI Smells + Slop Police",
+   "headline": "A 1,150-point list of 'LLM UI smells' is a ready-made test set for Slop Police",
+   "start_s": 324.834
+  },
+  {
+   "n": 3,
+   "story_id": "b3-try-prompt-audit",
+   "tag": "Audit Your CLAUDE.md",
+   "headline": "Something to try: /doctor prompt-audit, a report on your instruction files that changes nothing until you say so",
+   "start_s": 531.4
+  },
+  {
+   "n": 4,
+   "story_id": "n1-ai-cryptography",
+   "tag": "AI Cracks Crypto",
+   "headline": "Anthropic and OpenAI say unreleased models found weaknesses in internet cryptography. Anthropic now bans using Claude to break it",
+   "start_s": 760.366
+  },
+  {
+   "n": 5,
+   "story_id": "n2-pretraining-curve",
+   "tag": "Anthropic's Loss Curve",
+   "headline": "Anthropic publishes its pretraining-loss curve, from Claude 1 through three unreleased models",
+   "start_s": 894.932
+  },
+  {
+   "n": 6,
+   "story_id": "n3-muse-whatsapp",
+   "tag": "Muse vs WhatsApp Gate",
+   "headline": "Meta's Muse launches in the EU as the UK opens a probe into Meta blocking rival AI agents from WhatsApp",
+   "start_s": 1017.978
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi Tom. Bea's here. And for the record, she called me last night. Like she said she would.",
+   "start_s": 9.425,
+   "end_s": 15.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "I said I'd call, and I called! Somebody frame it.",
+   "start_s": 15.505,
+   "end_s": 19.105,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "At ten forty. I was in bed eating cereal out of a mug.",
+   "start_s": 19.105,
+   "end_s": 23.185,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "That's prime time. Nobody's honest before ten.",
+   "start_s": 23.185,
+   "end_s": 26.385,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "We talked for an hour and fifteen minutes. The rent got maybe six of them. Every time I got close, you started talking about clay.",
+   "start_s": 26.385,
+   "end_s": 34.305,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Because you kept asking about clay!",
+   "start_s": 34.305,
+   "end_s": 36.865,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "I asked once. And then you said the word 'mattress' and changed the subject.",
+   "start_s": 36.865,
+   "end_s": 41.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Okay. Fine. Tom, I took a freelance job this week. A mattress brand. For years I've told everyone I only say yes when the brief is interesting. The brief is a mattress. It's a nice mattress! But I said yes because of a number. And the weird part is it felt... fine? Easy, actually. That's the bit that bugs me.",
+   "start_s": 41.505,
+   "end_s": 64.945,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Wait, which part bugs you? That you took it, or that you didn't feel anything?",
+   "start_s": 64.945,
+   "end_s": 69.585,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "The second one. I think. Ask me again after the shoot.",
+   "start_s": 69.585,
+   "end_s": 73.745,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "You described that mattress to me for ten minutes. Like it was a short film.",
+   "start_s": 73.745,
+   "end_s": 77.905,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "It's very supportive. It will be the most beautiful mattress anyone has ever been sold. Anyway.",
+   "start_s": 77.905,
+   "end_s": 86.145,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Anyway. So at one in the morning you also texted me 'TOM'S CALENDAR' in all caps, with a link to something called Nano Banana 3. Explain the banana.",
+   "start_s": 86.145,
+   "end_s": 97.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Ha. Okay. Nano Banana is Google's image model, and the new one is built around editing. Picture a stack of see-through sheets. It pulls a picture apart into layers like that, so you change one sheet and everything else stays exactly where it was. It also does clean cutouts with nothing behind them. People wanted this.",
+   "start_s": 97.505,
+   "end_s": 117.185,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "And why does that make you yell about Tom's calendar?",
+   "start_s": 117.185,
+   "end_s": 120.225,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Because Tom has a chore with exactly this shape. His family calendar for 2027. He takes real family photos, paints them in Firefly, Adobe's image tool, and then a step he built pastes the real faces back on top. And some of those paintings still have clothing logos in them. A Timbers badge on the March selfie, and a Trail Blazers logo on the February one, the family by the water. They need to go.",
+   "start_s": 120.188,
+   "end_s": 146.108,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "Couldn't he just ask Firefly to make the picture again, minus the logo?",
+   "start_s": 146.108,
+   "end_s": 150.268,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "He could. But then it repaints everything. New water, new light, maybe a little glow nobody asked for. And Tom wrote himself a style guide. Paint the real scene lightly. No invented backgrounds. No glow. A tool that redoes the whole scene to fix one shirt breaks his own rules. A tool that only touches the shirt keeps them. And if it nudges a face a little? His face step puts the real face back anyway. The scary part is already covered.",
+   "start_s": 150.268,
+   "end_s": 180.668,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "Okay, that's tidy. So what would he actually do?",
+   "start_s": 180.668,
+   "end_s": 184.828,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "Okay, picture this. One painting, one edit. Tom asks Claude to take the February painting, paint out the logo, leave the shirt as plain fabric, and touch nothing else. Then he puts it next to the Firefly original and flips back and forth. One evening. If it's bad, he's out one evening.",
+   "start_s": 184.828,
+   "end_s": 204.348,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "Okay, a question. A painted shirt has a little wobble in it, right? Folds that aren't even, a spot where the brush got tired. If the model drops in a perfect clean patch of blue, doesn't that read as a sticker? Even if the color matches exactly?",
+   "start_s": 204.348,
+   "end_s": 220.188,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "bea",
+   "text": "Yeah. Honestly, that's the most likely way it fails. Too clean. Like a patch ironed onto a painting.",
+   "start_s": 220.188,
+   "end_s": 227.388,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "So Tom, don't just zoom in on the shirt. Stand back. Squint at the whole page from across the room, the way somebody sees it on a kitchen wall in January. If your eye goes straight to the shirt, it didn't work. Even if it's technically perfect.",
+   "start_s": 227.351,
+   "end_s": 242.951,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "bea",
+   "text": "I love the squint test. And I'd add one move. If it looks stamped on, ask once more for the fabric to match the brushwork around it. Soft, a bit uneven. Then stop. Two tries and done. Anything past that is how I lose a weekend.",
+   "start_s": 242.951,
+   "end_s": 260.431,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "Is this where I bring up the app that was going to tell you which leftovers were still safe to eat?",
+   "start_s": 260.431,
+   "end_s": 265.431,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "bea",
+   "text": "That project is resting. With honor. In the folder.",
+   "start_s": 265.431,
+   "end_s": 270.311,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "Bea's graveyard, Tom. A folder of almost-finished things. It's a big folder.",
+   "start_s": 270.311,
+   "end_s": 276.231,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "bea",
+   "text": "Which is exactly why I like this one. It's a finishing job. Logo gone, page done. And I think that's where a tool like this is best. The quiet helper between two other steps, and nobody calls it the star. That's its spot in Tom's calendar too. Right between Firefly and the faces.",
+   "start_s": 276.231,
+   "end_s": 295.111,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "christina",
+   "text": "You know what it reminds me of? For a few years, every one of these tools sold the dream of a picture out of nothing. And nobody who works with pictures works that way. Tom wants the portrait he already has, minus the Blazers. Retouchers, the people who clean up photos by hand, have done that job forever. It took the machines a while to want the boring job.",
+   "start_s": 295.111,
+   "end_s": 317.911,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 29,
+   "speaker": "bea",
+   "text": "The boring job is the whole job. Tom, one shirt. Then tell us if it squints right.",
+   "start_s": 317.911,
+   "end_s": 324.071,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Speaking of things that come out too clean. Did you see the list going around this week?",
+   "start_s": 324.834,
+   "end_s": 329.554,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Which list? You always have a list.",
+   "start_s": 329.554,
+   "end_s": 332.194,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Someone wrote down all the giveaways that a website was designed by Claude. Tell after tell. It took off on Hacker News, the site where programmers vote links up. My two favorites. First, the eyebrow: that tiny all-caps label, in typewriter-looking letters, sitting on top of a headline.",
+   "start_s": 332.194,
+   "end_s": 350.994,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Oh no. I know the eyebrow. I've shipped the eyebrow. Probably twice.",
+   "start_s": 350.994,
+   "end_s": 358.594,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "christina",
+   "text": "And the other one is copy that leaks. Like a line on some little tool that says 'All files processed locally in your browser.' Nobody asked. It's the machine explaining its homework to you.",
+   "start_s": 358.594,
+   "end_s": 370.994,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Ha. But why does this blow up? Small labels being bad is a design-nerd argument.",
+   "start_s": 370.994,
+   "end_s": 376.994,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Because people were hungry for words for a feeling they already had. You land on a page, everything's fine, and somehow nobody's home. Every era gets one of these lists, back to the people who made fun of every flyer set in the same default font. Once you have a name for it, you can't unsee it.",
+   "start_s": 376.994,
+   "end_s": 396.274,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Okay, so this is basically a free test kit for Slop Police. Tom's own reviewer. You point Claude at a page or a draft or an image, and it pushes the thing away from generic AI mush. And the clever part is it has no house style. It doesn't care whether you used an eyebrow. It asks whether somebody decided on it.",
+   "start_s": 396.274,
+   "end_s": 417.634,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Which is why I'd be careful with this list. The second it turns into a ban list, it's a new uniform. Every site scrubs its eyebrows, and the next wave of mush just steps around the list. So every smell should become a question for the maker. Did anyone choose this eyebrow? If Tom says yes, here's why, for this page, it passes. If the answer's a shrug, that's the catch.",
+   "start_s": 417.634,
+   "end_s": 442.594,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "bea",
+   "text": "I'm mostly with you. But I'd push on one. The 'processed locally in your browser' line? Flag it hard, every time. Nobody chooses that sentence. The machine is clearing its throat.",
+   "start_s": 442.557,
+   "end_s": 455.517,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "christina",
+   "text": "Unless it's a privacy tool! If the whole point is that your files never leave your laptop, that's the best sentence on the page.",
+   "start_s": 455.517,
+   "end_s": 463.197,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Ugh. Okay, yeah. Then the question is just, does this sentence belong on this tool? Which is your question again. Fine. You win this one.",
+   "start_s": 463.197,
+   "end_s": 473.437,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "christina",
+   "text": "I'll take it. I'd still be terrified to run it on my newsletter. I'd find out how much I do out of habit.",
+   "start_s": 473.437,
+   "end_s": 479.757,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Ha. Okay, and this one's a little embarrassing for all of us. Tom, Slop Police has been built since early November. It has its own tests. And the last note on it says, basically, 'waiting on Tom's live test.' That's where it stopped. So pick one ordinary page you made with Claude. Nowhere near your best. Ask Claude to run Slop Police on it and see if it catches an eyebrow.",
+   "start_s": 479.757,
+   "end_s": 505.277,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "christina",
+   "text": "And if it doesn't?",
+   "start_s": 505.277,
+   "end_s": 506.717,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Even better, honestly. That page becomes its first practice case. And here's what I'd build with it: take the smells from this list, turn each one into a 'did you choose this?' question, and add them to the design side as practice cases. But the live test comes first. One page.",
+   "start_s": 506.717,
+   "end_s": 525.037,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "christina",
+   "text": "I think it finds at least one thing Tom never decided on. And he'll be a little delighted.",
+   "start_s": 525.037,
+   "end_s": 530.637,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Which leads right into what Tom asked us flat out this week. What should I be trying that I'm not using?",
+   "start_s": 531.4,
+   "end_s": 537.72,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Great question. Shame he asked you.",
+   "start_s": 537.72,
+   "end_s": 540.52,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Rude. Okay. There's a check built into Claude Code called the prompt audit. It lives inside Claude Code's doctor check, the one that looks over your setup. Picture a home inspector. He walks through your house with a clipboard and doesn't touch a thing. At the end he hands you a list. This note was written for an old model. This one points at a file that moved. These two say opposite things. Then you decide what gets fixed.",
+   "start_s": 540.52,
+   "end_s": 567.88,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Wait, what's the house? What's it actually inspecting?",
+   "start_s": 567.88,
+   "end_s": 571.56,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "The notes Tom's written telling Claude how to behave. Always do this, never do that, here's my taste. Agentcy, his strategy colleague, runs on a pile of those files. His method, how to review, how to learn from him. Claude reads them every time. The audit reads them too, and writes a report with suggested edits. Nothing changes until Tom says so.",
+   "start_s": 571.56,
+   "end_s": 595.32,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "christina",
+   "text": "That's the part I like. A tool that hands you a list and waits. Which is Agentcy's whole personality, isn't it? It stops early and hands Tom its thinking.",
+   "start_s": 595.32,
+   "end_s": 605.48,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Same manners. So, small version. One folder, one task, one receipt. Tonight Tom opens Claude Code and says: run the prompt audit on just my Agentcy skill folder. And I'll be straight, it won't kick off by itself at 2am. He starts it. In the morning he reads the report the way he reads Agentcy's stop notes. What looks right. What's unsure. And he applies nothing yet.",
+   "start_s": 605.48,
+   "end_s": 632.6,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "christina",
+   "text": "Why Agentcy, though? It sounds like the tidiest thing he has.",
+   "start_s": 632.6,
+   "end_s": 636.6,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "It is tidy! But it's alive. It keeps changing. There's a whole new mode where his app Playbook hands it jobs. So those rules were written on different days by slightly different versions of Tom. Some of them are definitely arguing by now.",
+   "start_s": 636.6,
+   "end_s": 651.88,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "christina",
+   "text": "And why this week? Is something actually broken?",
+   "start_s": 651.923,
+   "end_s": 655.123,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "bea",
+   "text": "More of a nudge. This week's update stops loading a skill if the label block at the top of its file gets enormous, and the status screen tells you which file. Tom's almost certainly fine. But it tells you Claude Code is getting stricter about these files. Good week to look.",
+   "start_s": 655.123,
+   "end_s": 672.163,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "christina",
+   "text": "That's so tender, though. It's every style guide I ever wrote for an editor. Half the rules were dead the week I wrote them, and nobody told me. So here's what I actually want to know. Do more rules make Claude better? Or do they just make us feel better?",
+   "start_s": 672.163,
+   "end_s": 690.003,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Honestly? Nobody knows for sure. My bet is that a huge rulebook mostly makes us feel safe. Pages and pages of rules get skimmed, and half of them go stale the week after you write them. A short file you actually believe in probably does more.",
+   "start_s": 690.003,
+   "end_s": 706.643,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "christina",
+   "text": "Ha. So Tom should cut everything?",
+   "start_s": 706.643,
+   "end_s": 709.283,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "bea",
+   "text": "No! I wouldn't cut everything. I'd keep the rules nothing else will catch, like never send anything without asking first. I'd keep each main instruction file short, too.",
+   "start_s": 709.283,
+   "end_s": 720.643,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "christina",
+   "text": "Okay, then my question for Tom. Say the report comes back with a pile of findings and he could only keep eight rules. Which one does he grab first? Because whatever he reaches for without thinking is probably the real Agentcy.",
+   "start_s": 720.643,
+   "end_s": 735.203,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 16,
+   "speaker": "bea",
+   "text": "Oh, that's good. I'd do both. When the report lands, he marks every finding keep, cut or not sure, and reads the cuts twice. Then he writes your eight at the top of the page. The deciding is the rep. Taste is knowing what to delete.",
+   "start_s": 735.203,
+   "end_s": 751.843,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 17,
+   "speaker": "christina",
+   "text": "And it's free housekeeping. Nobody's selling him anything.",
+   "start_s": 751.843,
+   "end_s": 755.363,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 18,
+   "speaker": "bea",
+   "text": "Worst case, he learns Agentcy is clean. That's a rep too.",
+   "start_s": 755.363,
+   "end_s": 759.283,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Can we do the big one? I've read that statement four times.",
+   "start_s": 760.366,
+   "end_s": 764.206,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Please. And I'm putting the demo voice down for this, because I read it three times and still couldn't tell you what they found.",
+   "start_s": 764.206,
+   "end_s": 771.806,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Which is the story, honestly. Anthropic and OpenAI, who fight over everything, put out one joint statement. Their researchers were testing models nobody can use yet, and each found weaknesses in some of the math that protects the internet. The locks on your bank, your messages, all of it. They say it's in the math itself, it's always been there, and it's no immediate danger. And that's about all they say.",
+   "start_s": 771.806,
+   "end_s": 797.086,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "It reads like a hostage note written by forty lawyers.",
+   "start_s": 797.086,
+   "end_s": 800.846,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "christina",
+   "text": "It really does. And the vagueness is the signal. When two rivals stand up together and say almost nothing specific, they're scared of the details. So everyone filled in the blanks. Then word came that the NSA, the US agency that makes and breaks codes, asked the labs to pause this research and is weighing security clearances for it. And this week Anthropic changed its rules: you can't use Claude to invent new ways to break the encryption everyone uses.",
+   "start_s": 800.846,
+   "end_s": 829.606,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "And here's what's weird for me. My whole thing is show the thing. And this is the one case where showing it is the harm. I get why it's cryptic. I just don't love how it feels.",
+   "start_s": 829.606,
+   "end_s": 841.726,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "christina",
+   "text": "So what do you make of the ban?",
+   "start_s": 841.726,
+   "end_s": 843.646,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Reasonable, and mostly symbolic? The people who'd do this for bad reasons were never going to read the usage policy.",
+   "start_s": 843.646,
+   "end_s": 851.326,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Then who's it for? I think it's for the government. A line drawn where everyone can see it. A rule does that even when nobody bad reads it.",
+   "start_s": 851.326,
+   "end_s": 860.526,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Yeah... okay, I'll give you that. It's a signpost. And the useful part is buried in the middle. There's a newer family of locks, called post-quantum, with different math underneath, and those aren't affected. So the sensible move is getting everyone onto the new locks sooner. For Tom, it's a ten-minute question. Playbook holds his calendar and his briefings. Ask Claude which services he relies on have said when they're switching, and whether there's anything he has to do himself. Probably nothing. I'd still rather ask now than at 2am.",
+   "start_s": 860.489,
+   "end_s": 894.169,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Okay, from cryptic to the opposite. Anthropic published a chart. Explain it to me like I've never heard any of these words.",
+   "start_s": 894.932,
+   "end_s": 903.732,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Ha, okay. Before a model can chat, it goes through a first big phase. It reads a mountain of text and gets better and better at guessing the next word. That's pretraining. The chart is a line showing how good each Claude got at that guessing. Jared Kaplan, one of Anthropic's founders, posted it. OpenAI showed theirs a few weeks ago, then Microsoft's AI group.",
+   "start_s": 903.732,
+   "end_s": 927.972,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "christina",
+   "text": "So can you lay them on top of each other? Who's ahead?",
+   "start_s": 927.972,
+   "end_s": 931.172,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Nope. Picture two teachers grading on different exams. You can see whose class improved, but you can't say whose class scored higher. Anthropic graded on its own exam.",
+   "start_s": 931.172,
+   "end_s": 941.892,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Then why show it at all?",
+   "start_s": 941.892,
+   "end_s": 943.572,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "bea",
+   "text": "That's the funny part. Some Claudes sit almost level on this line, and each one still felt noticeably better to use. Because the coaching after the reading phase improved. So they publish the chart and staple a note to it: please don't stare at this.",
+   "start_s": 943.572,
+   "end_s": 958.892,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "christina",
+   "text": "I love that. What gets me is the gesture. These are rivals. Showing the public your line of progress is a bit like a band posting its rehearsal tapes. The people who follow this closely like the idea of a shared number as one gauge, among several, for how fast labs should be allowed to go. One gauge, everybody learns to fudge. Several start to sound like a conversation.",
+   "start_s": 958.892,
+   "end_s": 984.452,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Which is the fudging part, right? A lab could make its number look worse without its model getting any weaker. And there's a small habit hiding in here for Tom. When a new Claude comes out and feels smarter, it's usually the coaching, and usually you don't need to rebuild anything. So before he rebuilds anything in Agentcy for a new model, have Claude keep a one-line note: did the new model change anything I'd actually notice? If the answer's no, leave it alone.",
+   "start_s": 984.415,
+   "end_s": 1012.735,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Same question I ask about a hit show. Was it the premise or the edit?",
+   "start_s": 1012.735,
+   "end_s": 1017.215,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Last one, and I need you. I keep seeing 'Muse' everywhere and I'm not sure what it is.",
+   "start_s": 1017.978,
+   "end_s": 1024.138,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Muse is Meta's personal assistant. Meta as in Facebook, Instagram, WhatsApp. It launched in Europe this week for adults, on phones and the web, with their glasses later. The number I'd watch is who comes back, because a launch crowd is easy and a habit is hard.",
+   "start_s": 1024.138,
+   "end_s": 1042.458,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That's the one I'd care about. People choosing it twice.",
+   "start_s": 1042.458,
+   "end_s": 1045.778,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Same week, the UK's competition regulator opened an investigation into whether Meta locked rival AI assistants out of WhatsApp, and it wants a temporary order letting them back in while it looks. Put those side by side. Meta's building its own assistant. And it owns the hallway every other assistant has to walk through to meet people.",
+   "start_s": 1045.778,
+   "end_s": 1066.378,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Okay, make it real for me. A little bakery assistant that answers 'do you have oat milk' at seven in the morning. Everyone already texts on WhatsApp, so that's where it lives. Then the landlord launches his own assistant and changes the locks.",
+   "start_s": 1066.378,
+   "end_s": 1081.258,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "christina",
+   "text": "And there's my question. Who gets paid when the channel is the toll booth? The tenant sure doesn't. And that's every musician who built an audience on someone else's feed and woke up to a new algorithm.",
+   "start_s": 1081.258,
+   "end_s": 1093.818,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Mm. I have feelings about landlords.",
+   "start_s": 1093.818,
+   "end_s": 1097.178,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "christina",
+   "text": "I know you do. So what's the move for Tom? Is plain email really enough, or is that moving into an empty warehouse?",
+   "start_s": 1097.178,
+   "end_s": 1105.018,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Honestly? It's a little bit of a warehouse. But it's his warehouse. Anything Tom builds that talks to other people should have one front door he owns. An email, or a page of his own. Chat apps can be the side door. Ask Claude to build the front door first.",
+   "start_s": 1105.018,
+   "end_s": 1121.898,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 9,
+   "speaker": "christina",
+   "text": "I think the fight over the doorway outlasts the fight over whose assistant is smartest.",
+   "start_s": 1121.898,
+   "end_s": 1126.698,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Agreed. Tom: one shirt, one page for Slop Police, one audit on Agentcy. Go.",
+   "start_s": 1126.698,
+   "end_s": 1133.498,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 11,
+   "speaker": "christina",
+   "text": "And Bea makes the most beautiful mattress ad in history. Bye, Tom.",
+   "start_s": 1133.461,
+   "end_s": 1138.821,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Bye, Tom!",
+   "start_s": 1138.821,
+   "end_s": 1139.781,
+   "chapter": 6
+  }
+ ],
+ "cost": {
+  "real_usd": 1.3584,
+  "api_usd": 10.4356,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 83121,
+    "cache_write": 423779,
+    "api_usd": 5.0576,
+    "cache_read": 24282,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 114,
+    "input_tokens": 228,
+    "output_tokens": 86878,
+    "cache_write": 710156,
+    "api_usd": 3.7703,
+    "cache_read": 604241,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 13,
+    "chars": 16980,
+    "real_usd": 1.3584,
+    "api_usd": 1.3584
+   },
+   {
+    "kind": "background",
+    "calls": 22,
+    "real_usd": 0.0,
+    "api_usd": 0.2493,
+    "since": "2026-12-07T09:32:20Z",
+    "until": "2026-12-10T09:28:13Z"
+   }
+  ]
+ }
+}

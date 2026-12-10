@@ -685,5 +685,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261209.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261210",
+    "title": "Builder: Thu Dec 10. Nano Banana 3 + Calendar, UI Smells + Slop Police, Audit Your CLAUDE.md, AI Cracks Crypto, Anthropic's Loss Curve, Muse vs WhatsApp Gate",
+    "description": "Builder (Christina and Bea): Nano Banana 3 + Calendar, UI Smells + Slop Police, Audit Your CLAUDE.md, AI Cracks Crypto, Anthropic's Loss Curve and Muse vs WhatsApp Gate.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210.mp3",
+    "audio_bytes": 13780471,
+    "duration_s": 1148,
+    "published_utc": "2026-12-10T09:28:13.236653Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210.episode.json"
   }
 ]
