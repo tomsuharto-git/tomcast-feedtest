@@ -697,5 +697,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261210.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261211",
+    "title": "Sports: Fri Dec 11. Blazers Fold in Dallas, Ja, Deni, No Dame, Flagg and Gafford, Murphy Trade, AD Watch",
+    "description": "Sports (Mikey and Jack): Blazers Fold in Dallas, Ja, Deni, No Dame, Flagg and Gafford and Murphy Trade, AD Watch.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261211.mp3",
+    "audio_bytes": 6766907,
+    "duration_s": 564,
+    "published_utc": "2026-12-11T09:21:09.217413Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261211-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261211.episode.json"
   }
 ]
