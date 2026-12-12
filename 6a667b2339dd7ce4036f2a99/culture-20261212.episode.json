@@ -1,0 +1,709 @@
+{
+ "schema": 1,
+ "guid": "tomcast-culture-20261212",
+ "show": "culture",
+ "title": "The no-regret medium",
+ "date": "2026-12-12",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261212.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261212-art1.png",
+ "duration_s": 809,
+ "published_utc": "2026-12-12T09:29:58.325299Z",
+ "hosts": [
+  "christina",
+  "bea"
+ ],
+ "speech_start_s": 9.755,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "lead",
+   "tag": "The no-regret medium",
+   "headline": "The no-regret medium: why the attention economy is moving into your ears",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "closer",
+   "tag": "Watch The Body on Netflix",
+   "headline": "Watch The Body on Netflix: ten years in development, and an audience in days",
+   "start_s": 643.693
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi, hello, welcome in. This is the Culture show, I'm Christina, and Bea Ruben is in the other chair this week. Which means I'm about to get argued with in my own house.",
+   "start_s": 9.755,
+   "end_s": 21.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Hi! Bea here. And you already sound guilty. What did you do?",
+   "start_s": 21.195,
+   "end_s": 25.995,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "I burned rice last night. Black on the bottom. The pot's soaking in the sink, and I don't think it's going to make it.",
+   "start_s": 25.995,
+   "end_s": 32.915,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "How do you burn rice? Rice warns you! It smells!",
+   "start_s": 32.915,
+   "end_s": 36.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "It did smell! I thought it was the neighbors. I was folding towels with an audiobook on, a big fat history book, chapter nine, and I was so happy I forgot rice existed.",
+   "start_s": 36.955,
+   "end_s": 48.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Wait. You? The woman who has to read everything the week it comes out? Chapter nine of an old history book?",
+   "start_s": 48.955,
+   "end_s": 55.835,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "From 2011. I'm not saying which one, you'll judge me. But here's the thing. I lost a pot, and I felt great about the hour. Now picture the same hour on my phone. Same towels, same couch. I'd have gone to bed feeling a little gross.",
+   "start_s": 55.835,
+   "end_s": 71.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Same towels, different shame.",
+   "start_s": 71.195,
+   "end_s": 73.995,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Which is the idea this week. Derek Thompson, he used to write for The Atlantic, now he has his own newsletter and a podcast called Plain English, just put out an essay called The Regret Economy. And the way in is his own year. When his second kid was born, he had no free hands, and audiobooks pushed out music and most podcasts. Long history books through the night feeds.",
+   "start_s": 73.995,
+   "end_s": 96.795,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Ha. Of course the audio company's survey says audio feels good.",
+   "start_s": 96.795,
+   "end_s": 100.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "Then he gets curious about what people regret. Reading, music, playing sports, the stuff you could have done in 2026 BC, feels fine. Instagram, TikTok, Facebook and online gambling are where the regret piles up.",
+   "start_s": 100.955,
+   "end_s": 115.235,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Does it split by age? I'd bet money it does.",
+   "start_s": 115.235,
+   "end_s": 118.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "And I'd bet it's worst for the young. Scrolling is the thing they wish they could take back.",
+   "start_s": 118.435,
+   "end_s": 123.555,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Oof. Twenty-somethings wanting a refund on their evenings.",
+   "start_s": 123.555,
+   "end_s": 127.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "And the bit I love is that this is an old worry. People have felt guilty about their screens since television took over the living room. The couch potato was a joke before it was a diagnosis.",
+   "start_s": 127.238,
+   "end_s": 138.758,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "So the couch potato was having a lovely time. The couch was the whole point. Nobody scrolls for the joy of the scroll.",
+   "start_s": 138.758,
+   "end_s": 146.118,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "Okay, here's my position, plainly, so you can hit it. Audio is becoming the guilt-free kind of attention because it doesn't make you choose. A podcast rides along with the dishes, the commute, the walk to the train. Nothing gets bumped for it. A feed asks you to stop the other thing. You put the book down. You stop talking to your partner. The towels just sit there. I think regret lives in whatever got pushed out.",
+   "start_s": 146.118,
+   "end_s": 173.398,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "I think that's about half right, which is my favorite kind of idea to fight with. Okay, picture this. Somebody's folding laundry, podcast on, and the podcast is a guy yelling about something that makes them want to throw the laundry across the room. Eyes free. Hands busy. Nothing got bumped. And they finish the basket feeling terrible.",
+   "start_s": 173.398,
+   "end_s": 194.998,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "Yeah, that person exists. I have been that person. On a Tuesday.",
+   "start_s": 194.998,
+   "end_s": 200.838,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "So did Derek's poll ask whether people actually enjoyed the thing while they were doing it?",
+   "start_s": 200.838,
+   "end_s": 205.718,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "It did, and this is the part that hurts me. The stuff people regret most is the stuff they enjoy least in the moment. Most people said time with friends and family was extremely enjoyable. Only a minority said that about scrolling alone. So his point is that scrolling barely counts as pleasure. You don't like it much, you wish you hadn't done it, and you'll probably do it again tomorrow.",
+   "start_s": 205.718,
+   "end_s": 230.358,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "bea",
+   "text": "So that's compulsion. And compulsion doesn't care if it comes in through your eyes or your ears. Three hours of hate-listening to the yelling guy? I'd bet that person feels exactly as gross as the scroller. The feed is just the format where somebody built the compulsion first.",
+   "start_s": 230.321,
+   "end_s": 247.201,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "Hmm. I don't love how good that is. But I think you're giving the medium away too fast. Audio has a family history as the thing that's on while you do something else. In the fifties, television takes over the living room, and radio shrinks. Literally. The Regency TR-1 comes out in 1954, the first transistor radio small enough for a pocket. Sony's pocket set reaches America in '57, and teenagers snap them up. Radio learned to keep you company. The feed was designed from day one to be the main event. So sure, compulsion's the engine. I just think a screen is where that engine runs best, because it takes your eyes and nothing else gets to run.",
+   "start_s": 247.201,
+   "end_s": 294.521,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "bea",
+   "text": "I'd buy that if audio were staying audio. But podcasts are walking onto screens right now. Video podcasts, which is just the podcast, filmed. Two people in headphones at a table, and you watch it on YouTube. Why's everybody doing it? Eyes earn more ad money than ears.",
+   "start_s": 294.521,
+   "end_s": 312.801,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "But when people get the choice, a lot of them still pick plain audio. That's the ride-along.",
+   "start_s": 312.801,
+   "end_s": 318.321,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "bea",
+   "text": "Right now they do. And somewhere there's an ad-sales guy whose bonus depends on getting people to watch instead of listen. He's the one I'm watching. Audio feels innocent because nobody's finished squeezing it yet. Give it two years. And you think he's right?",
+   "start_s": 318.321,
+   "end_s": 334.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "About the damage, yes. He might even be underrating it. About the villain, I part ways. Spotify picks half my songs for me. Autoplay, the weekly playlist, the AI DJ. All of that is ranking. And I feel fine about it. So give everybody the newest-first list back, and I don't think the regret goes away. The damage comes from a thing that takes all of you.",
+   "start_s": 334.524,
+   "end_s": 359.884,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "bea",
+   "text": "Which honestly helps me more than you. If ranking already lives in your ears and behaves itself, then the day somebody points it at keeping your ears hooked, the halo's gone. The algorithm's already in there. It's just been told to be nice.",
+   "start_s": 359.884,
+   "end_s": 373.964,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "christina",
+   "text": "Ugh. Okay, on the evidence, that's better than mine, and I'll say it out loud. The Spotify survey is Spotify grading itself. Derek's own poll points at compulsion. And the drift to video is real. What I still believe is that the form gives audio a head start. It was born as the companion. Somebody has to work to make it the main event.",
+   "start_s": 373.964,
+   "end_s": 396.844,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 29,
+   "speaker": "bea",
+   "text": "The bit I buy completely is Derek's own year. He wrote that when his second kid was born, he had no free hands, and audiobooks pushed out music and most podcasts. Long history books through the night feeds.",
+   "start_s": 396.844,
+   "end_s": 409.484,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 30,
+   "speaker": "christina",
+   "text": "That's my towels, with a baby.",
+   "start_s": 409.484,
+   "end_s": 411.684,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 31,
+   "speaker": "bea",
+   "text": "Ha, yes. So I'd call it the no-hands medium. Whatever lets your life keep going gets the halo. Today that's audio. If somebody invents a screen you can watch while you burp a baby, I'd bet it gets the halo too.",
+   "start_s": 411.684,
+   "end_s": 425.404,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 32,
+   "speaker": "christina",
+   "text": "Okay, I'm too online, but I keep seeing people post their screen-time number going down like it's a trophy. I think unregretted time is turning into a status thing. A luxury good. And audio is the version anybody can afford. Which means every company on earth is going to try to own it, and I'd rather the people talking in your ears got the money than the machine ranking them.",
+   "start_s": 425.404,
+   "end_s": 448.284,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 33,
+   "speaker": "bea",
+   "text": "Mm. You said 'got the money' with a face.",
+   "start_s": 448.284,
+   "end_s": 451.724,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 34,
+   "speaker": "christina",
+   "text": "There's no face. This is audio.",
+   "start_s": 451.687,
+   "end_s": 454.247,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 35,
+   "speaker": "bea",
+   "text": "I can hear the face. The streaming company that wants you to consult on their internet-culture show. Did you take the call?",
+   "start_s": 454.247,
+   "end_s": 460.767,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 36,
+   "speaker": "christina",
+   "text": "I took the call. Thursday, forty minutes. They said 'internet culture' maybe eleven times, and I still don't know what the job title means. They want an answer after New Year's. So I spent forty minutes as the person who asks everybody who gets paid, and I forgot to ask about me.",
+   "start_s": 460.767,
+   "end_s": 478.727,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 37,
+   "speaker": "bea",
+   "text": "Christina!",
+   "start_s": 478.727,
+   "end_s": 479.847,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 38,
+   "speaker": "christina",
+   "text": "I know! I know. Okay, your turn. Is there anything you do that's the opposite of a feed, that you never regret?",
+   "start_s": 479.847,
+   "end_s": 489.047,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 39,
+   "speaker": "bea",
+   "text": "Thursday nights. Wheel night. And this messes with your whole thesis, because pottery takes everything. My eyes. Both hands. Clay in places I won't describe on air. No podcast, my hands are wet. And two hours on the wheel, I have never once regretted. So maybe what counts is whether you were there for it.",
+   "start_s": 489.047,
+   "end_s": 511.127,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 40,
+   "speaker": "christina",
+   "text": "Oh, that's annoying, because it's good. A feed takes all of you and somehow leaves you absent. The wheel takes all of you, and you're completely present. But let me push on it. You chose the wheel. You signed up, you drive there, you pay for the clay. Nobody chooses the feed. It's just there every time you pick up the phone. So maybe this is about choosing, and being present comes with the choosing.",
+   "start_s": 511.127,
+   "end_s": 538.087,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 41,
+   "speaker": "bea",
+   "text": "Hmm. But technically I choose to open the app too.",
+   "start_s": 538.087,
+   "end_s": 542.407,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 42,
+   "speaker": "christina",
+   "text": "Do you, though? Or does your thumb?",
+   "start_s": 542.407,
+   "end_s": 545.127,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 43,
+   "speaker": "bea",
+   "text": "My thumb. Fine. But then audio's in trouble again, because autoplay is the thumb. The next episode just starts. Nobody chose that.",
+   "start_s": 545.127,
+   "end_s": 555.207,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 44,
+   "speaker": "christina",
+   "text": "Except autoplay in your ears still leaves you folding the towels. You're present for the towels.",
+   "start_s": 555.207,
+   "end_s": 561.127,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 45,
+   "speaker": "bea",
+   "text": "And absent for the rice.",
+   "start_s": 561.127,
+   "end_s": 562.967,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 46,
+   "speaker": "christina",
+   "text": "Wow. Okay. So Tom, for your world, brands and audiences and attention, here's the line I'd actually use. Time spent is a bad number. A minute somebody regrets is a minute your brand gets blamed for, and next time they see the logo, that feeling comes stuck to it. So be the brand people don't regret spending time with. And you can measure it. After someone sees the thing, ask one question: how do you feel about the time you just spent?",
+   "start_s": 562.93,
+   "end_s": 592.77,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 47,
+   "speaker": "bea",
+   "text": "And from the making side, that's a case for the long thing somebody listens to while they cook, over the third vertical cutdown of the same ad. I have made a lot of third cutdowns. Nobody has ever thanked me for one.",
+   "start_s": 592.77,
+   "end_s": 607.49,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 48,
+   "speaker": "christina",
+   "text": "Ha. And I'll put a bet on it. By the end of next year, Spotify says this out loud, to advertisers or investors. Their own no-regret survey on a slide, and the short-video apps as the bad guys.",
+   "start_s": 607.49,
+   "end_s": 620.93,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 49,
+   "speaker": "bea",
+   "text": "I'll take that and add to it. Same deck, next slide: their video podcasts.",
+   "start_s": 620.93,
+   "end_s": 627.01,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 50,
+   "speaker": "christina",
+   "text": "Which is the fight, isn't it? I think audio's innocence comes from what it is, so it lasts.",
+   "start_s": 627.01,
+   "end_s": 632.93,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 51,
+   "speaker": "bea",
+   "text": "And I think it's a grace period until the business catches up. I'd love to be wrong. I want that kind of time to exist. I just don't trust the ad-sales guy.",
+   "start_s": 632.93,
+   "end_s": 642.93,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay, give me the pick before you make the face again.",
+   "start_s": 643.693,
+   "end_s": 646.893,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Still no face on audio. The pick is The Body, on Netflix. It's a high school show about a girls' dance team, set in the early two-thousands. Girlhood, coming out, who's in and who's out. And I'm partly picking it to argue with a complaint I've heard all year, that TV has gotten too safe to take a big swing.",
+   "start_s": 646.893,
+   "end_s": 668.173,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Do you know how it got made? Because the making story is my favorite part.",
+   "start_s": 668.173,
+   "end_s": 672.333,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "christina",
+   "text": "I know it took forever. That's about it. Tell me.",
+   "start_s": 672.333,
+   "end_s": 675.933,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "So the creator is Quinn Shephard. She wrote the first script back when she was coming out herself. Then it stalled. For years. Then Netflix dug it back up, she got a co-showrunner, Gina Gammell, and somewhere in there they moved it to the early two-thousands. She'd written it as a present-day show, and she felt the older setting made it hit harder now.",
+   "start_s": 675.933,
+   "end_s": 697.533,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Wait, so the period setting was a choice, years later? Huh. And look how fast it found people once it was out. Years to make, and then people showed up almost instantly. So my read is that the audience is ahead of the gatekeepers. The safe-TV problem lives at the green light, the room where buyers say yes or no. Once the odd thing is actually in front of people, they show up.",
+   "start_s": 697.533,
+   "end_s": 723.533,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Okay, I love the pick and I think the lesson's a little too tidy. The gatekeeper here is Netflix. Netflix is the one who dug it out and put it on everybody's home screen. And plenty of scripts sit for years and just stay in the drawer. I'd say the wait made this one. A new setting, a partner, and a writer who had years to get better before she finally got to shoot it.",
+   "start_s": 723.533,
+   "end_s": 746.893,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "christina",
+   "text": "But that's my point. A great script sat stalled for years and the system nearly lost it. That's the system failing and getting lucky.",
+   "start_s": 746.893,
+   "end_s": 756.093,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Or a draft getting better. Which is a strange thing for me to say. I'm the ship-it person.",
+   "start_s": 756.056,
+   "end_s": 762.296,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "christina",
+   "text": "You? Defending ten years in a drawer?",
+   "start_s": 762.296,
+   "end_s": 765.016,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "I know. Don't tell anyone.",
+   "start_s": 765.016,
+   "end_s": 767.736,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "christina",
+   "text": "I'll give the gloomy side this much. The big shared TV night, where everybody watches the same thing and talks about it at work the next morning, is rarer now, and The Body won't bring it back. What it gives you is a lot of people loving one very specific thing very fast. Start with the pilot this weekend.",
+   "start_s": 767.736,
+   "end_s": 786.696,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "I still say the drawer made it.",
+   "start_s": 786.696,
+   "end_s": 788.456,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "christina",
+   "text": "And I still say the drawer almost ate it. Thank you for coming on.",
+   "start_s": 788.456,
+   "end_s": 792.936,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Thanks for having me. Soak your rice pot.",
+   "start_s": 792.936,
+   "end_s": 795.256,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "christina",
+   "text": "The pot is gone, Bea. Let it go. That's the Culture show. Bye, everybody.",
+   "start_s": 795.256,
+   "end_s": 801.736,
+   "chapter": 2
+  }
+ ],
+ "cost": {
+  "real_usd": 0.958,
+  "api_usd": 9.2396,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 11,
+    "input_tokens": 22,
+    "output_tokens": 94880,
+    "cache_write": 308792,
+    "api_usd": 4.3737,
+    "cache_read": 28173,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 57,
+    "input_tokens": 136,
+    "output_tokens": 94471,
+    "cache_read": 580561,
+    "cache_write": 591550,
+    "api_usd": 3.3692,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 619415,
+    "output_tokens": 45236,
+    "api_usd": 0.4258,
+    "calls": 1,
+    "cache_write": 6111,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "openai",
+    "model": "text-embedding-3-small",
+    "calls": 3,
+    "input_tokens": 61,
+    "real_usd": 0.0,
+    "api_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 8,
+    "chars": 11975,
+    "real_usd": 0.958,
+    "api_usd": 0.958
+   },
+   {
+    "kind": "background",
+    "calls": 10,
+    "real_usd": 0.0,
+    "api_usd": 0.1129,
+    "since": "2026-12-05T09:26:39Z",
+    "until": "2026-12-12T09:29:58Z"
+   }
+  ]
+ }
+}
