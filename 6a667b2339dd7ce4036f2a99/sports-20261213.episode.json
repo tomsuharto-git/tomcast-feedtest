@@ -1,0 +1,653 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261213",
+ "show": "sports",
+ "title": "Portland blows a 16-point lead as Atlanta's bench and bigs take over",
+ "date": "2026-12-13",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213-art1.png",
+ "duration_s": 560,
+ "published_utc": "2026-12-13T09:28:10.921825Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1",
+   "tag": "Hawks Rally Past Blazers",
+   "headline": "Portland blows a 16-point lead as Atlanta's bench and bigs take over",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2",
+   "tag": "Ja's 6 turnovers",
+   "headline": "Ja's 6 turnovers and the Blazers' giveaways",
+   "start_s": 232.144
+  },
+  {
+   "n": 3,
+   "story_id": "s3",
+   "tag": "Is this Blazers team too",
+   "headline": "Is this Blazers team too thin when it's short-handed?",
+   "start_s": 383.99
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. You sound like a man who was up past midnight.",
+   "start_s": 10.175,
+   "end_s": 13.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Twelve-forty, my time. And then I made instant ramen. I was told never to tell you that.",
+   "start_s": 13.055,
+   "end_s": 18.975,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Oh, now you have to. What went in it?",
+   "start_s": 18.975,
+   "end_s": 21.535,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Water. The packet. An egg, cracked right into the pot.",
+   "start_s": 21.535,
+   "end_s": 25.135,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "While it was boiling? Or after you pulled it off the heat?",
+   "start_s": 25.135,
+   "end_s": 28.095,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "There's a wrong answer?",
+   "start_s": 28.095,
+   "end_s": 29.455,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "There is a very wrong answer. And nobody was there to stop you.",
+   "start_s": 29.455,
+   "end_s": 33.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Nobody stops me from doing anything anymore. That's pretty much the deal with the apartment.",
+   "start_s": 33.615,
+   "end_s": 38.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "That is the saddest thing anyone has ever said about an egg.",
+   "start_s": 38.415,
+   "end_s": 42.335,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Ha. It was a good egg. And for one quarter it was a good night. Deni hits the shot at the buzzer, we're up big, I've got my noodles, and I'm thinking okay, the Dallas mess on Thursday was a one-off. Then I watched the next two quarters and I honestly couldn't tell you what happened.",
+   "start_s": 42.335,
+   "end_s": 59.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "I'll tell you what it looked like to me. A team that thought it was over. Thirty-nine in the first, and then we come out in the second like somebody already handed us the win. Late closeouts. Nobody talking. Young teams get a big lead and they get a little full of themselves. I've seen it from this group before and I'll see it again.",
+   "start_s": 59.215,
+   "end_s": 76.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Okay, but here's my question. If it's focus, why did the fix turn out to be a lineup? The only stretch I liked was the fourth, when they pulled the bigs and switched everything. And look who beat us. Landale, Okongwu, Ejiofor. Three bigs who'll all step out and shoot it. Then Rob Williams plays thirteen minutes and he's minus twenty-four. Rob's a rim guy, and we kept dragging him out to the arc to chase centers who shoot.",
+   "start_s": 76.415,
+   "end_s": 102.415,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "The minus twenty-four. I can't stop staring at it. He looked a step slow on Landale all night, and Landale went five for five from three. Jock Landale. A backup center you forget is in the league.",
+   "start_s": 102.415,
+   "end_s": 115.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So you're with me.",
+   "start_s": 115.018,
+   "end_s": 116.218,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Halfway. I'd be careful about going small earlier. Atlanta crashes the glass, that's their whole thing. Pull our bigs in the second quarter and maybe they just shoot over you and grab every miss. By the fourth they're tired and we're desperate. That's a different game.",
+   "start_s": 116.218,
+   "end_s": 130.618,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "They outrebounded us forty-eight to forty-two with all our size out there. So what did the bigs buy us? A guy stuck at the three-point line, from what I saw.",
+   "start_s": 130.618,
+   "end_s": 139.738,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "Ugh. Okay, that one's hard to argue with. I'm keeping a little of the focus thing, though. We come out of halftime and the first few minutes look like guys who weren't ready. Some of that is just that.",
+   "start_s": 139.738,
+   "end_s": 151.098,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Fair. The Jalen Johnson part scares me more. Their All-Star forward lands on his ankle, nobody touches him, walks to the locker room, done after nine minutes. Everybody here is saying we're missing guys. Atlanta lost their best player in the first quarter and kept running. Their bench outscored ours fifty-four to twenty-five. When your star goes down and nothing about how you play changes, the system is doing the work.",
+   "start_s": 151.098,
+   "end_s": 176.538,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "And the guy running the system is a rookie. Kingston Flemings, their point guard. Seventeen assists, two turnovers.",
+   "start_s": 176.538,
+   "end_s": 183.258,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Seventeen. What was his best before last night?",
+   "start_s": 183.258,
+   "end_s": 186.378,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "mikey",
+   "text": "Nine was his best before this, I think. Guys weren't just hitting shots off his passes, either. He's flying into the paint at a hundred miles an hour and still picking the right guy every time. The one player who got better last night plays for them. I'm trying to be happy for him and jealous at the same time.",
+   "start_s": 186.378,
+   "end_s": 203.018,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "Nine to seventeen. A rookie found a calm I didn't have at thirty-five.",
+   "start_s": 203.018,
+   "end_s": 208.378,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "mikey",
+   "text": "You still don't have it. You put the egg in boiling water.",
+   "start_s": 208.378,
+   "end_s": 211.425,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Ha. Fair. Did your dad send his word?",
+   "start_s": 211.425,
+   "end_s": 213.978,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "mikey",
+   "text": "He did. With a period. 'Landale.'",
+   "start_s": 213.978,
+   "end_s": 216.778,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "That's it?",
+   "start_s": 216.778,
+   "end_s": 217.498,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "mikey",
+   "text": "That's it. The man texts me the name of Atlanta's backup center. I genuinely can't tell if it's respect for Landale or a complaint about how we guarded him.",
+   "start_s": 217.461,
+   "end_s": 226.981,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "jack",
+   "text": "Sounds like both to me.",
+   "start_s": 226.981,
+   "end_s": 228.581,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "mikey",
+   "text": "It's always both with him. He's a both guy.",
+   "start_s": 228.581,
+   "end_s": 231.381,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Okay, before Ja, I owe you one. Thursday I said we'd turn it over fewer times than Atlanta. Said it right here with a straight face. Seventeen for us, twelve for them. I lost that one clean.",
+   "start_s": 232.144,
+   "end_s": 243.904,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "By five. You can't even pretend it was close.",
+   "start_s": 243.904,
+   "end_s": 247.024,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "I can't. So help me with Ja, because the knock on him this morning is that he's too passive. He gets in a rhythm, then goes back to passing when he should just take over. My gut says that's wrong. But my gut's had a rough week. Am I crazy?",
+   "start_s": 247.024,
+   "end_s": 261.104,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "No, the box score's on your side. Twenty on thirteen shots, seven assists. And he's plus sixteen in a game we lost by seven. A passive guy doesn't walk out of a loss plus sixteen.",
+   "start_s": 261.104,
+   "end_s": 273.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Wait, plus sixteen? In a seven-point loss?",
+   "start_s": 273.264,
+   "end_s": 276.544,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Which tells you how ugly it got every time he sat. What hurt with him was the six turnovers.",
+   "start_s": 276.544,
+   "end_s": 282.224,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Yeah, and loyalty doesn't mean pretending. Six is too many, and that's on him. Your point guard gives it away six times, and Atlanta's the fastest team in the league. They're running before we've even turned around. That adds up fast.",
+   "start_s": 282.224,
+   "end_s": 295.104,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Can I try a theory on you? Maybe the passive thing and the turnovers are one problem. He's halfway between pass and shot, he hesitates, and that half-second is when the pocket pass gets jumped. It's a hunch. I haven't gone back through all six. But if it's right, he doesn't need to shoot more. He needs to decide faster.",
+   "start_s": 295.104,
+   "end_s": 314.304,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Huh. I like that. And it lets him stay who he is, which I care about more than I should.",
+   "start_s": 314.304,
+   "end_s": 319.344,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "The thing that actually keeps me up is the free throws. We shot thirteen. They shot twenty-six. That's thirteen more trips to the line, in a game we lost by seven.",
+   "start_s": 319.344,
+   "end_s": 329.944,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "And it felt like we didn't go at all in the middle of the game. Like a whole half where nobody got a whistle.",
+   "start_s": 329.944,
+   "end_s": 335.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Worse than a half, it felt like. Almost nobody got a whistle for long stretches, and that's while we're shooting the lights out from three. So either we stopped attacking, or we attacked and didn't get the call. Those have totally different fixes, and I'd love to know which one the coaches think it is.",
+   "start_s": 335.227,
+   "end_s": 352.507,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Some of each, probably. Ja got there, four for four. Everybody else settled. When the threes fall early, a young team starts believing they'll keep falling. The first quarter feels amazing, and then you're living out at the arc.",
+   "start_s": 352.507,
+   "end_s": 364.907,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So we agree on what happened and we're both guessing on why.",
+   "start_s": 364.907,
+   "end_s": 368.587,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Which is most of being a fan. Hey, back to your ramen, because it's bugging me. Did you at least sit down and eat it like a person?",
+   "start_s": 368.587,
+   "end_s": 376.027,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Standing at the counter. Over the sink. Saves a bowl.",
+   "start_s": 376.027,
+   "end_s": 379.307,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "Jack.",
+   "start_s": 379.307,
+   "end_s": 380.107,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "jack",
+   "text": "I know. I heard it as I said it.",
+   "start_s": 380.107,
+   "end_s": 383.227,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Okay, Deni. Somebody on Reddit this morning called him 'Bradley Beal 2.0,' and the whole post was basically: this is Dame's team, and without him we're done. You've been in Deni's corner. Does last night move you at all?",
+   "start_s": 383.99,
+   "end_s": 397.63,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "That's a dig, by the way. Beal was the guy who put up big numbers on teams that never went anywhere. And no, I don't see it. Twenty-five, eleven assists, and two turnovers. He ran the offense and guarded somebody good for thirty-five minutes. Was it pretty? No. Is he the best player on a title team? I don't know. Ask me in March. But calling him Beal off one loss with guys missing is lazy.",
+   "start_s": 397.63,
+   "end_s": 420.83,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "jack",
+   "text": "I'm with you, and I'll go a little further. That line reads like a guy holding a team together while it's missing pieces. My hunch is he's a great number two who can be a number one for a month at a time. Which is still a lot.",
+   "start_s": 420.83,
+   "end_s": 434.15,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "I'll take a month. The bench complaint, though, I'll give them. Scoot had nineteen, five for nine from three. Great for him. Terrifying for us. One cold night from Scoot and the second unit has nothing.",
+   "start_s": 434.15,
+   "end_s": 446.07,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "jack",
+   "text": "See, I watched the same game and came out the other way. Every time our starting group came back out, Atlanta went on a run. Start of the second, start of the third. Sidy Cissoko plays twenty-nine minutes and he's minus thirteen. I think the hole is in the starting five.",
+   "start_s": 446.07,
+   "end_s": 461.99,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Sidy did his job, though. He guarded, he rebounded, he moved it, he barely turned it over. Three shots all night, and that's fine, that's what we ask of him. What he needs is somebody next to him who punishes a defense for leaving him alone.",
+   "start_s": 461.99,
+   "end_s": 474.95,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "jack",
+   "text": "So we've got the same diagnosis and we're arguing over which guy's the patient.",
+   "start_s": 474.95,
+   "end_s": 479.43,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Ha. Basically. And I'll stick up for Jayson Kent too. He starts, sets a career high with fourteen, and every one of his buckets but a couple of free throws came from three. He kept missing and kept letting it go. A scared kid stops after the third miss. Okay, that's the optimism talking. One night is one night.",
+   "start_s": 479.393,
+   "end_s": 499.233,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "jack",
+   "text": "One night that was all threes again. Walk me through the forward we'd actually go get. Somebody who shoots and isn't another guard. Does he start next to Sidy, or come in behind Scoot?",
+   "start_s": 499.233,
+   "end_s": 510.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Honestly? I don't know, and I don't love not knowing. I know what I won't do. If he costs us a pick, fine. The second somebody wants Scoot's minutes or Kent's minutes for a thirty-year-old who stands in a corner, I go cold. Those two are why last night had anything good in it.",
+   "start_s": 510.273,
+   "end_s": 526.193,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "jack",
+   "text": "And I'm where I was. We're thin at forward. I'm genuinely happy for you on Scoot. I just don't think one bench guy plus somebody's career night wins many of these.",
+   "start_s": 526.193,
+   "end_s": 536.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Denver on Tuesday. That'll tell us something.",
+   "start_s": 536.273,
+   "end_s": 538.753,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "jack",
+   "text": "It'll tell us how much to worry. Text your dad back.",
+   "start_s": 538.753,
+   "end_s": 541.793,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "With what?",
+   "start_s": 541.793,
+   "end_s": 542.513,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "jack",
+   "text": "'Okongwu.'",
+   "start_s": 542.513,
+   "end_s": 544.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "mikey",
+   "text": "He'd disown me. Egg goes in after the pot's off the heat, Jack. Use a bowl. That's Tomcast, everybody.",
+   "start_s": 544.273,
+   "end_s": 550.913,
+   "chapter": 3
+  }
+ ],
+ "cost": {
+  "real_usd": 0.7327,
+  "api_usd": 10.3181,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 84,
+    "input_tokens": 168,
+    "output_tokens": 132409,
+    "cache_write": 1539399,
+    "api_usd": 7.514,
+    "cache_read": 319779,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 7,
+    "input_tokens": 14,
+    "output_tokens": 54522,
+    "cache_read": 24008,
+    "cache_write": 122018,
+    "api_usd": 2.0714,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 7,
+    "chars": 9159,
+    "real_usd": 0.7327,
+    "api_usd": 0.7327
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-11T09:21:09Z",
+    "until": "2026-12-13T09:28:10Z"
+   }
+  ]
+ }
+}

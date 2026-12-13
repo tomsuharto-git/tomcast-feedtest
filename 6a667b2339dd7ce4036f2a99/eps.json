@@ -733,5 +733,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261213",
+    "title": "Sports: Sun Dec 13. Hawks Rally Past Blazers, Ja's 6 turnovers, Is this Blazers team too",
+    "description": "Sports (Mikey and Jack): Hawks Rally Past Blazers, Ja's 6 turnovers and Is this Blazers team too.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213.mp3",
+    "audio_bytes": 6721141,
+    "duration_s": 560,
+    "published_utc": "2026-12-13T09:28:10.921825Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213.episode.json"
   }
 ]
