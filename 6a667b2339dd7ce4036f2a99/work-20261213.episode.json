@@ -1,0 +1,704 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261213",
+ "show": "work",
+ "title": "'Good enough' design is free now, and the 2027 job list is already being written around AI",
+ "date": "2026-12-13",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213-art1.png",
+ "duration_s": 838,
+ "published_utc": "2026-12-13T09:27:37.624176Z",
+ "hosts": [
+  "bea",
+  "jack"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "industry-good-enough-design",
+   "tag": "Good Enough Is Free",
+   "headline": "'Good enough' design is free now, and the 2027 job list is already being written around AI",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "clients-adobe-ai-reckoning",
+   "tag": "Adobe's AI Reckoning",
+   "headline": "Adobe sets revenue records, then guides recurring growth down to about 3% as AI reroutes its buyers",
+   "start_s": 353.807
+  },
+  {
+   "n": 3,
+   "story_id": "lightning-round",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 617.696
+  },
+  {
+   "n": 4,
+   "story_id": "thinking-yoda-muppet",
+   "tag": "Yoda Was a Muppet",
+   "headline": "Rob Campbell: remember Yoda was a Muppet",
+   "start_s": 696.939
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Jack. You sound suspiciously rested.",
+   "start_s": 8.995,
+   "end_s": 12.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Rested, no. Guilty. Nora's home Thursday for the break. So last night I made up the guest room. And then I got out the label maker.",
+   "start_s": 12.435,
+   "end_s": 21.635,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "No.",
+   "start_s": 21.635,
+   "end_s": 22.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Just the drawers. Socks. Chargers. Towels. It's her room for three weeks. I wanted her to know where things are.",
+   "start_s": 22.595,
+   "end_s": 29.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Jack, she's going to open that sock drawer and know you were lonely.",
+   "start_s": 29.475,
+   "end_s": 34.355,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "She's going to open the sock drawer and find socks. That's the system working. I did take one label off. Snacks felt needy.",
+   "start_s": 34.355,
+   "end_s": 42.675,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Snacks is the most loving word in the English language! Put it back on. I'm serious. That's the one she texts a picture of.",
+   "start_s": 42.675,
+   "end_s": 50.755,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Ha. Fine. Snacks goes back on. Okay. You sent me a design piece this week. I read it twice. That's once more than I read anything.",
+   "start_s": 50.755,
+   "end_s": 60.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "The Sara Vienna one! She's a product designer, and it ran in Fast Company. Her setup is so good. A founder can now type a prompt and get the screens for an app in an afternoon. They look at it and ask a fair question: why do I need a designer? And her answer is that these tools learned from what already exists. So what comes out is a mash-up of what already exists. The human part is everything else. Noticing where a person hesitates. Testing it on real people. Keeping the promise the brand made over years.",
+   "start_s": 60.515,
+   "end_s": 93.075,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "And Tom, you already lived the founder version. Somebody put together a website demo in an afternoon, and it beat your agency's actual site.",
+   "start_s": 93.075,
+   "end_s": 101.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Which is funny. And a little brutal.",
+   "start_s": 101.955,
+   "end_s": 104.675,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Here's what I think, and I'm fairly sure of this one. When the middle of the market costs nothing, nobody pays for the middle. What pays is being recognisable. The colours, shapes, sounds and characters people tie to you without seeing the logo. So cover the logo. Do people still know it's yours? A tool trained on everything averages everything. So I'd bet most of what gets made with these tools this year looks like the same polite cousin of everything else.",
+   "start_s": 104.638,
+   "end_s": 133.198,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "I'll give you the averaging. That's right. But I'm going to push. A distinctive asset nobody shares is wallpaper. You can make the most recognisable thing in the world. And if culture doesn't pick it up, it just sits there. Recognisable to nobody.",
+   "start_s": 133.198,
+   "end_s": 149.438,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Recognisable to the people who see it, though. That's most of the job.",
+   "start_s": 149.438,
+   "end_s": 153.118,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Sure. And how many people see it if nobody passes it along? So for me, great has two halves. One, does it look like you? Two, did anybody outside the building send it to a friend? Both. You don't get to pick one.",
+   "start_s": 153.118,
+   "end_s": 168.638,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Okay. I can live with two halves. Tom, where this hits you is the creds. Your new lines are 'built for the era of abundance' and 'making what needs to exist.' I like them. But abundance is the thing you're selling against. If the pitch drifts toward 'we're fast,' then a founder with a laptop is your competition. And he's cheaper.",
+   "start_s": 168.638,
+   "end_s": 189.398,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "Yeah, 'we're fast' now is like a restaurant bragging that it has a stove. Everybody has a stove. And honestly, the thing that made Tom's demo win was that it was fast. That's exactly the part you can't charge for anymore.",
+   "start_s": 189.398,
+   "end_s": 202.958,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Tom, last week I told you to put one result you can defend next to Polymarket and Firefly. I still think that's right. A creds deck that says great with nothing next to it is just a nicer-looking good enough.",
+   "start_s": 202.958,
+   "end_s": 214.878,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "Great without a number is a mood. And I say that as someone who sells moods for a living.",
+   "start_s": 214.921,
+   "end_s": 220.401,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Ha. Then there's the whole new job-title thing. AI creative director. Marketing agent orchestrator. Titles like that are showing up everywhere.",
+   "start_s": 220.401,
+   "end_s": 230.841,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "Wait. I actually want to know. What do you think an agent orchestrator does all day?",
+   "start_s": 230.841,
+   "end_s": 235.961,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "Honestly? I've seen this movie. A creative director with a new laptop gets a new title and a raise. And I know that exact sentence has burned me before, so weigh it accordingly. The part I do believe is the middle. As making stuff gets cheap, the valuable jobs move toward judgment and away from doing. That's my hunch, anyway. A lot of these titles are basically people keeping an eye on the machines.",
+   "start_s": 235.961,
+   "end_s": 260.521,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "See, I'm less cynical about the titles. Somebody does have to run the pile. These tools hand you a mountain of options by lunch. Somebody has to find the ten worth looking at. And then kill nine. And I think that person has to be able to open the tool and make things themselves. A judge who's never made anything is just a critic.",
+   "start_s": 260.521,
+   "end_s": 281.241,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Fair. But every agency on earth claims taste. How does a client check it?",
+   "start_s": 281.241,
+   "end_s": 286.201,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "bea",
+   "text": "Okay, this is the thing I keep turning over. The expensive part of the work used to be making the thing. Now it's the cutting. So maybe you show the cutting. Here are the nine we threw out, and here's why. Nobody shows that. And it's the one thing the founder with the afternoon didn't do.",
+   "start_s": 286.201,
+   "end_s": 305.881,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "Huh. That's checkable. A client can disagree with your nine. Which means it's real. I like that more than I want to.",
+   "start_s": 305.881,
+   "end_s": 313.881,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "bea",
+   "text": "Here's the part that made me a little sad, though. The grunt work the tools just ate is where people used to build judgment. I came up doing the seventh version of the same landing page. I hated it. It also trained my eye.",
+   "start_s": 313.881,
+   "end_s": 327.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "jack",
+   "text": "That's the one that bothers me most. This business already chews through young people. Say the answer to cheap production is that nobody gets the reps. Then in five years, who's the person cutting nine out of ten? I don't have an answer. I just don't like the question.",
+   "start_s": 327.524,
+   "end_s": 344.004,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "bea",
+   "text": "Tom, here's mine for you. If good enough is free, what's the one thing in your creds a founder with a laptop couldn't have made in an afternoon?",
+   "start_s": 344.004,
+   "end_s": 353.044,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay. Speaking of laptops eating lunch. Adobe. In the same afternoon I saw a great year and an AI reckoning. How are both true? Explain it to me.",
+   "start_s": 353.807,
+   "end_s": 365.727,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "So. Adobe had a strong year, and then they told investors next year looks slower than people hoped. Investors wanted more. The part people fixated on is the Creative Cloud side, Photoshop and the gang. The worry is that it stops growing the way it did. And the mood shifted fast. Investors started asking whether AI is a headwind for a company like this. Who's next? That's the question hanging over the whole software world right now.",
+   "start_s": 365.727,
+   "end_s": 393.407,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Okay, but here's the part I can't stop looking at. The AI-first stuff, the Firefly app and friends. That's the part I'd bet on.",
+   "start_s": 393.407,
+   "end_s": 402.687,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "So the new thing is the future, and it's probably too small to cover the old thing yet. That's a company that has to walk out to where its buyers went. Because the buyers stopped walking in.",
+   "start_s": 402.687,
+   "end_s": 414.047,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Which, I'll say it, I respect. So for me the question is brutal and simple. Why Adobe, when AI is free? A feature list won't answer that. Firefly has to look like the thing a creative reaches for. The choice. Right now I think it looks like the safe old company. So Tom, here's how I see the Super Bowl idea your team's been building. Real creators making stuff with Firefly, in public. Each one reimagining the game through their own little corner of culture. Day after day. And the audience watches it get made.",
+   "start_s": 414.047,
+   "end_s": 449.807,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I like that. I'm going to push anyway, and you know it's the reach guy talking. A company that needs to grow has to win new buyers and light buyers. The person who opens Photoshop twice a year, or never. Existing subscribers loving it harder won't carry them. So who's watching your creators? People who already like making stuff. And a lot of those people already pay Adobe. Does it reach somebody who wasn't going to buy Adobe anyway?",
+   "start_s": 449.77,
+   "end_s": 476.81,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it.",
+   "start_s": 476.81,
+   "end_s": 480.09,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Ha. Thank you. I'll take hate.",
+   "start_s": 480.09,
+   "end_s": 482.49,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "But think about who the light buyer for Firefly actually is. It's somebody who never paid for Photoshop. Because Photoshop looked like a cockpit. They're on their phone. They make stuff for their group chat. They'd never call themselves a designer. Reach alone doesn't move them. They see a big ad, they shrug, they're still a light buyer. What moves them is watching somebody like them make a thing. And going, wait. I could make that. That's the creators. Made for the feed, by people the light buyer already follows.",
+   "start_s": 482.49,
+   "end_s": 517.77,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. I was picturing the light buyer as somebody who used to pay for Photoshop and stopped. You're saying Firefly's light buyer has never been in the store?",
+   "start_s": 517.77,
+   "end_s": 528.61,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Never been in the store. And scared of the store.",
+   "start_s": 528.61,
+   "end_s": 531.77,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Okay. Then I'm half moved. I still want the big screen doing the reach. The Super Bowl spot gets you in front of everybody, once. The creators are the proof that keeps going after. If the creators are the whole play, I think you're mostly talking to people who already subscribe.",
+   "start_s": 531.77,
+   "end_s": 548.57,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "I'll take half. Half is a lot, coming from you.",
+   "start_s": 548.57,
+   "end_s": 551.93,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Now Tom's part. The reorg he's heard is coming at Adobe: creatives moving under a new structure, and E-Man, who's going to oversee strategy on their side, controlling which briefs go where. My read is the budget squeeze makes the embedded team more valuable. The people making Firefly work every single day are showing Adobe's own staff what the product can do. That's the one-slide point of view he's been asked for, right there.",
+   "start_s": 551.893,
+   "end_s": 577.333,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Agreed. And make it something E-Man can watch on his phone in an elevator. No deck.",
+   "start_s": 577.333,
+   "end_s": 582.853,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "jack",
+   "text": "One piece of daily work. Then you ask him one thing. What would you want people to do differently after seeing this?",
+   "start_s": 582.853,
+   "end_s": 589.573,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "bea",
+   "text": "Tom, I don't know what the team actually made for Adobe in a normal week lately. I'm not going to guess. But if there's one thing in that pile that looks like a creator made it, that's the one I'd put on his phone. Which one is it?",
+   "start_s": 589.573,
+   "end_s": 603.653,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "jack",
+   "text": "And I'll be honest, I'm a little nervous on this one. Every big old company I've sat across from has said AI is a net positive for them. Some of them were right. I'd hate to be the guy who wrote Adobe off at three percent.",
+   "start_s": 603.653,
+   "end_s": 616.933,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Lightning round. Go.",
+   "start_s": 617.696,
+   "end_s": 619.296,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Unilever, one of the biggest advertisers on the planet, is putting its global media up for review. Every holding company just cancelled its holiday.",
+   "start_s": 619.296,
+   "end_s": 628.096,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Netflix won World Cup rights from FIFA. And Fox Sports said the tournament's momentum is now in jeopardy. Which is a very dramatic way to say we lost.",
+   "start_s": 628.096,
+   "end_s": 638.096,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Live sport keeps moving to streaming. Tom, you're pitching the Raiders, so where their fans watch is worth keeping an eye on.",
+   "start_s": 638.096,
+   "end_s": 645.216,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Meta put a huge chunk of its fourth-quarter ad budget behind Muse, its AI assistant. Growth stalled anyway.",
+   "start_s": 645.216,
+   "end_s": 652.376,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "A huge chunk of the budget, and the number stays put. I hate that phrase, the needle one. Sorry, Tom. Kalshi is Polymarket's closest rival. So every state that goes after Kalshi is drawing the rules Polymarket lives under too.",
+   "start_s": 652.376,
+   "end_s": 667.136,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Bill Gates is publicly denying that his foundation has received taxpayer money.",
+   "start_s": 667.136,
+   "end_s": 671.936,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Tom, that's a pretty good argument for thinking hard about how much the foundation's name should show in the new brand.",
+   "start_s": 671.936,
+   "end_s": 677.896,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "And a Washington ruling wiped out a fine against Coinbase over staking. Staking is basically earning interest on crypto you park with them.",
+   "start_s": 677.896,
+   "end_s": 686.136,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Coinbase is a big name in the same world as XRP, and it's one XRP gets compared to. A cleaner Coinbase makes that whole category an easier conversation.",
+   "start_s": 686.136,
+   "end_s": 696.176,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Okay. You put a blog post in my notes about Yoda and a Muppet. Who wrote it? And what does Yoda have to do with anything?",
+   "start_s": 696.939,
+   "end_s": 704.539,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Rob Campbell. He's a strategist who's been writing a blog forever, and these are his last posts of the year. He watched a new documentary about Elizabeth Holmes. The Theranos founder. Blood-testing startup, the machine never really worked, and she ended up convicted of fraud. His point: tech keeps selling magic, and people are tired of it. And his line is, remember Yoda was a Muppet. There's a hand up in there. Nobody loves Yoda less once they know. You kind of love the puppeteer more. What kills trust is pretending there's no hand.",
+   "start_s": 704.539,
+   "end_s": 739.179,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "jack",
+   "text": "I went in skeptical, and I like it. Tom, if your agency leans on AI, then the creds and the sizzle reel have to show the hand. If the Firefly work looks like the tool did it alone, you've told a client your people are optional. And with a reorg deciding who routes Adobe's briefs? That's the last thing you want them thinking.",
+   "start_s": 739.179,
+   "end_s": 759.259,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Okay, picture this. The Firefly piece, with the people in it. Who made the call. The rough frame next to the final one. The version that got thrown out.",
+   "start_s": 759.259,
+   "end_s": 769.099,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "jack",
+   "text": "What about the reel, though? It's built to hit hard in the first few seconds. Does a beat about people kill the pace?",
+   "start_s": 769.099,
+   "end_s": 775.499,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "I think it can be the hook. Rough frame, a hand moves, the finished shot snaps in. That's a cut, and it's fast. But it only works if you see choices. Somebody typing is just a different magic trick. Show what got killed. Same idea as the cutting we talked about up top. On Thursdays everything I throw on the wheel has my fingerprints all over it. Mostly where it collapsed. Nobody has ever mistaken it for magic.",
+   "start_s": 775.499,
+   "end_s": 803.819,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Tom, same rule for the reel. Don't claim magic you can't show.",
+   "start_s": 803.819,
+   "end_s": 808.219,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "bea",
+   "text": "So for the week, Tom. Speed is a stove. Everybody has one. Sell the cutting. The ones you killed, and why.",
+   "start_s": 808.182,
+   "end_s": 816.342,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "jack",
+   "text": "And get one piece of daily Firefly work onto E-Man's phone before Adobe announces the new structure. That's us. Bea, go make a puddle.",
+   "start_s": 816.342,
+   "end_s": 824.662,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "bea",
+   "text": "A confident puddle. And put snacks back on the drawer. Bye, Tom.",
+   "start_s": 824.662,
+   "end_s": 829.062,
+   "chapter": 4
+  }
+ ],
+ "cost": {
+  "real_usd": 1.0223,
+  "api_usd": 8.9489,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 63225,
+    "cache_write": 219089,
+    "api_usd": 3.0218,
+    "cache_read": 22844,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 94,
+    "input_tokens": 202,
+    "output_tokens": 107040,
+    "cache_read": 710571,
+    "cache_write": 807731,
+    "api_usd": 4.3728,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 194551,
+    "output_tokens": 12461,
+    "api_usd": 0.1557,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 10,
+    "chars": 12779,
+    "real_usd": 1.0223,
+    "api_usd": 1.0223
+   },
+   {
+    "kind": "background",
+    "calls": 5,
+    "real_usd": 0.0,
+    "api_usd": 0.3763,
+    "since": "2026-12-09T09:34:42Z",
+    "until": "2026-12-13T09:27:37Z"
+   }
+  ]
+ }
+}

@@ -721,5 +721,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261212-art1.png",
     "show": "culture",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261212.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261213",
+    "title": "Work: Sun Dec 13. Good Enough Is Free, Adobe's AI Reckoning, Yoda Was a Muppet",
+    "description": "Work (Bea and Jack): Good Enough Is Free, Adobe's AI Reckoning and Yoda Was a Muppet.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213.mp3",
+    "audio_bytes": 10059903,
+    "duration_s": 838,
+    "published_utc": "2026-12-13T09:27:37.624176Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261213.episode.json"
   }
 ]
