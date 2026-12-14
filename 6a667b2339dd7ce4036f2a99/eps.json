@@ -745,5 +745,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261213.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261214",
+    "title": "Builder: Mon Dec 14. Supabase brakes, Nano Banana 3 + calendar, Agents film their work, GPT-6.3 Astra, Crypto research pause, Claude's made-up language, Muse vs Dots",
+    "description": "Builder (Christina and Bea): Supabase brakes, Nano Banana 3 + calendar, Agents film their work, GPT-6.3 Astra, Crypto research pause, Claude's made-up language and Muse vs Dots.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261214.mp3",
+    "audio_bytes": 15745611,
+    "duration_s": 1312,
+    "published_utc": "2026-12-14T09:36:46.871443Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261214-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261214.episode.json"
   }
 ]
