@@ -769,5 +769,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261216",
+    "title": "Sports: Wed Dec 16. Jokic vs Ja, Morant or Scoot, Dame's clearance fight, Nuggets shopping",
+    "description": "Sports (Jack and Mikey): Jokic vs Ja, Morant or Scoot, Dame's clearance fight and Nuggets shopping.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261216.mp3",
+    "audio_bytes": 10350489,
+    "duration_s": 862,
+    "published_utc": "2026-12-16T10:24:27.690159Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261216-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261216.episode.json"
   }
 ]
