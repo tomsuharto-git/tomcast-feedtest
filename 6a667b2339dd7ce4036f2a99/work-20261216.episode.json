@@ -1,0 +1,745 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261216",
+ "show": "work",
+ "title": "72andSunny hires Scott Vitrone as creative chief as its New York reset continues",
+ "date": "2026-12-16",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216-art1.png",
+ "duration_s": 1083,
+ "published_utc": "2026-12-16T10:23:39.856100Z",
+ "hosts": [
+  "bea",
+  "jack"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1-72-vitrone",
+   "tag": "72andSunny + Vitrone",
+   "headline": "72andSunny hires Scott Vitrone as creative chief as its New York reset continues",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2-film-vs-prompt",
+   "tag": "ChatGPT on 35mm",
+   "headline": "OpenAI shoots ChatGPT ads on 35mm film while Ikea's ad is a 992-word AI prompt",
+   "start_s": 260.484
+  },
+  {
+   "n": 3,
+   "story_id": "s3-canva-dreamlab",
+   "tag": "Canva vs Firefly",
+   "headline": "Canva rebuilds Dream Lab with 15+ AI models and puts an 'Edit in Canva' button inside YouTube Shorts",
+   "start_s": 495.093
+  },
+  {
+   "n": 4,
+   "story_id": "s4-polymarket-trial",
+   "tag": "Polymarket on trial",
+   "headline": "First Polymarket insider-trading trial: the soldier charged over Maduro-raid bets says he thought they were legal, as Kalshi settles in Michigan",
+   "start_s": 673.819
+  },
+  {
+   "n": 5,
+   "story_id": "s5-lightning",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 867.825
+  },
+  {
+   "n": 6,
+   "story_id": "s6-barta-orgchart",
+   "tag": "Change the org chart",
+   "headline": "Thomas Barta: marketers went big on AI but forgot to change the org chart",
+   "start_s": 952.988
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Jack. Why are you whispering?",
+   "start_s": 8.995,
+   "end_s": 11.395,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Because Nora's home. She's asleep down the hall. It's ten in the morning here and she is out cold.",
+   "start_s": 11.395,
+   "end_s": 17.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Wait. Did you actually leave two hours early for the airport, like you said you would?",
+   "start_s": 17.875,
+   "end_s": 22.835,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Two and a half. I stood by the arrivals board and read it like it was going to change. She walked out, hugged me for about one full second, and said, \"Can we get food.\" That was the reunion.",
+   "start_s": 22.835,
+   "end_s": 34.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "That's a perfect reunion. Somebody should film that.",
+   "start_s": 34.435,
+   "end_s": 38.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "It was pretty good. And now there's a pair of her sneakers in the middle of my hallway. I keep stepping around them like they're furniture. I'm not moving them.",
+   "start_s": 38.595,
+   "end_s": 46.915,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "You love the sneakers.",
+   "start_s": 46.915,
+   "end_s": 48.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I love the sneakers. Don't tell her. How about you? Did anything survive the wheel this week?",
+   "start_s": 48.515,
+   "end_s": 54.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "One bowl made it all the way to the end of class. And then it kind of... sighed. Folded in on one side. My teacher called it \"expressive.\" I'm choosing to hear that as a compliment.",
+   "start_s": 54.595,
+   "end_s": 66.755,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "A sighing bowl. Okay. Let's talk about something that's trying to hold its shape. You saw the 72andSunny news?",
+   "start_s": 66.755,
+   "end_s": 74.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "I saw the name go by. Explain it like I don't read the trades. Because mostly I don't.",
+   "start_s": 74.275,
+   "end_s": 79.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "So 72andSunny is the big creative agency that started in LA. Stagwell owns it. That's the smallest of the big holding companies. Their New York office had a rough fall. A client took its work in-house. Then an October layoff took out the office's CEO, its creative chief and its strategy chief, all in one go. Earlier this month they brought in a new CEO, Rebekah Pagis, from the design side of WPP. And now Scott Vitrone is chief creative officer for New York. He came up at Wieden+Kennedy, the agency behind Nike, in New York and Portland. Skittles, ESPN, Jordan, Nike. Portland sportswear school. I know how that school thinks.",
+   "start_s": 79.955,
+   "end_s": 121.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "So new bosses on top, in an office that just got smaller.",
+   "start_s": 121.118,
+   "end_s": 125.358,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Yeah. And Tom, here's why it lands on your desk. Your agency came out of 72's leadership, and part of what you do is catch what 72 is too busy for, too small for, or conflicted out of. That's a few doors. My real question is which of them open from New York. I honestly don't know how much of your overflow comes from there and how much from LA. If it's mostly LA, this is a footnote.",
+   "start_s": 125.358,
+   "end_s": 150.238,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "My gut says more overflow, not less. New leaders chase the big shiny wins first. The small stuff falls off the table. Somebody has to catch it.",
+   "start_s": 150.238,
+   "end_s": 159.918,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "I'd bet the other way, at least for a few months. Smaller team, two new bosses, everybody wants a win on the board. They keep every project in their own building. That's a hunch. And then conflicts. A new creative chief usually wants new categories, and every new category could conflict your agency out of something, or into something. Who tells your agency when that happens?",
+   "start_s": 159.918,
+   "end_s": 183.038,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. I'd have said, oh, it's family, they just call. And families are famously great at telling each other things.",
+   "start_s": 183.038,
+   "end_s": 193.038,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Ha. Famously.",
+   "start_s": 193.038,
+   "end_s": 194.878,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "But the move is the same whichever of us is right. Show up early as a partner. A new creative chief wants to show a point of view fast. So the hello shouldn't be a courtesy email. It should be one thing your team made that he looks at and thinks, huh, I couldn't make that in my building. Then you're useful in his first month, and nobody reads you as a rival.",
+   "start_s": 194.878,
+   "end_s": 216.518,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "I agree with that, plainly. No pitch. Just something useful.",
+   "start_s": 216.518,
+   "end_s": 220.398,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "And Tom, you've got your own story this week. The Adweek interview, the new site, the creds going live. Everyone will be reading about 72's New York chapter at the same time. I've spent a year looking for a sentence about my job that my mom can repeat to her friends. The only kind that holds still is about a thing I made. Same for you.",
+   "start_s": 220.361,
+   "end_s": 240.921,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "Which brings me to the creds. I'd keep whatever claim goes live to the one you can defend. That's the slide people screenshot. A smaller claim you can defend is worth more than a big one somebody corrects in public.",
+   "start_s": 240.921,
+   "end_s": 253.161,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "Fewer claims, better edit. And speaking of the edit, here's the funniest thing I saw all week.",
+   "start_s": 253.161,
+   "end_s": 259.721,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "The AI company and the furniture company swapped clothes. OpenAI's new ChatGPT campaign looks like real movies. Real actors, real locations.",
+   "start_s": 260.484,
+   "end_s": 270.724,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Wait. ChatGPT is the robot. Why would the robot shoot on film?",
+   "start_s": 270.724,
+   "end_s": 275.364,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That's the joke! It's called \"Make a Day Do Anything.\" It's from an independent agency, Isle of Any, and a directing collective called MEGAFORCE. Two films, cut like movie trailers. In one, a working mom's daughter's school closes, so she rebuilds her whole day. In the other, a group of colleagues get a pitch ready to buy their own business. Ordinary days, treated like little movies, and ChatGPT is a character in them. Same week, Ikea goes the other way. The agency McCann made it for the Ikea franchise in Saudi Arabia and Bahrain. It's one square printed sheet with 992 words of AI instructions on it. You put it on your floor and photograph the room. You upload both to an AI app. It asks about your style, your budget, who lives there. Then it hands back a redesign and a shopping list. It replaces the paper catalogue Ikea killed in 2020.",
+   "start_s": 275.364,
+   "end_s": 333.204,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "So the robot people went analogue, and the sofa people went software.",
+   "start_s": 333.204,
+   "end_s": 337.604,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "And I know which one's hot. The sheet. You hold it, you use it, you show your sister what your living room could look like. Nobody tells their sister about a trailer.",
+   "start_s": 337.604,
+   "end_s": 347.524,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I'd grade them on something else. Which one do people remember as that brand? Brands grow by getting thought of by a lot of people. Most of them will never touch the thing. So how many people actually put that sheet on the floor? You need the sheet, an app that works with it, a photo of your room. The trailer reaches everybody sitting in a cinema. And if OpenAI keeps that trailer look two years running, people start recognizing it before they see a logo. Then I'd call it an asset. But I'd bet they get bored in month eight and change it. The people running a campaign always get bored before the buyers do.",
+   "start_s": 347.487,
+   "end_s": 382.847,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Okay, but think about why the sheet works at all. It's weird. Nine hundred and ninety-two words on your floor! Nobody on earth mistakes that for somebody else's ad. A good-looking trailer? Those are everywhere right now. Half the industry is shooting on film to prove it's human.",
+   "start_s": 382.847,
+   "end_s": 400.447,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. If the weirdness is what tells you whose ad it is, the sheet might stick to Ikea better than a pretty trailer sticks to anybody.",
+   "start_s": 400.447,
+   "end_s": 409.407,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "And I'll give you my weak spot before you find it. Nobody's reported any results. The page itself warns the images might not match the real products. And the clever part, the redesign, happens inside somebody else's AI app.",
+   "start_s": 409.407,
+   "end_s": 423.727,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "That's the bit that would keep me up if I were the client. Your brand experience, running on software you don't own and can't fix. Tom, this hits your new site. You want a playful AI module on the homepage. And leadership warned that a homepage that's only a prompt box won't rank in search. Ikea's sheet lives on paper, so search never matters to it. Your homepage lives or dies on being found. So I'd put the toy inside the site, with real words around it, for the people and the robots looking for you. And one question first. What does it make a visitor do twice?",
+   "start_s": 423.69,
+   "end_s": 459.61,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "I'd prototype that module in a weekend, before anyone writes a deck. Then you watch. Do people play, or bounce? And the Firefly creds are the same lesson as OpenAI. If any of that reel is demo footage, swap in work that actually ran. The thing that happened in the world beats the demo every time. Says the woman with a graveyard of demos.",
+   "start_s": 459.61,
+   "end_s": 482.33,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "One question back to you, Tom. When your team looks at that Ikea sheet, what do they see? A model for a client, or a cool thing to bring up in pitches? Those lead to very different decks.",
+   "start_s": 482.33,
+   "end_s": 493.53,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Speaking of somebody else's software. Bea, Canva did something this week that I liked more than I expected to.",
+   "start_s": 495.093,
+   "end_s": 502.213,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Canva, the design app every marketing coordinator on earth has open in a tab. And this one goes right at Firefly, Adobe's AI image and video tool. Your team works on that every day, Tom. Okay, picture this. You're a creator. It's eleven at night and your Short is almost done. The dull part is left. Download it, re-upload it, fight the file size. Canva just deleted that step. You publish straight to YouTube Shorts from where you made it. There are templates built just for Shorts. There's an \"Edit in Canva\" button on the Short itself, so a viewer can open the template behind what they just watched. And they rebuilt Dream Lab, their AI workspace. Image, video and audio from a pile of different models, all in one place. Free users get it too. I'll say it before you can. Distribution beats features. Creators go where the publish button is. But the button only shows up on Shorts made from a free Canva template. Premium templates and from-scratch stuff just get a little \"Made with Canva\" note.",
+   "start_s": 502.213,
+   "end_s": 567.933,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "jack",
+   "text": "So who does that help? Canva. Every one of those Shorts is a tiny ad for Canva. It does nothing for Firefly. And a pile of templates means a lot of Shorts that look like cousins. I'd bet most of what comes out of it is the same polite cousin of everything else.",
+   "start_s": 567.933,
+   "end_s": 584.533,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "bea",
+   "text": "I'll fight you on that a little. A template is a taste decision somebody already made. So a creator starts from something that looks finished. That's how you get thousands of people actually publishing. And the Edit button is an invitation to remix. Culture picks up what's easy to remix. Polite cousins, sure. A lot of polite cousins is still a family reunion.",
+   "start_s": 584.533,
+   "end_s": 607.573,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Ha. Okay. Then here's the hard one, and I don't have a tidy answer. Why does Firefly exist, beyond being the safe model? Safe is a procurement reason. It gets you picked by a legal department. A twenty-two-year-old on a Tuesday night has never once picked a tool for being safe.",
+   "start_s": 607.536,
+   "end_s": 626.656,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Nobody has ever posted \"made with the safe one\" and gotten a single share.",
+   "start_s": 626.656,
+   "end_s": 631.616,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "jack",
+   "text": "So Tom, that's the question for your Super Bowl idea. The one where a creator plus Firefly equals a what-if. What does a creator make with Firefly that she can't make in Canva? If the what-if works on any of those other models, Firefly isn't the reason anybody shows up. So don't hand him a Canva scare deck. Hand him a question. Where does a creator land when she wants to play with a what-if? If the answer is a blank prompt box, that's the gap. And Tom, I really don't know this one: does anyone at Adobe own that question today?",
+   "start_s": 631.616,
+   "end_s": 665.776,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "bea",
+   "text": "And make one what-if that only works with Firefly. Just one. Then the question shows up with proof attached.",
+   "start_s": 665.776,
+   "end_s": 673.056,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay, the one I've been dreading. Jack, catch me up on Polymarket. I keep seeing \"insider trading\" and \"bets\" in the same headline, and my brain refuses to hold both.",
+   "start_s": 673.819,
+   "end_s": 685.499,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Polymarket and Kalshi are the sites where people bet on real-world events. Elections, games, whether something happens by a certain date. This week in Manhattan federal court, the first Polymarket insider-trading trial started. The defendant is a Special Forces master sergeant, Gannon Van Dyke. Prosecutors say he used classified information about the raid that ousted Venezuela's Maduro. He placed 13 trades and won more than $400,000. The charges include commodities fraud, wire fraud and misuse of confidential government information. He testified he thought the bets were legal. His lawyer is Mark Geragos, the celebrity defense attorney. The argument is that this was gambling. And federal insider-trading law doesn't cover gambling the way it covers a commodity. Close enough. And whatever they decide becomes the first sentence people carry around about the whole category. Then there's Kalshi, the rival. A judge barred them from advertising sports markets in Michigan, and the lawsuit keeps going. The order stays in place. And Kalshi has new commercials out this very week.",
+   "start_s": 685.499,
+   "end_s": 752.299,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That's a lot of nerve. Okay, my gut. Polymarket's line about markets knowing first was a great brand idea, for about a year. Now the loudest story about knowing first is a soldier who allegedly knew because he was in the room. I'd tell a client to shelve it. And I'm usually the one who wants to run straight at the hot thing.",
+   "start_s": 752.299,
+   "end_s": 774.059,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. Most people who'll be in a buying moment next year will never hear the name Van Dyke. They remember a name and a feeling. Kalshi's betting on exactly that, and paying the fine like a cost of doing business. And I'll be honest about why I'm slow to say shelve it. I once talked a brand out of signing a young athlete because he felt too risky. Somebody else built ten years on him. So I don't love killing things on a feeling.",
+   "start_s": 774.022,
+   "end_s": 801.542,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Oof. Okay. But you just said yourself the line can sound like someone in the room.",
+   "start_s": 801.542,
+   "end_s": 807.382,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "jack",
+   "text": "It can. So I'd go find out whether a normal person hears it that way. A few conversations, a week, no deck. I wouldn't shelve it on instinct, and I wouldn't run it on instinct either.",
+   "start_s": 807.382,
+   "end_s": 818.662,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Fair. Tom, legal and the client's reputation people are the real gatekeepers now. So build a rough version they can actually watch. A working thing is a lot harder to say no to than a deck describing one.",
+   "start_s": 818.662,
+   "end_s": 831.862,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "jack",
+   "text": "And make it work whichever way the jury goes, because both answers change what a brand in this category can say. My question for you, Tom: does the idea still work with the category taken out? If it only works next to a trial headline, you've got a news hook, and those expire.",
+   "start_s": 831.862,
+   "end_s": 847.622,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Also, small boring thing. The creds figure. Your notes say it's being corrected to \"nearly $500M\" across the deck and the site. Do it before anybody sees it. Rounding up in a week that's all about who knew what is a bad look.",
+   "start_s": 847.622,
+   "end_s": 863.542,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Agreed. Nobody wants to be that screenshot right now.",
+   "start_s": 863.542,
+   "end_s": 867.062,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Quick ones. Unilever, the soap-and-ice-cream giant, put its global media account up for review. First time since 2024. Every holding company, Stagwell included, spends January chasing that one.",
+   "start_s": 867.825,
+   "end_s": 880.945,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Nestlé is using AI to grade creative and check how its agencies execute. So the robot's in the client meeting now.",
+   "start_s": 880.945,
+   "end_s": 888.305,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Then I'd want to know what it was trained to like.",
+   "start_s": 888.305,
+   "end_s": 891.025,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Adweek surveyed 250 marketing leaders about AI shopping agents, software that shops for you. Most think it will reshape buying by 2028. Hardly any have built anything for it. That gap is exactly where an AI-forward agency fits.",
+   "start_s": 891.025,
+   "end_s": 907.425,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Elon Musk said there's something \"fishy\" about the Gates Foundation. Bill Gates denies it. Tom, I'd ask how much that name helps or hurts your campaign site. What does your research say?",
+   "start_s": 907.425,
+   "end_s": 918.625,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "bea",
+   "text": "The OCC, the federal bank regulator, opened license applications for stablecoins. Those are the crypto coins pegged to the dollar. The deadline is January 18. Tom, does that change anything for Ripple's dollar coin, RLUSD, before the XRP 2027 scope lands?",
+   "start_s": 918.625,
+   "end_s": 937.425,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "jack",
+   "text": "And more canned cocktails hit the shelf. Spiked Pop, Cutwater, and something called Big Sipz.",
+   "start_s": 937.425,
+   "end_s": 943.745,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Big Sipz. With a z. The shelf's getting crowded. Tom, how does that crowd change what you'd tell High Noon?",
+   "start_s": 943.745,
+   "end_s": 952.225,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "jack",
+   "text": "So you save a huge chunk of time on the making, and give it all back in a meeting.",
+   "start_s": 952.988,
+   "end_s": 957.868,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "bea",
+   "text": "And Tom, you've got the extreme version with Gates. Your agency's pitch is that speed is a creative advantage. So you make it in an afternoon, and then it sits in review for a season.",
+   "start_s": 957.868,
+   "end_s": 969.388,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "jack",
+   "text": "I'd bet most of the speed you sell ends up as a nicer-looking waiting room. So ask Gates for the approvers and the stage gates. Then push it one step further. Ask who can actually say no, and who can only say \"have you thought about.\" I'd guess half the hands on a video never change a frame. Same thing closer to home. Adobe's reorg moves briefs through E-Man and a producer team. And Stagwell's making everyone use Workfront, the project-tracking software. A tool doesn't decide who signs off. If nobody writes that down, you've bought a prettier inbox.",
+   "start_s": 969.388,
+   "end_s": 1003.868,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "bea",
+   "text": "I'd go easier on the tool. If it forces somebody to write down who signs off on what, good. But I'd change the fix. If Gates only sees the finished video, every reviewer gets one shot at it, so each one reaches for a change. Use the speed up front. Show them something rough in week one, when changing their mind costs nothing. Has Gates ever seen anything rough from you?",
+   "start_s": 1003.868,
+   "end_s": 1027.748,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "jack",
+   "text": "That's a better answer than mine. And here's the other side. A foundation putting its name near maternal and child health has real reasons to be careful. So leave the review alone. Get the right three people looking early, once. I was the slow hand in a few of these chains as a CMO. It's very easy to forget that once you're the one waiting.",
+   "start_s": 1027.748,
+   "end_s": 1047.988,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Okay, Tom, for your week. Make the award line exactly as true as your notes say. And let the site carry the work.",
+   "start_s": 1047.988,
+   "end_s": 1055.308,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "jack",
+   "text": "And design the decision path along with the work. Ask Gates who has to see it, and who just likes to. Then show them something ugly, early.",
+   "start_s": 1055.308,
+   "end_s": 1064.188,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "bea",
+   "text": "That's us. Go wake your daughter, Jack.",
+   "start_s": 1064.231,
+   "end_s": 1067.431,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'm going to go stand in the hallway and look at the sneakers. Waking her up is off the table. See you next time, Tom.",
+   "start_s": 1067.431,
+   "end_s": 1074.071,
+   "chapter": 6
+  }
+ ],
+ "cost": {
+  "real_usd": 1.331,
+  "api_usd": 11.5524,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 70569,
+    "cache_write": 299962,
+    "api_usd": 3.816,
+    "cache_read": 24443,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 143,
+    "input_tokens": 314,
+    "output_tokens": 140749,
+    "cache_read": 1207162,
+    "cache_write": 1025136,
+    "api_usd": 5.6294,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 309132,
+    "output_tokens": 21760,
+    "api_usd": 0.2318,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 13,
+    "chars": 16638,
+    "real_usd": 1.331,
+    "api_usd": 1.331
+   },
+   {
+    "kind": "background",
+    "calls": 6,
+    "real_usd": 0.0,
+    "api_usd": 0.5442,
+    "since": "2026-12-13T09:27:37Z",
+    "until": "2026-12-16T10:23:39Z"
+   }
+  ]
+ }
+}

@@ -757,5 +757,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261214-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261214.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261216",
+    "title": "Work: Wed Dec 16. 72andSunny + Vitrone, ChatGPT on 35mm, Canva vs Firefly, Polymarket on trial, Change the org chart",
+    "description": "Work (Bea and Jack): 72andSunny + Vitrone, ChatGPT on 35mm, Canva vs Firefly, Polymarket on trial and Change the org chart.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216.mp3",
+    "audio_bytes": 12999933,
+    "duration_s": 1083,
+    "published_utc": "2026-12-16T10:23:39.856100Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261216.episode.json"
   }
 ]
