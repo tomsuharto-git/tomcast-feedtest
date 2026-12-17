@@ -1,0 +1,1257 @@
+{
+ "schema": 1,
+ "guid": "tomcast-builder-20261217",
+ "show": "builder",
+ "title": "Claude Code can now resume a stopped workflow without redoing finished agents",
+ "date": "2026-12-17",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217-art1.png",
+ "duration_s": 1443,
+ "published_utc": "2026-12-17T09:41:31.635959Z",
+ "hosts": [
+  "christina",
+  "bea"
+ ],
+ "speech_start_s": 9.425,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "b1",
+   "tag": "Trivia + workflow resume",
+   "headline": "Claude Code can now resume a stopped workflow without redoing finished agents. Trivia's half-done pool repair is the place to try it",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "b2",
+   "tag": "tx + Agentcy",
+   "headline": "A builder says plain transcript search beat every memory system he tried. That changes how Agentcy could propose rules",
+   "start_s": 320.594
+  },
+  {
+   "n": 3,
+   "story_id": "b3",
+   "tag": "Mods + repo-registry",
+   "headline": "Claude Code mods can step into a tool call. repo-registry's push guard could show the account right next to the prompt",
+   "start_s": 566.243
+  },
+  {
+   "n": 4,
+   "story_id": "n1",
+   "tag": "GPT-6.3 Astra",
+   "headline": "GPT-6.3 Astra: OpenAI's correction lands, and reviewers single out 3D and animation",
+   "start_s": 748.489
+  },
+  {
+   "n": 5,
+   "story_id": "n2",
+   "tag": "Skydive + Gemini Agent",
+   "headline": "Computer use speeds up and spreads: OpenAI's Skydive, and Google's free Gemini agent",
+   "start_s": 962.655
+  },
+  {
+   "n": 6,
+   "story_id": "n3",
+   "tag": "Open weights squeeze",
+   "headline": "Open weights under pressure: a federal bill would require ID to download some models, and a new archive aims to keep them",
+   "start_s": 1156.181
+  },
+  {
+   "n": 7,
+   "story_id": "n4",
+   "tag": "AI cyber week",
+   "headline": "Cyber week: officials blame AI for outages, Google ships a defense model, and Claude Code quietly swaps models on flagged messages",
+   "start_s": 1304.987
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi Tom. Hi Bea. Wait. Are you chewing?",
+   "start_s": 9.425,
+   "end_s": 13.425,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Clementine. Sorry. I've decided it's the only food you can eat in a meeting and still look like a functioning adult.",
+   "start_s": 13.425,
+   "end_s": 21.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "You peel it in one long spiral, don't you. You're a spiral person.",
+   "start_s": 21.505,
+   "end_s": 26.145,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "I am a spiral person. I will not apologize. What did you do this weekend?",
+   "start_s": 26.145,
+   "end_s": 31.345,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "I went to the holiday market in town. Bought a candle that's supposed to smell like a library. It smells like a basement with a good attitude.",
+   "start_s": 31.345,
+   "end_s": 39.105,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Ha. Keep it. Most honest candle in New Jersey.",
+   "start_s": 39.105,
+   "end_s": 43.345,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Okay, the real question. The photo thing for your mom. Did anything happen? Or did you start something shinier?",
+   "start_s": 43.345,
+   "end_s": 51.105,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Something happened! I made a decision. The whole point is sorting four decades of family photos by who's in them. And it could never sort anybody, because I'd never decided what counts as the same person. So now there's a rule. If my mom would say the name, it's that person. My uncle at nineteen with a mustache, my uncle at sixty? One guy. She'd say \"that's Ray\" both times.",
+   "start_s": 51.105,
+   "end_s": 76.385,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Bea, that's lovely. That's a whole philosophy of family.",
+   "start_s": 76.385,
+   "end_s": 80.865,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "It took me two months to write a sentence a kindergartner could write. And then, first run, my laptop went to sleep about two hundred photos in. I started the whole thing over. From zero.",
+   "start_s": 80.865,
+   "end_s": 93.025,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "Oh no.",
+   "start_s": 93.025,
+   "end_s": 94.225,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Which is why I'm weirdly emotional about the first story. Claude Code can now pick a stopped job back up, and the helpers that already finished don't run again.",
+   "start_s": 94.225,
+   "end_s": 103.825,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Slow down for me. A job meaning what? I keep seeing the word \"workflow\" and it means nothing to me.",
+   "start_s": 103.825,
+   "end_s": 112.225,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Fair. The name is vague. Picture a foreman with a clipboard. A workflow is a written plan that sends out a whole crowd of helpers. Each one is a little Claude doing one piece. Then the plan makes them check each other's answers. Now, if the whole thing fails or you stop it, there's a resume key on the workflows screen. Finished helpers stay finished. It only restarts the ones that didn't get there.",
+   "start_s": 112.188,
+   "end_s": 137.388,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "So the foreman doesn't make the whole class redo their homework because one kid got sent home.",
+   "start_s": 137.388,
+   "end_s": 142.748,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "That's it. And Tom, this is the shape of your trivia pool. You had helpers repairing and source-checking the question bank, one category at a time. Some categories got done. Then on November 29th the run hit your usage limit, which is the cap on how much work your subscription lets Claude do in a stretch. Every helper stopped. The rest just sat there. The lighter ones, too.",
+   "start_s": 142.748,
+   "end_s": 166.428,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "The easy ones! That's like leaving the dishes after cooking the whole dinner.",
+   "start_s": 166.428,
+   "end_s": 170.748,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Rude. Accurate. So here's the pitch, Tom. Next time, tell Claude to run the leftover eleven as one workflow. One helper per category. Then a second pass that goes back and checks the sources on each one. Later, same shape for the deeper easy questions and the new categories. If the limit hits again, you hit resume, and you don't burn usage twice on the categories that are done. Two honest things, though. Nothing says the last run was a workflow, so this is for the next run. It won't rescue the last one. And the update talks about jobs that failed or got stopped. Nobody's shown whether hitting a usage limit counts.",
+   "start_s": 170.748,
+   "end_s": 211.308,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "Okay, here's the part I can't see from out here. Who decides a category is finished? Say that second pass catches a bad question. Does the category go back in the pile? Or does it stay finished because a helper said so? This quiz has a voice host reading questions to families around a table. A wrong answer, said confidently, out loud. That's the whole nightmare.",
+   "start_s": 211.271,
+   "end_s": 235.671,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "Oof. Yeah. And it's your call, Tom. I'd make finished mean the checker signed off. The writer's opinion doesn't count. Then you read a few categories yourself, out loud, like the quizmaster would. Anything that sounds wrong in your mouth goes back.",
+   "start_s": 235.671,
+   "end_s": 252.391,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "I love that you'd make him perform it.",
+   "start_s": 252.391,
+   "end_s": 255.031,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "bea",
+   "text": "The ear catches what the eye skips. One more gotcha, and it's the one that'd actually bite. A workflow can have a big crowd of helpers all running at the same time.",
+   "start_s": 255.031,
+   "end_s": 265.351,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "That sounds like good news?",
+   "start_s": 265.351,
+   "end_s": 267.671,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "bea",
+   "text": "It sounds like good news! But every helper running at once is eating your usage. A big crowd means you hit the wall much faster. And the wall is literally what stopped the last run. So I'd cap it at four. Picture a row of little booths with only four lights on at a time. Slow enough that a stop feels like a pause. Put the number right in the ask. The setting you never looked at is the one that bites you.",
+   "start_s": 267.671,
+   "end_s": 293.751,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "How does he know resume actually works before he bets a weekend on it?",
+   "start_s": 293.751,
+   "end_s": 297.831,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "bea",
+   "text": "Run three categories with the cap. Stop it on purpose. Hit resume. If the finished ones don't rerun, you've learned the thing that matters for the price of a coffee. Then let it loose.",
+   "start_s": 297.831,
+   "end_s": 309.671,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "Slow and finished. Says the woman who just restarted two hundred photos.",
+   "start_s": 309.671,
+   "end_s": 315.031,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "bea",
+   "text": "I contain multitudes. Mostly unfinished ones.",
+   "start_s": 315.031,
+   "end_s": 319.831,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "christina",
+   "text": "You know what that made me think of? Remembering. There was a post going around the builder corner of the internet this week, and I'm the non-coder here, so take my version with salt. A guy built a little search for Claude's old conversations with him. He's pretty excited about it.",
+   "start_s": 320.594,
+   "end_s": 337.554,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Just search? Okay, that made me sit up. Did he test it against anything? Or is that how it feels?",
+   "start_s": 337.554,
+   "end_s": 345.314,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "christina",
+   "text": "How it feels. One guy, no scoreboard. But you read it. What does it actually do?",
+   "start_s": 345.314,
+   "end_s": 351.634,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Picture a card catalog for every conversation you've ever had with Claude. Separate drawers. What you asked for. What Claude decided. What it actually ran on your machine. And the last drawer pulls up one exact line, word for word, with where it lives. That's the magic one. It doesn't summarize you. It quotes you.",
+   "start_s": 351.634,
+   "end_s": 372.834,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Here's what I keep thinking about. Tom has a thing that's supposed to remember him.",
+   "start_s": 372.834,
+   "end_s": 377.874,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Agentcy. Tom, your strategy colleague that lives in Claude. It has a learning side. It saves what you say in sessions, then suggests rules based on your words. Something like \"never salesy in client copy.\" Only the rules you accept go into its handbook, which it reads every time it starts work.",
+   "start_s": 377.874,
+   "end_s": 396.834,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "christina",
+   "text": "So where's the handbook?",
+   "start_s": 396.834,
+   "end_s": 398.354,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Honestly? It looks empty. Nothing shows a single accepted rule yet. It's a frame on the wall with no picture in it.",
+   "start_s": 398.354,
+   "end_s": 406.674,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Then what if every suggested rule showed up with a receipt? The day you said it, the exact line. You read the rule. Then you read yourself saying it.",
+   "start_s": 406.674,
+   "end_s": 417.314,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Oh, I love that. That's Tom's own rule pointed back at the machine: every claim needs a source. And you can't really judge a paraphrase. A paraphrase always sounds so sure of itself. You need the actual sentence, in the actual mood you said it.",
+   "start_s": 417.314,
+   "end_s": 434.034,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "christina",
+   "text": "And here's the part I want to fight about. If search is this good, maybe the handbook stays tiny. The handbook is what you decided, Tom. Everything else is what you happened to say. People say a lot of things at eleven at night they would never sign.",
+   "start_s": 433.997,
+   "end_s": 450.157,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Hmm. I'm with you on small. I'll push on tiny, though. Search only finds sentences somebody typed. The best rules are a pattern across eleven sessions, and nobody ever typed the pattern. Somebody still has to write the rule. The receipt just proves it isn't made up.",
+   "start_s": 450.157,
+   "end_s": 467.837,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "christina",
+   "text": "So who writes it? Tom, digging through the pile? Or Agentcy tapping him on the shoulder?",
+   "start_s": 467.837,
+   "end_s": 473.117,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Agentcy taps, you judge. That's the split it already has. And there's a second reason to keep a real handbook. If the only memory is \"go search,\" you're betting Claude remembers to look. Every single time. The accepted rules get read at the start of every session. It can't forget them.",
+   "start_s": 473.117,
+   "end_s": 491.597,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "christina",
+   "text": "Okay, that part's fair. But taste isn't only the things you can quote yourself saying. The rule Tom just feels, the sense that something's off, never shows up as a line to cite.",
+   "start_s": 491.597,
+   "end_s": 503.197,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. Honestly? I don't know. Maybe a rule with no receipt is its own signal. It means you wrote that one yourself, on purpose.",
+   "start_s": 503.197,
+   "end_s": 514.717,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "christina",
+   "text": "What I'd want to know is whether clicking through ever changes his answer. If he accepts everything because it's his own voice, the receipt is decoration.",
+   "start_s": 514.717,
+   "end_s": 524.237,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Great test. And the ask is small. Tell Claude: every proposed rule shows the session and the line, with my own sentence right next to it. Agentcy already has the piece that saves your words, so this is a display on top of something that exists. I'd leave the newer piece alone for now, the part where Playbook, your task app, hands it jobs. It's built, but it's never been proven on a real job. Let one go through before you pile anything on.",
+   "start_s": 524.2,
+   "end_s": 552.2,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 18,
+   "speaker": "christina",
+   "text": "Add the time, though. Your own sentence, stamped 11:40 p.m. That's the politest way a machine has ever asked \"are you sure?\"",
+   "start_s": 552.2,
+   "end_s": 561.32,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 19,
+   "speaker": "bea",
+   "text": "Ha. He'll grumble for a day and then he'll love it.",
+   "start_s": 561.32,
+   "end_s": 565.48,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Can I stay on \"show me before I decide\"? Because the next one is the same instinct, except it's on your screen.",
+   "start_s": 566.243,
+   "end_s": 573.363,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Go.",
+   "start_s": 573.363,
+   "end_s": 574.003,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Claude Code has these things called mods. They've been around a while, so they aren't new. What's new is they got tweaked again in this week's updates. Here's the picture. Most add-ons stand outside Claude Code and pass it notes. A mod lives in the room. So it can draw its own panel on your screen. It can run a command instantly, without Claude taking a turn. And the big one: it can freeze something Claude's about to do, ask you a question, and only then let it go.",
+   "start_s": 574.003,
+   "end_s": 603.203,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Freeze it how? Like a bouncer?",
+   "start_s": 603.203,
+   "end_s": 605.523,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Okay, picture this. Claude's about to do a force push. That's a push that overwrites whatever's already sitting on GitHub. The scary kind. The screen stops. A card comes up. Here's what this would change. Proceed. Cancel. I want that card on my whole life.",
+   "start_s": 605.523,
+   "end_s": 623.523,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "christina",
+   "text": "So where does Tom come in?",
+   "start_s": 623.523,
+   "end_s": 625.523,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Repo-registry. Tom, that's your tool that checks on all your code folders every day. It has a guard that reads each command Claude runs and works out which project it's touching. Right now that report goes somewhere quiet. A mod could put it right above the prompt at the moment you push. This is going to this GitHub account. You've got a personal account and a work account. One glance, and you know client work isn't headed to your personal one.",
+   "start_s": 625.523,
+   "end_s": 651.963,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "christina",
+   "text": "I like it. But Tom, you push by default. That's your own rule. If this thing stops every push, you rip it out in a week.",
+   "start_s": 651.963,
+   "end_s": 660.563,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Totally. So show it every time, and stop it rarely. It only holds the push when the account looks wrong.",
+   "start_s": 660.563,
+   "end_s": 667.243,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "christina",
+   "text": "Then what makes it the one time you actually read it? A label you see forty times a day turns into wallpaper.",
+   "start_s": 667.243,
+   "end_s": 673.843,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Oh, that's good. It has to look different on the bad day. A normal push gets a quiet gray line. The wrong account turns it a color, and it holds, with Proceed and Cancel. If the odd push looks like every other push, nobody's ever going to notice it.",
+   "start_s": 673.806,
+   "end_s": 690.206,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "christina",
+   "text": "Okay. Now the part that makes me nervous. I read warning labels even when I don't understand the plumbing. What can one of these get at?",
+   "start_s": 690.206,
+   "end_s": 699.166,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Everything you can. That's the catch. A mod runs as you. It sits outside the safety fence that Claude's own commands run inside. It can read your keys and passwords. It can even approve things your own rules would have blocked. There's a built-in safety setting that stops a mod from doing that, and you want it switched on. So before you install anybody else's mod, have Claude run the check that lists what a mod hooks into, without running it. Read the label.",
+   "start_s": 699.166,
+   "end_s": 728.366,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "christina",
+   "text": "And Tom's own?",
+   "start_s": 728.366,
+   "end_s": 729.886,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Watch-only. It looks. It tells you. The only thing it ever does is hold a push to the wrong account. You can ask Claude for that in one sentence. First ask it to confirm that built-in safety setting is on.",
+   "start_s": 729.886,
+   "end_s": 743.006,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "christina",
+   "text": "A seatbelt light, basically. You don't argue with it. You just notice when it's on.",
+   "start_s": 743.006,
+   "end_s": 747.726,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Can we do the big one? OpenAI's new top model, GPT-6.3 Astra. For me it's a comeback story. The last one, 6.2, came out in November, and people found it exhausting. It quit early. It needed nagging. Now this. And the reviews flipped almost overnight.",
+   "start_s": 748.489,
+   "end_s": 770.089,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Flipped all the way? Or flipped with an asterisk?",
+   "start_s": 770.089,
+   "end_s": 773.529,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Asterisk. Everybody's thrilled to be back, and almost nobody's switching. It costs about what Fable costs.",
+   "start_s": 773.529,
+   "end_s": 780.729,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Okay, quick map for that, Tom. Anthropic has Opus, the everyday one, the one people keep open all day. And Fable, the top one, the expensive one you leave working overnight. Astra sits up in Fable territory on price. And for the long overnight jobs, people still pick Fable.",
+   "start_s": 780.729,
+   "end_s": 798.889,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Good. Just not good enough to move house.",
+   "start_s": 798.889,
+   "end_s": 802.009,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "I trust that more than a rave, honestly. So what's the 3D thing? Everybody keeps saying 3D.",
+   "start_s": 802.009,
+   "end_s": 808.889,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "christina",
+   "text": "That's where it shines. The praise for its 3D and animation work is loud. Claire Vo, who hosts a show about how people actually build with AI, made painterly little animated shorts and an interactive owl, mostly in code. And she kept a list of its creative tells. It keeps reaching for octopuses and lighthouses. She calls it the visual equivalent of an em dash.",
+   "start_s": 808.889,
+   "end_s": 834.249,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Ha. Tom's going to feel that one in his bones. The em dash is that long dash AI writing can't stop using. It's the giveaway. So the octopus is the picture version. I can see exactly how it'd go for me. I'd ask for an owl in a moody forest and get a very nice lighthouse. With an octopus on it.",
+   "start_s": 834.249,
+   "end_s": 856.089,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Wearing a tiny scarf.",
+   "start_s": 856.089,
+   "end_s": 857.769,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Ha! But honestly, an owl scene like that is a pitch film. At an agency, that was a week and a freelancer. Now somebody with taste and no studio makes it in an afternoon.",
+   "start_s": 857.769,
+   "end_s": 869.929,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "christina",
+   "text": "So where did the freelancer's week go? Who gets paid? That painterly look it's so good at came from illustrators and animators.",
+   "start_s": 869.929,
+   "end_s": 878.569,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Yeah. I don't have a clean answer. I think the freelancer with taste gets faster. The one who was paid for the hours gets squeezed. I don't love saying that out loud. The only hopeful bit: a model with tics hands you the cut list, and knowing what to cut is the part nobody can bill an afternoon for.",
+   "start_s": 878.532,
+   "end_s": 898.852,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 12,
+   "speaker": "christina",
+   "text": "One knock I keep seeing is that it's gotten a little more flattering.",
+   "start_s": 898.852,
+   "end_s": 902.852,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Sycophancy. That's the word for a model that tells you what you want to hear. And a warm collaborator who agrees with you is exactly how you ship the wrong thing. There's also a new setting that keeps it working for hours on its own. Thrilling. But the read is it builds beautifully and can't decide what's worth building.",
+   "start_s": 902.852,
+   "end_s": 921.572,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 14,
+   "speaker": "christina",
+   "text": "The line that got me was the idea that a model could get good at sounding like you. Some mornings I read my old issues and wonder if I was better when nobody was counting. I'm not sure I want a machine that's good at being me.",
+   "start_s": 921.572,
+   "end_s": 936.532,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Hey. It can sound like you. It can't decide what you'd cut. That part stays yours, and you're mean with a red pen.",
+   "start_s": 936.532,
+   "end_s": 943.972,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 16,
+   "speaker": "christina",
+   "text": "I am very mean with a red pen. Okay, so Tom, think of it as a yardstick. Your work runs on your Claude subscription, so there's nothing to switch. But when you make something visual, it shows you where the bar is.",
+   "start_s": 943.972,
+   "end_s": 958.292,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Make it with Claude. Then strike every octopus.",
+   "start_s": 958.292,
+   "end_s": 961.892,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Same company, same week, the other thing I couldn't stop watching. Skydive.",
+   "start_s": 962.655,
+   "end_s": 967.935,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Which sounds like an energy drink.",
+   "start_s": 967.935,
+   "end_s": 970.095,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "bea",
+   "text": "It really does. It's ChatGPT on a Mac, seeing your screen and working it while you talk. The usual name for this is computer use: an AI clicking around your computer for you. It used to be a loop. Take a screenshot, think, click, take another screenshot. Like directing someone who has to shut their eyes between every step. Now it watches the screen as live video and hears your voice directly. So it can start before you've finished talking.",
+   "start_s": 970.095,
+   "end_s": 999.215,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "christina",
+   "text": "And the line everybody quotes is \"a little more... there.\"",
+   "start_s": 999.215,
+   "end_s": 1004.095,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Yes! Picture it. You're across the room. \"Move that up a little.\" You watch it move. \"A little more. There.\" And it stops. That's how you direct a person. Nobody hands over a perfect brief. You steer.",
+   "start_s": 1004.095,
+   "end_s": 1019.295,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "christina",
+   "text": "What I want is what people make with it. The clip everyone shared was a comedian who lost the use of a keyboard after an injury, editing video by voice alone. In Premiere. Tom, that's Adobe. That's your client's app.",
+   "start_s": 1019.295,
+   "end_s": 1033.855,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Oh, there's a strategy deck hiding in that. One catch: it's paid. Mac only, and only on ChatGPT's high-end plans, Pro for individuals and a premium business tier. Then the same week, Google put out the Gemini agent, and it's free. It lives in one ongoing conversation, and it pings you with things before you ask. You can reach it in the Gemini apps, over text messages, iMessage or email. And Gemini's version of computer use went free for English speakers in the US, India, Japan and South Korea.",
+   "start_s": 1033.855,
+   "end_s": 1067.375,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "christina",
+   "text": "Okay. Last week I predicted the fight over the doorway would outlast the fight over whose assistant is smartest. The doorway being wherever you already talk to people. Google just walked into iMessage.",
+   "start_s": 1067.375,
+   "end_s": 1080.495,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 8,
+   "speaker": "bea",
+   "text": "I'll give you the smug. Free and already in your texts wins most weeks.",
+   "start_s": 1080.458,
+   "end_s": 1085.738,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 9,
+   "speaker": "christina",
+   "text": "So Tom tries the free one first and finds out whether talking and steering suits him.",
+   "start_s": 1085.738,
+   "end_s": 1091.418,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 10,
+   "speaker": "bea",
+   "text": "That's where I'd push. I don't think the free one tests that. The steering, where it watches while you talk and stops on \"there,\" is the Skydive thing. Google's version is a very good group chat. You text it a job, you get a reply. Both useful. But trying one tells you nothing about whether you'd like the other.",
+   "start_s": 1091.418,
+   "end_s": 1110.378,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 11,
+   "speaker": "christina",
+   "text": "Hmm. But the group chat is the one most people will actually use. Almost nobody is going to stand across a room talking to their laptop.",
+   "start_s": 1110.378,
+   "end_s": 1119.098,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Maybe. I'd have said that about voice notes. And now my mom sends me four-minute ones.",
+   "start_s": 1119.098,
+   "end_s": 1124.458,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 13,
+   "speaker": "christina",
+   "text": "Okay, your mom's voice notes are a genre. That's fair.",
+   "start_s": 1124.458,
+   "end_s": 1129.018,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 14,
+   "speaker": "bea",
+   "text": "So Tom, you're on a Mac. Skydive is the one that fits, and the price is the catch. If you ever have it, point it at one of your half-built apps and click around like a confused stranger while you talk. Tell it where you got lost, and watch it follow. If the price makes you wince, try the Gemini one to feel what an assistant in your texts is like. Just know you're testing something else.",
+   "start_s": 1129.018,
+   "end_s": 1151.258,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 15,
+   "speaker": "christina",
+   "text": "Two different bets. And I genuinely don't know which one wins.",
+   "start_s": 1151.258,
+   "end_s": 1155.418,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Different kind of news, and it went the other direction. There's a bill in the House called the TRACE Act, and the headline everybody passed around made it sound like you'd need to show ID just to download an AI model. Which sounds insane. Bea, what are people even downloading?",
+   "start_s": 1156.181,
+   "end_s": 1173.621,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Open models. Ones you download and run on your own machine. No account with a big company, no meter running. That's why an ID checkpoint in front of them sounds so wild, even when the download happens in the background, through a command Claude runs for you.",
+   "start_s": 1173.621,
+   "end_s": 1188.981,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Wait. Every open model?",
+   "start_s": 1188.981,
+   "end_s": 1191.141,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "bea",
+   "text": "No, and this is the fair part. It's narrower than the headline. Two tests, and a model has to clear both. One of them is a size bar the Commerce Department sets. Here's the bit that bugged me. That bar counts the model's full size. Shrink it down until it fits on a laptop and it's still on the list.",
+   "start_s": 1191.141,
+   "end_s": 1210.901,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Why does it bug you if it's narrow?",
+   "start_s": 1210.901,
+   "end_s": 1212.901,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Because open models are where the weird stuff comes from. Somebody on a Tuesday night downloads one. Pokes it. Breaks it. Makes a thing nobody approved. Put a form with your phone number in front of that, and a lot of people just close the tab. The weird stuff gets rarer, and nobody ever had to ban anything.",
+   "start_s": 1212.901,
+   "end_s": 1231.541,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "christina",
+   "text": "And once the checkpoint exists, moving the line later is a one-word edit. Here's what I keep thinking about, though. Anyone who loves these models is going to want a copy saved somewhere that can't be pulled.",
+   "start_s": 1231.541,
+   "end_s": 1243.621,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Same. Keeping a copy on your own drive is the whole point of open.",
+   "start_s": 1243.621,
+   "end_s": 1248.021,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "christina",
+   "text": "It's people ripping out-of-print albums before the label pulls them. That's what it looks like when a community decides something is culture. So, Tom, should he do anything?",
+   "start_s": 1248.021,
+   "end_s": 1259.061,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 9,
+   "speaker": "bea",
+   "text": "It's a bill. It was introduced last Wednesday. And I'm early to panic about everything. Most of your stuff runs on your Claude subscription, so probably not much. If there's a local model you lean on, ask Claude which one it is and keep a copy. A boring afternoon. Cheap insurance.",
+   "start_s": 1259.024,
+   "end_s": 1278.464,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 10,
+   "speaker": "christina",
+   "text": "One more from the same week. A group of states, led by New Mexico, sued a list of AI developers to try to halt new advanced models. OpenAI, Google and Anthropic are on the list.",
+   "start_s": 1278.464,
+   "end_s": 1291.664,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Anthropic being on it is the part for you, Tom. That's the company under every tool you run. Nothing changes for you this week. But if you ever wonder why the next Claude is late, that's a courtroom worth glancing at.",
+   "start_s": 1291.664,
+   "end_s": 1304.224,
+   "chapter": 6
+  },
+  {
+   "seg": 6,
+   "line": 0,
+   "speaker": "christina",
+   "text": "While we're on storms. Here's what I keep thinking about. Whenever a big system falls over now, someone says AI did it. Unemployment checks, insurance applications, take your pick.",
+   "start_s": 1304.987,
+   "end_s": 1317.387,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 1,
+   "speaker": "bea",
+   "text": "A lot of states. That's people trying to file for a check and getting an error page.",
+   "start_s": 1317.387,
+   "end_s": 1322.507,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Right, and I notice the verbs people reach for. Blaming AI is turning into what you say when a system falls over and you need a villain big enough to excuse it. Maybe it's true sometimes. Either way, somebody is still waiting on a check.",
+   "start_s": 1322.507,
+   "end_s": 1337.467,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Then the defense side. Google shipped Gemini Titanium, a model built for cyber defense, for finding the holes before attackers do. Only approved partners get it.",
+   "start_s": 1337.467,
+   "end_s": 1348.267,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 4,
+   "speaker": "christina",
+   "text": "So the best lock goes to the people already inside the club. I doubt a state unemployment office is first in line.",
+   "start_s": 1348.267,
+   "end_s": 1355.307,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 5,
+   "speaker": "bea",
+   "text": "The third piece is yours, Tom. A recent Claude Code update now switches models on its own when its safety filter flags a message as code-breaking math. The newest Fable drops to the one before it. The newest Opus drops to the one before that. My hunch is some people doing ordinary hard math get caught in it.",
+   "start_s": 1355.307,
+   "end_s": 1374.187,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Does it tell you when it switches?",
+   "start_s": 1374.187,
+   "end_s": 1375.867,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 7,
+   "speaker": "bea",
+   "text": "That's what bugs me. I wouldn't count on a heads-up. You'd feel it as the answers getting flatter halfway through a job. And you'd blame your own prompt.",
+   "start_s": 1375.867,
+   "end_s": 1384.747,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 8,
+   "speaker": "christina",
+   "text": "So the filter can't tell a codebreaker from someone doing very hard homework.",
+   "start_s": 1384.747,
+   "end_s": 1389.547,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Maybe it's a handful of people, though. Don't go building a movement.",
+   "start_s": 1389.547,
+   "end_s": 1392.907,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 10,
+   "speaker": "christina",
+   "text": "Oh, I've built movements on much less.",
+   "start_s": 1392.907,
+   "end_s": 1396.187,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Three TikToks and a feeling. Tom, you'll almost never hit this. Trivia questions and decks aren't code-breaking. But if a session suddenly feels dumber mid-job, ask Claude which model it's on right now. If it changed, start a fresh session and say plainly what you're working on.",
+   "start_s": 1396.187,
+   "end_s": 1414.667,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 12,
+   "speaker": "christina",
+   "text": "I'm fine with guardrails. I just want a little light that comes on when one kicks in. The seatbelt light again.",
+   "start_s": 1414.63,
+   "end_s": 1421.19,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 13,
+   "speaker": "bea",
+   "text": "That's the whole episode, isn't it? Show me when something changed under me.",
+   "start_s": 1421.19,
+   "end_s": 1425.35,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 14,
+   "speaker": "christina",
+   "text": "Okay, Tom, go resume something. Bea, go run your two hundred photos again.",
+   "start_s": 1425.35,
+   "end_s": 1430.79,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 15,
+   "speaker": "bea",
+   "text": "With the laptop plugged in this time. Bye, Tom.",
+   "start_s": 1430.79,
+   "end_s": 1433.83,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 16,
+   "speaker": "christina",
+   "text": "Bye, Tom.",
+   "start_s": 1433.83,
+   "end_s": 1434.71,
+   "chapter": 7
+  }
+ ],
+ "cost": {
+  "real_usd": 1.7374,
+  "api_usd": 12.9349,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 99856,
+    "cache_write": 515293,
+    "api_usd": 6.1243,
+    "cache_read": 23954,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 141,
+    "input_tokens": 282,
+    "output_tokens": 127321,
+    "cache_write": 863522,
+    "api_usd": 4.8159,
+    "cache_read": 880346,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 16,
+    "chars": 21717,
+    "real_usd": 1.7374,
+    "api_usd": 1.7374
+   },
+   {
+    "kind": "background",
+    "calls": 17,
+    "real_usd": 0.0,
+    "api_usd": 0.2573,
+    "since": "2026-12-14T09:36:46Z",
+    "until": "2026-12-17T09:41:31Z"
+   }
+  ]
+ }
+}

@@ -781,5 +781,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261216-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261216.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261217",
+    "title": "Builder: Thu Dec 17. Trivia + workflow resume, tx + Agentcy, Mods + repo-registry, GPT-6.3 Astra, Skydive + Gemini Agent, Open weights squeeze, AI cyber week",
+    "description": "Builder (Christina and Bea): Trivia + workflow resume, tx + Agentcy, Mods + repo-registry, GPT-6.3 Astra, Skydive + Gemini Agent, Open weights squeeze and AI cyber week.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217.mp3",
+    "audio_bytes": 17319541,
+    "duration_s": 1443,
+    "published_utc": "2026-12-17T09:41:31.635959Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217.episode.json"
   }
 ]
