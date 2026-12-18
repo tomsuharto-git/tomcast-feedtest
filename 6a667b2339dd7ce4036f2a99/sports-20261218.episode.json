@@ -1,0 +1,624 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261218",
+ "show": "sports",
+ "title": "Blazers snap the skid in Indy, 108-100, behind Ja's 13 dimes",
+ "date": "2026-12-18",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261218.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261218-art1.png",
+ "duration_s": 545,
+ "published_utc": "2026-12-18T09:25:28.372004Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1",
+   "tag": "Blazers snap skid",
+   "headline": "Blazers snap the skid in Indy, 108-100, behind Ja's 13 dimes",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2",
+   "tag": "Camara, Clingan swing it",
+   "headline": "Camara's 6-for-10 from deep and Clingan's five blocks decide it",
+   "start_s": 178.501
+  },
+  {
+   "n": 3,
+   "story_id": "s3",
+   "tag": "Road trip, one down",
+   "headline": "One win on a six-game road trip: does it change the Blazers' outlook?",
+   "start_s": 308.587
+  },
+  {
+   "n": 4,
+   "story_id": "s4",
+   "tag": "League lightning round",
+   "headline": "Around the league: Gordon trade fallout, Embiid, Kawhi",
+   "start_s": 426.993
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. You hear that?",
+   "start_s": 10.175,
+   "end_s": 11.775,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Hear what?",
+   "start_s": 11.775,
+   "end_s": 12.495,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Nothing. That's the sound of a win. I slept like a baby.",
+   "start_s": 12.495,
+   "end_s": 16.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "You sound like a guy who's had three coffees.",
+   "start_s": 16.175,
+   "end_s": 18.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Four. One for each loss. Felt respectful.",
+   "start_s": 18.815,
+   "end_s": 21.935,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I have a confession. Fourth quarter, Indiana makes its run, and I stand up. In my living room. Nora comes out of the guest room in her socks to see who died.",
+   "start_s": 21.935,
+   "end_s": 31.775,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "You stood up for my team! Knicks guy, on his feet for the Blazers in Indiana!",
+   "start_s": 31.775,
+   "end_s": 37.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I'd been sitting for two hours. My back made that call. Don't make it a thing.",
+   "start_s": 37.855,
+   "end_s": 42.575,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "It's a thing. It's going on the fridge. Wait, she was home? I figured she'd be out.",
+   "start_s": 42.575,
+   "end_s": 47.935,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "She got in around ten-thirty from seeing friends. I happened to still be up watching a basketball game in Indiana.",
+   "start_s": 47.935,
+   "end_s": 53.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Sure. The Pacers kept you up.",
+   "start_s": 53.615,
+   "end_s": 56.495,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Very compelling Pacers team. How's your dad? Did he text?",
+   "start_s": 56.495,
+   "end_s": 60.255,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Eleven-forty. One word. \"Seventeen.\"",
+   "start_s": 60.255,
+   "end_s": 63.455,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Seventeen what?",
+   "start_s": 63.455,
+   "end_s": 64.575,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Ja's shots. My dad sat in his chair and counted Ja Morant's field goal attempts, and that was the whole review. And he's right, that's the number. For weeks Ja's been driving, pulling everybody to him, kicking it to whoever's open, and whoever's open hasn't been making them. Last night he took seventeen and hit ten, nine of them inside the arc. So Indiana had to deal with him first. And once they did, the passing opened up. Thirteen assists.",
+   "start_s": 64.575,
+   "end_s": 90.375,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Your dad could run a newsroom with one-word texts. Okay, I'm happy for you. But Indiana was on the second night of a back-to-back, and Haliburton hurt his hamstring the night before. So is this the Ja you need? Or the Ja you get against a tired team with nobody running their offense?",
+   "start_s": 90.375,
+   "end_s": 106.735,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "I think it's the real Ja on a night he was allowed to be him. There's one play I want on a loop. Pick-and-roll, and Ja reads which way Zubac's feet are going before Zubac does. Everybody's expecting the kick to Toumani in the corner. He throws the lob instead, and Rob Williams goes and gets it. Indiana being tired doesn't make that read for him. He saw it two steps early.",
+   "start_s": 106.698,
+   "end_s": 127.738,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "I'll give you the shape of it. Thin roster, that's what you want from your best guy. But five turnovers from him, and it was sloppy all night, the whole team. That's the thing I'd bring to the coaches. And honestly, my brain went straight to the phone. He plays like this, what does your front office hear when somebody calls?",
+   "start_s": 127.738,
+   "end_s": 145.458,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "Oh, come on. One win in Indiana and you're putting a price tag on him?",
+   "start_s": 145.458,
+   "end_s": 149.658,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Relax, I'd keep him. Last night makes that case better than anything I've seen from him. I just want to see the other kind of night. Ten of seventeen buys a lot of confidence. Show me three of ten where he's still shooting and not coughing it up.",
+   "start_s": 149.658,
+   "end_s": 163.658,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "mikey",
+   "text": "That's fair, and I hate that it's fair. But I'm telling you. If he takes fifteen or more in Charlotte on Saturday, it's a habit.",
+   "start_s": 163.658,
+   "end_s": 170.778,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "And if he's cold?",
+   "start_s": 170.778,
+   "end_s": 171.978,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "mikey",
+   "text": "Then I want him shooting anyway. And my dad texts \"Eleven,\" with a whole lot of disappointment packed into it.",
+   "start_s": 171.978,
+   "end_s": 177.738,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Can I tell you who I think actually won it? Because I don't think it's the guys getting the headlines.",
+   "start_s": 178.501,
+   "end_s": 183.541,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Go. I've got a guess.",
+   "start_s": 183.541,
+   "end_s": 185.061,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Clingan. Nine points, you'd scroll right past him. But five blocks. Watch the drives. Every Pacer who got into the paint looked up, saw this enormous kid just sitting there, and started rethinking his life. Half their shots at the rim got decided before they took them.",
+   "start_s": 185.061,
+   "end_s": 202.021,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "That was my guess. But I'd put Toumani right next to him. Six of ten from three. Jayson Kent hit four. Those two made ten of our sixteen. Honestly, I thought that was the whole game. Sixteen threes to their ten.",
+   "start_s": 202.021,
+   "end_s": 215.061,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Okay, here's where I stop you. Six more threes is eighteen points. You won by eight. Where'd the other ten go?",
+   "start_s": 215.061,
+   "end_s": 221.781,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Ugh. Wait. Where did they go?",
+   "start_s": 221.781,
+   "end_s": 224.341,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Turnovers. Indiana scored twenty-eight off yours. You scored twelve off theirs. That's sixteen points handed right back. It's why a game that felt like fifteen ends at eight. And the shooting has the same hole in it. Take Toumani and Kent out, and everybody else went six of twenty-five. Two guys had a night. My hunch is that doesn't show up again in Charlotte.",
+   "start_s": 224.341,
+   "end_s": 246.741,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Yeah, that tracks. Third quarter, I'm at the bar, and the bartender only cares whether the total goes over, so he's the one guy cheering every time we cough it up. And there were a lot of them. But Kent. Four threes from a guy who paid his own way into a G League tryout just so somebody would look at him. He misses, he shoots the next one like he never missed. Okay, that's the optimism talking. I know his plus-minus was flat. I don't care. I like a guy who doesn't flinch.",
+   "start_s": 246.741,
+   "end_s": 274.501,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'll take that one. Nesmith's the flip side for Indiana. Twenty-two on seven of eleven, and they lost his minutes by fifteen. No Haliburton, so a guy gets hot and nobody turns it into anything for the other four.",
+   "start_s": 274.501,
+   "end_s": 287.141,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Now. You know what's coming.",
+   "start_s": 287.104,
+   "end_s": 289.344,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "I know what's coming.",
+   "start_s": 289.344,
+   "end_s": 291.744,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Two weeks ago, when Rob was still out, you said once he was back you'd report on our rebounding, and you'd eat your words if the glass looked fine. Forty-six to thirty-five.",
+   "start_s": 291.744,
+   "end_s": 301.744,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "It looked fine. I'm eating them. Pass the salt. One game, though. I'm not signing anything.",
+   "start_s": 301.744,
+   "end_s": 307.744,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "jack",
+   "text": "So does one win change anything? Going in, the mood was freefall, Dame in limbo. This morning everybody's saying back on track. Which is it? You live there.",
+   "start_s": 308.587,
+   "end_s": 319.627,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "I think both camps got ahead of themselves. The slide was real. Dame's still waiting on the league to clear him. The Moda Center talks, the fight over the arena lease, still aren't done, and honestly that's the one that keeps me up. And a tired Indiana without its best player is the game you're supposed to win. Eighteen turnovers. A healthy team burns us for that.",
+   "start_s": 319.627,
+   "end_s": 339.067,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Wow. I came in ready to talk you down and you did it yourself.",
+   "start_s": 339.067,
+   "end_s": 343.027,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "I contain multitudes. But this is the first of six on the road, through Christmas. Split it, and we survived. Go four and two, and I'll say the outlook changed.",
+   "start_s": 343.027,
+   "end_s": 353.147,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "jack",
+   "text": "I'd add one thing. Before I believe it, I want to see them win as the tired team. Second night in a row, on the road, legs gone. That's when you find out what you've got.",
+   "start_s": 353.147,
+   "end_s": 363.387,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Ooh. I'm stealing that.",
+   "start_s": 363.387,
+   "end_s": 365.227,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Okay, Booker. There's a Reddit thread going about trading for Devin Booker. I only saw the headline. What's the pitch?",
+   "start_s": 365.227,
+   "end_s": 371.707,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "He shoots, he's got size at the two, he can run the offense when Dame and Jrue are out. Checks boxes. To make the money work you'd send Sharpe and Ja, plus picks. But he just turned thirty, he's having a down year, and his salary keeps climbing. And the real cost is the kids' minutes. Scoot, Kent. We just had a night where Kent and Toumani won us a game, and somebody wants to cash it all in over one bad month.",
+   "start_s": 371.707,
+   "end_s": 395.067,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "jack",
+   "text": "No argument from me. One decent night and everybody thinks one more piece fixes it. What I actually want to know is Ja. He took seventeen partly because the roster's thin. When Dame walks back in, does he keep hunting his shot? Or go back to making the right pass to the wrong guy? You've watched him every night.",
+   "start_s": 395.067,
+   "end_s": 413.627,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Honestly? I don't know. I want to say he keeps it. Making a defense worry about you still matters with Dame out there. But I've watched him defer all season. Ask me in January.",
+   "start_s": 413.59,
+   "end_s": 424.87,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "jack",
+   "text": "I'm writing that down.",
+   "start_s": 424.87,
+   "end_s": 426.23,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Okay, Denver. They traded Aaron Gordon on Wednesday, and he was the guy doing the dirty work on their title team. I think that's a team that's going to miss its glue guy.",
+   "start_s": 426.993,
+   "end_s": 436.273,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. You can't grade a trade this fast when the three guys they got back, Dunn, Derrick Jones and Hachimura, haven't had time to show what they are. And the deal was about the books. Gordon's owed big money for two more years after this, and they attached a first to dump a bench guy nobody wanted. They took calls and found a way to get cheaper.",
+   "start_s": 436.273,
+   "end_s": 458.193,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "See, that's what bugs me. Gordon was the guy doing the dirty work on their title team. He has one bad year, and he's gone in a salary move. You can call that smart. I call it a team telling its own guys how much loyalty is worth.",
+   "start_s": 458.193,
+   "end_s": 472.033,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Walk me through that. Because if he's bad and expensive, what are they supposed to do, keep paying him out of gratitude?",
+   "start_s": 472.033,
+   "end_s": 478.513,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Maybe for one more year, yeah! Guys come back. I just watched a whole roster of ours do things in Indiana nobody thought they could. And I worry about our front office looking at the Nuggets and thinking the same math works on our kids.",
+   "start_s": 478.513,
+   "end_s": 491.713,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I don't buy the soul part for Denver. But I'll grant you the nerves about Portland. Speaking of loyalty, Embiid scores thirty and talks about being loyal, and says he isn't getting traded.",
+   "start_s": 491.713,
+   "end_s": 502.673,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "I love that! And the part I believe is the loyalty. A guy saying it out loud means something to me, even if it doesn't decide anything.",
+   "start_s": 502.673,
+   "end_s": 510.593,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Love it all you want. He doesn't get to decide. Players say that the week before the phone rings. That one's just math. You trade for that knee, you sign up for this.",
+   "start_s": 510.593,
+   "end_s": 520.273,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Yeah. Okay. Charlotte on Saturday. I'll be counting shots. My dad will definitely be counting shots.",
+   "start_s": 520.273,
+   "end_s": 527.313,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Tell him I said hi. And tell your bartender to quit rooting for turnovers.",
+   "start_s": 527.276,
+   "end_s": 532.476,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "I'll do one of those. Talk soon, Tom.",
+   "start_s": 532.476,
+   "end_s": 534.796,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 11,
+   "speaker": "jack",
+   "text": "See you, Tom.",
+   "start_s": 534.796,
+   "end_s": 535.596,
+   "chapter": 4
+  }
+ ],
+ "cost": {
+  "real_usd": 0.7061,
+  "api_usd": 8.2834,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 78,
+    "input_tokens": 156,
+    "output_tokens": 104368,
+    "cache_write": 1011336,
+    "api_usd": 5.1313,
+    "cache_read": 419917,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 49806,
+    "cache_write": 180358,
+    "api_usd": 2.446,
+    "cache_read": 34971,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 8,
+    "chars": 8826,
+    "real_usd": 0.7061,
+    "api_usd": 0.7061
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-16T10:24:27Z",
+    "until": "2026-12-18T09:25:28Z"
+   }
+  ]
+ }
+}

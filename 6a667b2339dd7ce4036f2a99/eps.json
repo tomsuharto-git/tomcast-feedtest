@@ -793,5 +793,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261217.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261218",
+    "title": "Sports: Fri Dec 18. Blazers snap skid, Camara, Clingan swing it, Road trip, one down, League lightning round",
+    "description": "Sports (Mikey and Jack): Blazers snap skid, Camara, Clingan swing it, Road trip, one down and League lightning round.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261218.mp3",
+    "audio_bytes": 6537448,
+    "duration_s": 545,
+    "published_utc": "2026-12-18T09:25:28.372004Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261218-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261218.episode.json"
   }
 ]
