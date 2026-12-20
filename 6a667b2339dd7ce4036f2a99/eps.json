@@ -817,5 +817,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261220-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261220.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261220",
+    "title": "Work: Sun Dec 20. Moon in Adweek, ChatGPT for Marketing, Adobe AI kill switch, Prediction markets in court, Change the org chart",
+    "description": "Work (Bea and Jack): Moon in Adweek, ChatGPT for Marketing, Adobe AI kill switch, Prediction markets in court and Change the org chart.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220.mp3",
+    "audio_bytes": 12235694,
+    "duration_s": 1020,
+    "published_utc": "2026-12-20T09:38:57.223410Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220.episode.json"
   }
 ]

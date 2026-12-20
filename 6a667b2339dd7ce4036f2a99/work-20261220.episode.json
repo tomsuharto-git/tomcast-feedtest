@@ -1,0 +1,898 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261220",
+ "show": "work",
+ "title": "Adweek",
+ "date": "2026-12-20",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220-art1.png",
+ "duration_s": 1020,
+ "published_utc": "2026-12-20T09:38:57.223410Z",
+ "hosts": [
+  "bea",
+  "jack"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "moon-adweek",
+   "tag": "Moon in Adweek",
+   "headline": "Adweek: 72andSunny offshoot Today on the Moon 'shooting for the moon'",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "ai-eats-the-marketing-dept",
+   "tag": "ChatGPT for Marketing",
+   "headline": "OpenAI and Meta move into the planning seat",
+   "start_s": 262.084
+  },
+  {
+   "n": 3,
+   "story_id": "adobe-kill-switch",
+   "tag": "Adobe AI kill switch",
+   "headline": "Adobe adds a single switch that turns off generative AI in Photoshop",
+   "start_s": 463.85
+  },
+  {
+   "n": 4,
+   "story_id": "prediction-markets-court",
+   "tag": "Prediction markets in court",
+   "headline": "Crypto.com breaks with Kalshi over the Supreme Court as the gambling label sticks",
+   "start_s": 613.696
+  },
+  {
+   "n": 5,
+   "story_id": "lightning",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 811.622
+  },
+  {
+   "n": 6,
+   "story_id": "barta-org-chart",
+   "tag": "Change the org chart",
+   "headline": "Thomas Barta: marketers went big on AI but didn't change the org chart",
+   "start_s": 894.385
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Jack. Why are you whispering?",
+   "start_s": 8.995,
+   "end_s": 11.395,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Because somebody's asleep in my guest room. And it's eleven in the morning.",
+   "start_s": 11.395,
+   "end_s": 15.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Nora's home! How is it?",
+   "start_s": 15.875,
+   "end_s": 17.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "It's great. It's loud, which I'll admit I missed. Three days on my couch with her laptop and a bag of clementines. Then last night she looks up and asks me what I actually do all day.",
+   "start_s": 17.875,
+   "end_s": 29.715,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Oh no. What did you say?",
+   "start_s": 29.715,
+   "end_s": 32.035,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I said, \"I advise.\" She said, \"Advise who?\" So I start listing clients I'm not allowed to name. About halfway through, the headphones went back on.",
+   "start_s": 32.035,
+   "end_s": 42.195,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Ha! Eighteen years of parenting and you got the headphones.",
+   "start_s": 42.195,
+   "end_s": 46.835,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "From the one person on earth who has to care. Anyway, somebody else got his job explained this week, and better than I managed. Tom, congratulations.",
+   "start_s": 46.835,
+   "end_s": 56.915,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Tom! Yes. Big week.",
+   "start_s": 56.915,
+   "end_s": 59.235,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Adweek is the ad trade magazine everybody in the business reads, and they did a real piece on your agency. Today on the Moon, the one that grew out of 72andSunny. The label they put on it is Stagwell's latest AI-centric creative agency.",
+   "start_s": 59.235,
+   "end_s": 74.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Okay, wait, I need the family tree. I know 72andSunny, it's the big LA agency Moon grew out of. Where does Stagwell come in?",
+   "start_s": 74.155,
+   "end_s": 82.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Stagwell is the holding company. That's the parent that owns a whole stable of agencies, 72andSunny included, so Moon sits under it too. It's the landlord, the bank and the boss you see twice a year, all at once.",
+   "start_s": 82.875,
+   "end_s": 96.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Ha. Okay. So how'd the piece land for you?",
+   "start_s": 96.435,
+   "end_s": 99.555,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "The origin story came through clean. It grew out of Echo Studios, a production studio inside 72. The label is what bugs me. Every holding company has \"AI-centric\" on the door right now. Cover the name and you could swap in five other shops. So Tom, I really don't know this one. Did the Polymarket result make it in? Polymarket's the app where you bet yes or no on what happens next, and your campaign took it to number one in the finance category of the App Store and pushed trading volume up. In the whole story, that's the one place where people actually did something different because of the work.",
+   "start_s": 99.518,
+   "end_s": 136.678,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "See, I'd fight you a little on the label. What I wish had more room is a habit. Your team builds the brief as a little website trained on the brand. A client can click around and feel the work before anyone writes a deck. That's the AI part you can actually watch happen, and the piece gives it about a sentence.",
+   "start_s": 136.678,
+   "end_s": 155.918,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Okay, that one I'd remember. People hang on to a habit they can see. A word on a door, they forget.",
+   "start_s": 155.918,
+   "end_s": 162.318,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "Which is why January matters more to me than this week. A press hit only counts if whatever comes next looks like the headline, and a lot is coming. There's the FanDuel pitch, that's the big sportsbook app. Then the Gates briefs, and the 2027 stuff Tom couldn't talk about yet.",
+   "start_s": 162.318,
+   "end_s": 179.998,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "And the new site. Somebody told me there's a game on it now? A moon rover?",
+   "start_s": 179.998,
+   "end_s": 184.718,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "There is! You steer a tiny rover around the moon. I love it. It's the agency being a little weird in public.",
+   "start_s": 184.718,
+   "end_s": 192.398,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "I'll be the grump. Say a marketer is sitting there with a brief. Does she remember your agency because she drove a rover? I'd guess what she remembers is number one in the App Store.",
+   "start_s": 192.398,
+   "end_s": 203.198,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "She can remember both! Fine. Fine. The result is what convinces her. The rover just keeps her around long enough to see it.",
+   "start_s": 203.198,
+   "end_s": 211.758,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "I can live with that. One more thing, Tom. In the interview, the question of how Moon fits into what Stagwell wants got left open, and nobody owns it.",
+   "start_s": 211.721,
+   "end_s": 220.921,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "Why does that matter, though? It sounds like an internal thing.",
+   "start_s": 220.921,
+   "end_s": 224.281,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Because holding companies tidy up. When budgets get tight, the parent looks across the whole stable. The agencies that can say in one line what they do for the parent get kept and fed. The rest get folded into somebody's slide. And there's a clue in Tom's own notes. On the Adobe work, Stagwell had no strategists to lend, so every role got priced as freelance. The answer might already be sitting there: Moon as the strategy bench the family doesn't have. I'd want Tom to write that sentence before somebody in a Stagwell office writes it for him.",
+   "start_s": 224.281,
+   "end_s": 256.681,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "bea",
+   "text": "Huh. Okay, that's a lot scarier than \"loose end.\"",
+   "start_s": 256.681,
+   "end_s": 261.321,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Speaking of everybody slapping AI on the door. OpenAI wants a desk in the marketing department now.",
+   "start_s": 262.084,
+   "end_s": 268.884,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "I saw the headline and I didn't really follow it. What did they actually launch?",
+   "start_s": 268.884,
+   "end_s": 273.644,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "It's called ChatGPT for Marketing. The team drops everything into one place: brand guidelines, who the audience is, past campaigns. They call that a context hub. Then you ask it to do the research, plan the campaign, write the brief and draft the ads and emails. So every client now has a button on their screen that takes a first pass at a strategist's job. And they're going to press it.",
+   "start_s": 273.644,
+   "end_s": 298.964,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Honestly? That's bad news for the deck that just tidies up what everybody already knows. Good. I've written some of those. Not proud of them.",
+   "start_s": 298.964,
+   "end_s": 307.604,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Ha. Confession accepted.",
+   "start_s": 307.604,
+   "end_s": 309.924,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "The one that actually bugs me is Meta. They have an AI assistant called Muse, the chatbot that lives inside their apps. Now there's an optional setting that passes short summaries of what you talked about to Facebook and Instagram to shape your ads, starting no earlier than the end of March. Put the two together. OpenAI wants the room where the plan gets made. Meta's sitting on what people told a chatbot they want. A clever connector can copy a workflow. Nobody can copy that.",
+   "start_s": 309.924,
+   "end_s": 338.644,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Okay, so where does that leave an agency? I think what's left is taste. Knowing what to cut, what makes somebody stop scrolling. And there's a number I can't stop thinking about. Somebody went through 103 company memos announcing AI agents, the helpers that go off and do tasks on their own. Sixty-nine percent named the tech chief or the IT chief. Almost nobody mentioned design. Nobody building these things is asking how any of it feels.",
+   "start_s": 338.644,
+   "end_s": 369.524,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I'll push on that. Taste is great, but I can't put taste in a contract. What I can point to is what a brand owns: data about its own buyers, and the colors and sounds and characters people recognize without the logo. That stuff lasts. And the planning step OpenAI just bottled? If agencies are honest, that was never where the money was.",
+   "start_s": 369.487,
+   "end_s": 391.727,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Okay, but who makes the stuff people recognize without the logo? Somebody draws it. Somebody throws away nine versions. Your thing to own comes out of my thing.",
+   "start_s": 391.727,
+   "end_s": 402.687,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Fair. I'll give you half.",
+   "start_s": 402.687,
+   "end_s": 404.367,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Only half!",
+   "start_s": 404.367,
+   "end_s": 405.567,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Half. Because here's where it gets real for Tom. Tom, your team is building a hub with a chat agent on top, fed by Mintel and GWI. Those are the paid research services: Mintel does market reports, and GWI is a giant survey of what audiences do and like. The pilot's on XRP and you're aiming for end of January. But every agency in town can buy Mintel and GWI. So when that agent answers a question, what's in the answer that only your agency has?",
+   "start_s": 405.567,
+   "end_s": 436.527,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "And that's where you get your other half, because a hub is only as good as what you pour into it. The stuff nobody else has is the messy stuff. Your own past XRP work. The arguments in the room. What your team tried and dropped. ChatGPT for Marketing can't get anywhere near any of that.",
+   "start_s": 436.527,
+   "end_s": 456.047,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "jack",
+   "text": "So Tom, here's what I'd want to know. If you pulled the paid tools out tomorrow, what would the XRP agent still know?",
+   "start_s": 456.047,
+   "end_s": 463.087,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Speaking of buttons. Adobe, your client, Tom, just added one that turns things off.",
+   "start_s": 463.85,
+   "end_s": 469.29,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Yes. I've been waiting all week for this. In Photoshop and Lightroom there's now one checkbox in Preferences that says \"Enable generative AI features.\" Uncheck it and everything that makes images for you goes gray: Generative Fill, stretching a photo past its edges, all of it. The handy helpers stay on, like cutting a person out of a background. Illustrator and InDesign get the switch in January, and the video apps in spring. I read it the other way. Think about who a switch like this is for. Anyone working under a no-AI rule. Say a client's legal team bans generative AI on a job. Now the designer clicks one box and the software is safe to open. That's Tom's world.",
+   "start_s": 469.29,
+   "end_s": 513.09,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. That's a real reason to buy. And it comes from legal, which is usually where the real reasons hide.",
+   "start_s": 513.09,
+   "end_s": 521.73,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Always legal. Okay, but here's what I don't think shows up in your buyer math. Whether Firefly feels cool gets decided by the creators everybody else copies. A loud part of that world is running hard against AI right now. There's a whole \"Adobe Must Die\" thing. In that crowd, switching it off is the cool move. And Adobe just made switching it off official.",
+   "start_s": 521.73,
+   "end_s": 545.97,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "jack",
+   "text": "How big is that crowd, though? A mood online is one number. People actually unchecking a box is a very different one.",
+   "start_s": 545.97,
+   "end_s": 553.85,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Probably small! But small and loud is how things spread. Honestly, I don't know who wins that one. What I'm surer about is the competition. Canva is the drag-and-drop design app half of every marketing team lives in, and it already had a switch like this. Now it publishes straight to YouTube Shorts too. People drift to whatever gets them from idea to posted fastest. A checkbox doesn't make Adobe faster.",
+   "start_s": 553.85,
+   "end_s": 580.73,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Yeah, and the switch doesn't touch that problem at all. So Tom, two questions. Your team's Firefly work, \"Just Imagine.\" Is that story about the tool, or about the person who decided to use it? If it only lands with people who already love AI, it's talking to the small group.",
+   "start_s": 580.693,
+   "end_s": 598.893,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Second one's mine. Adobe has asked your agency for strategists while it's in the middle of a reorg. Somebody in that room has to understand the people who switch it off as well as the fans. Tom, is that in the job as you've written it?",
+   "start_s": 598.893,
+   "end_s": 612.933,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay, Polymarket. I need you to explain the court thing. Every headline this week says Supreme Court and I just nod.",
+   "start_s": 613.696,
+   "end_s": 621.776,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Ha. Okay. Prediction markets are Polymarket and its big rival, Kalshi. You buy a yes or a no on whether something happens. Elections were fine. The real money's in sports. So the fight is over what a yes on Sunday's game is. Is it a financial contract, which a federal futures regulator oversees? Or a sports bet, which each state regulates like gambling? The appeals courts split. One ruled against Crypto.com and Robinhood, who sell these too, and another leaned Kalshi's way. Now Crypto.com wants the Supreme Court to take the case right away. Kalshi wants the Court to wait while the federal regulator rewrites its rules.",
+   "start_s": 621.776,
+   "end_s": 661.376,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Wait. So companies in the same business are on opposite sides?",
+   "start_s": 661.376,
+   "end_s": 665.776,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Yep. And the argument isn't waiting for the Court. Last month Tom asked me whether this was Kalshi's problem or everybody's. I said Kalshi's, for now. I've moved. It's everybody's.",
+   "start_s": 665.776,
+   "end_s": 677.616,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "bea",
+   "text": "And it got real for me in the dumbest place. Open a local news site on NFL Saturday and there's a box: Polymarket, twenty-five dollar bonus, promo code CUSE, for Syracuse. Another site, code ROCKY. Sitting right next to the same box from every sportsbook.",
+   "start_s": 677.616,
+   "end_s": 696.976,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Take the logo off and I can't tell them apart. That bothers me. A brand has to be easy to spot as itself. Those affiliate sites get paid per sign-up, so maybe they're great for sign-ups. But they make Polymarket look like one more bonus offer in a pile. What sets it apart is being the truth machine, the place you go to find out what's actually likely. That's hard to say with a promo code in your mouth.",
+   "start_s": 696.976,
+   "end_s": 721.136,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Agreed. Write down the date. But I'm not giving up sport, because sport is where people are talking. What matters is the argument. A game's on and the group chat is fighting about what happens next. Somebody screenshots the Polymarket odds to settle it. No bonus. No code.",
+   "start_s": 721.099,
+   "end_s": 738.459,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Who's in that group chat, though? And what do they do afterwards that they wouldn't have done?",
+   "start_s": 738.459,
+   "end_s": 743.179,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Mostly people who'll never place a bet! That's my point. The guy who posts the screenshot is a bettor. His six friends aren't. And now they know where to look when they want to know what's likely.",
+   "start_s": 743.179,
+   "end_s": 754.739,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Oh. So the live moment reaches the people the promo code never will. Okay. That's culture doing reach work, and I'll buy it. I came in saying keep away from sport. Now I'm at: be there, just don't dress like a sportsbook.",
+   "start_s": 754.739,
+   "end_s": 769.099,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "bea",
+   "text": "I'm going to remember this forever.",
+   "start_s": 769.099,
+   "end_s": 772.299,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 11,
+   "speaker": "jack",
+   "text": "So Tom, a question for the client. If your team has a Super Bowl idea for Polymarket, ask whether it only works during the game. If it does, it may be too tied to the broadcast in the first place.",
+   "start_s": 772.299,
+   "end_s": 784.059,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 12,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. Because if it only worked during the broadcast, it was a media buy wearing an idea costume.",
+   "start_s": 784.059,
+   "end_s": 792.059,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 13,
+   "speaker": "jack",
+   "text": "One more. FanDuel just put its creative up for review: brand, sportsbook and its new predictions business, all together. If your agency pitches and predictions are in the brief, somebody checks the Polymarket conflict before anyone falls in love with the pitch.",
+   "start_s": 792.059,
+   "end_s": 807.779,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Exciting pitch. Awkward Monday.",
+   "start_s": 807.779,
+   "end_s": 810.859,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Quick ones. The FanDuel review is official. The current agency's contract runs out March first, so a winner has to be picked by the end of February.",
+   "start_s": 811.622,
+   "end_s": 820.662,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "bea",
+   "text": "So January's gone. Unilever, the Dove and Hellmann's people, put its global media account up for review. First time since 2024.",
+   "start_s": 820.662,
+   "end_s": 830.262,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Every holding company just cancelled Christmas.",
+   "start_s": 830.262,
+   "end_s": 833.062,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Ha. Zelle, the app for sending money straight out of your bank account, is set to name Gus, an independent agency, as its lead creative shop.",
+   "start_s": 833.062,
+   "end_s": 842.422,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "jack",
+   "text": "A big payments brand going small on purpose. Tom, that's basically your pitch in somebody else's clothes: a fintech that wants a shop that moves fast and stays close to the work.",
+   "start_s": 842.422,
+   "end_s": 853.302,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Ripple's RLUSD is back in the news. It's a stablecoin, which means a crypto token pegged to the dollar.",
+   "start_s": 853.302,
+   "end_s": 860.582,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "jack",
+   "text": "So people are actually using Ripple's stuff for something. That helps an XRP story about what it could become.",
+   "start_s": 860.582,
+   "end_s": 866.982,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Coinbase, the biggest US crypto exchange, is changing how it handles taxes on some accounts from January first.",
+   "start_s": 866.982,
+   "end_s": 873.942,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 8,
+   "speaker": "jack",
+   "text": "That's friction at the exchange everybody assumes XRP partners with next year. Good to know before anyone puts that logo in a 2027 plan.",
+   "start_s": 873.942,
+   "end_s": 882.502,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Last one. Bill Gates is talking about malaria again.",
+   "start_s": 882.502,
+   "end_s": 886.342,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Tom, you've got Gates work, so this one is worth keeping an eye on. What's the foundation asking your team for going into next year?",
+   "start_s": 886.342,
+   "end_s": 893.622,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Oh, that's my whole life. What does he want people to do about it? Ouch.",
+   "start_s": 894.385,
+   "end_s": 899.745,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "jack",
+   "text": "And Tom, that's your agency too. Your team calls itself born modern, but every one of your slowest steps is an approval. Adobe's Firefly lead just left, so I'd ask who routes a brief there now. And the XRP scope is still open.",
+   "start_s": 899.745,
+   "end_s": 915.425,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "bea",
+   "text": "So what would you do? I'd put a name and a date on every scope, right next to the deliverables: who says yes, and when. Then sell that. Anybody can make a video in minutes now. A client who gets to a yes in days is rare.",
+   "start_s": 915.425,
+   "end_s": 931.425,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I'm half with you. Some clients will read that as the agency telling them how to run their building, and they'll feel audited. And Tom, at a client like Gates, would they even know who the approvers are? If they don't, that box would just sit there empty.",
+   "start_s": 931.425,
+   "end_s": 945.665,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Okay, but an empty box tells you something too. If nobody can fill it in, you've found the bottleneck before you promised anybody a date.",
+   "start_s": 945.665,
+   "end_s": 954.305,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Okay. That version I'd sell. And XRP is the place to try it, since that scope's still open.",
+   "start_s": 954.305,
+   "end_s": 960.065,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Can I confess something? My mom's photo sorter. Ever since the laptop fell asleep on me and I had to start over, I haven't pressed go again. Nobody's blocking it. I'm the approver.",
+   "start_s": 960.065,
+   "end_s": 972.705,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Plug the laptop in, Bea.",
+   "start_s": 972.705,
+   "end_s": 975.585,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Over the holidays. Probably. What about you, is it couch and clementines the whole break?",
+   "start_s": 975.585,
+   "end_s": 981.025,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Mostly couch. She promised me one Knicks game. I'm pretending to be cool about it.",
+   "start_s": 981.025,
+   "end_s": 985.505,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Ha. Okay, Tom, your week. One: write your own sentence about what your agency does for Stagwell before somebody at Stagwell writes it for you.",
+   "start_s": 985.505,
+   "end_s": 995.585,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Two: on every scope, find out who can say no and by when. If nobody knows, fix that first, and start with XRP. That's us.",
+   "start_s": 995.585,
+   "end_s": 1005.025,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Bye, Tom. And Jack, go tell Nora what you do.",
+   "start_s": 1005.025,
+   "end_s": 1008.278,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 13,
+   "speaker": "jack",
+   "text": "I'll draw her a diagram. Bye, Tom.",
+   "start_s": 1008.278,
+   "end_s": 1010.385,
+   "chapter": 6
+  }
+ ],
+ "cost": {
+  "real_usd": 1.2327,
+  "api_usd": 12.3623,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 80101,
+    "cache_write": 321005,
+    "api_usd": 4.175,
+    "cache_read": 24355,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 142,
+    "input_tokens": 308,
+    "output_tokens": 148675,
+    "cache_read": 1223929,
+    "cache_write": 1147730,
+    "api_usd": 6.2007,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 214859,
+    "output_tokens": 15310,
+    "api_usd": 0.1691,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 11,
+    "chars": 15409,
+    "real_usd": 1.2327,
+    "api_usd": 1.2327
+   },
+   {
+    "kind": "background",
+    "calls": 7,
+    "real_usd": 0.0,
+    "api_usd": 0.5848,
+    "since": "2026-12-16T10:23:39Z",
+    "until": "2026-12-20T09:38:57Z"
+   }
+  ]
+ }
+}
