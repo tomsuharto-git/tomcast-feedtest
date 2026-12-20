@@ -1,0 +1,563 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261220",
+ "show": "sports",
+ "title": "Blazers survive their own turnovers and win in OT at Charlotte",
+ "date": "2026-12-20",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261220.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261220-art1.png",
+ "duration_s": 678,
+ "published_utc": "2026-12-20T09:22:17.983542Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "por_ot_win",
+   "tag": "Blazers escape Hornets",
+   "headline": "Blazers survive their own turnovers and win in OT at Charlotte",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "por_closers",
+   "tag": "Ja and Camara close",
+   "headline": "Ja's season-high 31 and Camara's OT: who actually closed it?",
+   "start_s": 264.624
+  },
+  {
+   "n": 3,
+   "story_id": "league_lightning",
+   "tag": "League quick hits",
+   "headline": "Around the league quick hits",
+   "start_s": 465.313
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. You sound awake. It's Sunday. Why do you sound awake on a Sunday?",
+   "start_s": 10.175,
+   "end_s": 14.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "I've been up since seven making pancakes. For somebody who came out of her room at eleven-forty.",
+   "start_s": 14.815,
+   "end_s": 20.015,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Ha. Nora's on college time.",
+   "start_s": 20.015,
+   "end_s": 22.255,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Nora's on a time zone that doesn't exist. I ate both plates myself. Then she finally shows up, I make a fresh one, and she tells me she doesn't really do breakfast anymore. Anymore! Since when? Since August, apparently. Things changed while I wasn't looking.",
+   "start_s": 22.255,
+   "end_s": 38.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Did she watch any of the game? Or is that asking too much?",
+   "start_s": 38.815,
+   "end_s": 42.335,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "She came out for overtime. Sat on the arm of the couch, the way you sit when you're telling everyone you might leave. And she asks, who's the guy who keeps shooting? I said Camara. She goes, he seems calm. And I didn't say another word, because I didn't want to spook her.",
+   "start_s": 42.335,
+   "end_s": 57.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "That's the longest Nora story you've ever told me.",
+   "start_s": 57.615,
+   "end_s": 61.135,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Don't make it a thing. How was the bar?",
+   "start_s": 61.135,
+   "end_s": 63.455,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Loud for a Saturday. The bartender spent the whole overtime asking if overtime counts toward the over. Nobody would answer him. I think he's still asking. But okay, the game. I need you to tell me if I'm allowed to feel this good, because I walked out of there happy and I'm a little suspicious of myself.",
+   "start_s": 63.455,
+   "end_s": 81.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "You're allowed to be happy. I'm happy for you. But I'd call it an escape act. A pretty one. Twenty turnovers. Charlotte scored twenty-six points off them. Portland was down twelve late in the third. And Charlotte was playing its second game in two nights. That's a lot of gifts to hand a tired team.",
+   "start_s": 81.855,
+   "end_s": 99.935,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "I'm not going to spin the turnovers. The second quarter was a disaster, and I don't need to relive it. But look at what we grabbed onto to climb out. Twenty offensive rebounds. They had eight. Fifty-six boards to thirty-six. Rob Williams off the bench, ten and ten in twenty-one minutes, five of six. Clingan scores four points and still pulls down ten rebounds. That's how I judge a team. How it plays while it's losing. And for most of that night we were losing, and we kept going after every miss.",
+   "start_s": 99.978,
+   "end_s": 130.538,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Okay, but here's my question on the glass. Portland missed forty-seven shots. Miss forty-seven shots and you get a lot of second chances just because there's a lot of misses lying around. If the shooting's normal, do we still see twenty to eight?",
+   "start_s": 130.538,
+   "end_s": 144.778,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Charlotte missed fifty-four. Fifty-four! And they got eight back. If it's just about how many misses are lying around, they should've had more than us.",
+   "start_s": 144.778,
+   "end_s": 153.631,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Huh. Fifty-four misses, eight back. That's a good answer. I'll give you a piece of it. The size travels. Rob and Clingan in the rotation is an edge most nights, hot or cold.",
+   "start_s": 153.631,
+   "end_s": 164.818,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Thank you. Write that down somewhere I can find it.",
+   "start_s": 164.818,
+   "end_s": 167.298,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Now the thing that actually bugs me. Charlotte had fourteen steals and ten blocks. So most of those turnovers were the ball getting ripped, live. You'd expect a parade of layups the other way. They had seven fast-break points. Seven. So the twenty-six mostly came from Charlotte getting extra trips and running their stuff. That points at half-court decisions. Guys holding it too long, guys driving into two people.",
+   "start_s": 167.298,
+   "end_s": 192.458,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "Oh. That's worse, isn't it? Getting back on defense, you fix with effort. Bad decisions, you fix with... time. Reps.",
+   "start_s": 192.458,
+   "end_s": 202.178,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Or a different lineup. I honestly don't know which. You were watching closer than me. What changed in the second half?",
+   "start_s": 202.178,
+   "end_s": 208.538,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "I think the bench. Jrue's first night back, Rob, Scoot. And Scoot, can I just... eighteen points on six of eleven, four of five at the line, two turnovers in twenty-nine minutes. The Scoot I used to worry about gives you eighteen and five turnovers. Okay, that's the optimism talking. But he's making the second read now instead of forcing the first one.",
+   "start_s": 208.501,
+   "end_s": 230.021,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "I'm with you on Scoot. Plainly. Two turnovers on a night everybody else kept throwing it to the other team? That's the line I'd circle too. Where I get off the bus is the threes. Eighteen of forty-one. I'd bet against that happening again.",
+   "start_s": 230.021,
+   "end_s": 244.901,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "mikey",
+   "text": "So which half is real? The rebounding's a habit and the shooting's a hot night?",
+   "start_s": 244.901,
+   "end_s": 249.141,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "That's how I see it. The rebounding is a habit. The shooting is weather. You can't plan around weather.",
+   "start_s": 249.141,
+   "end_s": 255.301,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "mikey",
+   "text": "Fine. Escape act. But you learn who a team is in the escape. And before you bet against the shooting, you might want to sit with what Toumani did for a minute.",
+   "start_s": 255.301,
+   "end_s": 263.861,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Yeah. About that.",
+   "start_s": 264.624,
+   "end_s": 266.224,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Joy first, I'm sorry. We're down three, eight seconds left. Timeout. We inbound from the side, and the pass gets tipped. Game over, I've got my jacket half on. And Ja doesn't panic. He chases down the loose ball in the middle of the lane, looks up, kicks it to the corner. Toumani's standing there alone. Tie game. Then he opens overtime with another three. Scores on a drive. Buries the last one. Eight points in overtime. We win the extra period thirteen to two.",
+   "start_s": 266.224,
+   "end_s": 295.664,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "And I have to say something before you do. Thursday I said Toumani's hot shooting wouldn't show up again in Charlotte. He went seven of fourteen from three. I was wrong. And I'd like it on the record that I said it first.",
+   "start_s": 295.664,
+   "end_s": 308.864,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "I had a whole thing ready. You took it from me.",
+   "start_s": 308.864,
+   "end_s": 312.304,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "That's why I said it first. But one night doesn't change how often I think it happens. I wouldn't build a Tuesday around seven of fourteen.",
+   "start_s": 312.304,
+   "end_s": 320.091,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "I'd build the closing play around getting him that corner look, though. He guards their best wing all night. He does the dirty work. And when the ball finds him in the corner, he lets it go without thinking about it. Your daughter saw it in about four possessions. He's calm. That's a guy who's earned more than one game of benefit of the doubt.",
+   "start_s": 320.091,
+   "end_s": 337.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Okay, but the play of the night was a broken play. The actual design got tipped. I'd love to know whether that corner was open on that set every time, or whether Charlotte just lost him in the scramble. Because if it was found and not drawn up, you can't count on it. And here's the box score thing driving me nuts. Ja and Toumani, the two headlines, were each plus-four in thirty-nine minutes. Deni was plus-thirteen shooting five of seventeen. Jrue was plus-twenty and could barely buy a bucket. The guys who couldn't make a shot were the ones Portland was winning with. Explain that to me.",
+   "start_s": 337.227,
+   "end_s": 372.667,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "I honestly don't know what the coaches saw. So this is a guess. Jrue's the adult. First night back, nine rebounds, six assists. He's talking, he's pointing guys to their spots. Young teams breathe differently with somebody like that out there. And Deni. Two of nine from three. Ugly. But twelve rebounds, nine assists. And with six minutes left, the spinning layup and the free throw that put us ahead? That was Deni. A guy shooting that badly who still tilts the game our way... I'll take that guy every night.",
+   "start_s": 372.667,
+   "end_s": 402.267,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "So next time it's tight in the last two minutes, who's out there?",
+   "start_s": 402.267,
+   "end_s": 405.627,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Ja with the ball. Jrue next to him. Deni connecting everything. Toumani in the corner. And Ja keeps shooting. Eleven of nineteen, five of five at the line. I don't want him passing up looks to play it safe.",
+   "start_s": 405.627,
+   "end_s": 417.334,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "I'll go with all of that except handing Ja the keys. Four turnovers isn't nothing, on a night the whole team kept giving it away. I want to see the cold night. He misses his first six, keeps shooting, doesn't cough it up. Then I'm in.",
+   "start_s": 417.334,
+   "end_s": 430.907,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Fair. And honestly, Charlotte should've won this. Coby White, their guard, thirty points and zero turnovers. Zero! In thirty-six minutes. And then the last shot of regulation. Brandon Miller, their best young wing, who left Friday's game with concussion-like symptoms and played anyway. He gets the ball, takes a leaner to win it, and it hits the front rim. One front rim from a very different morning.",
+   "start_s": 430.87,
+   "end_s": 455.67,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "That's a team that plays better than its record. I'd take it as a warning. Speaking of very different mornings, though. I don't think anybody in Milwaukee slept.",
+   "start_s": 455.67,
+   "end_s": 464.55,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Okay, this is the money side, so walk me through it slow. The Bucks got caught cheating the salary cap with Gary Trent Jr. What did they actually do?",
+   "start_s": 465.313,
+   "end_s": 474.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Short version. A team can go over the cap to re-sign its own player, so it's a big advantage. So in 2025, Milwaukee keeps Trent on a small deal with an opt-out. He opts out this summer, and they hand him four years, sixty-four million. You're not allowed to agree to that future deal in advance. And they had texts. A private meeting with Trent in May 2025. Internal projections of the sixty-four million, months ahead. They wrote it down.",
+   "start_s": 474.273,
+   "end_s": 502.753,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "And the bill is two first-round picks, the GM, Jon Horst, suspended nine months, fifteen million in fines.",
+   "start_s": 502.753,
+   "end_s": 509.953,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Worse. Here's the part I love. His deal gets cut to one year, fifteen point two million, and he's a free agent after the season. But the full sixty-four million stays on their cap through 2029-30. They keep paying, on paper, for the years they weren't allowed to promise. And they can't trade him or ever bring him back.",
+   "start_s": 509.953,
+   "end_s": 530.753,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "For a guy averaging under six points. He's played in twelve of their twenty-nine games. They're 5 and 24, worst start in franchise history. And they don't control their own first-round pick until 2033. That's what makes me cold. The fans pay for this, with picks they'll never get to watch. And yes, Trent started in Portland. And no, I'm not making it a thing.",
+   "start_s": 530.753,
+   "end_s": 553.313,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Thank you. Although here's a Portland thing that is real. Milwaukee waived Dame and stretched his contract, so they still owe him twenty-two and a half million a year through 2029-30. Our Dame. Same cap sheet as Trent's dead years. That's a lot of money going to guys who will never help them win.",
+   "start_s": 553.313,
+   "end_s": 571.153,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Oof. So who's sweating this morning?",
+   "start_s": 571.153,
+   "end_s": 573.793,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "The Bucks already confessed, so they're done sweating. I'd look at every other GM with a cheap re-sign on the books that looks a little too convenient. In September the Clippers got hit over side dealings with Kawhi Leonard, back when he was their star. Five first-round picks gone, and Steve Ballmer, the owner, suspended a year. Two of these in one year. I'd bet a few team lawyers get phone calls today.",
+   "start_s": 573.756,
+   "end_s": 598.956,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Meanwhile, Cooper Flagg. Dallas's second-year kid turns twenty on Monday, and in his last game as a teenager he drops forty-eight on the Bulls. Forty-eight at nineteen. That's his game, start to finish.",
+   "start_s": 598.956,
+   "end_s": 611.756,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Forty-eight at nineteen. When I was nineteen I couldn't parallel park.",
+   "start_s": 611.756,
+   "end_s": 616.236,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "And the Lakers win in Denver without Luka. I'm telling you, that's the one that should scare people out West. The role guys closed it with the star in a suit.",
+   "start_s": 616.236,
+   "end_s": 624.316,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. Denver just got Hachimura, Derrick Jones and Kris Dunn from the Clippers in the Aaron Gordon trade on Wednesday. That team is still learning names.",
+   "start_s": 624.316,
+   "end_s": 635.036,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "That's my whole problem with that trade. Gordon was their glue guy. You ship him out and three new guys have to figure out where to stand. Glue doesn't show up in a salary spreadsheet.",
+   "start_s": 635.036,
+   "end_s": 644.476,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Maybe. Ask me after the Lakers play Indiana Monday. Although, speaking as a Knicks fan, the team I actually lose sleep over... a team that wins without its best player is the last one I'd want to see in a series. That sentence cost me something.",
+   "start_s": 644.476,
+   "end_s": 659.956,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "I could hear it cost you. Go make your daughter a breakfast she won't eat.",
+   "start_s": 659.956,
+   "end_s": 663.996,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Lunch. I'm pivoting to lunch. Say hi to your dad tonight.",
+   "start_s": 663.996,
+   "end_s": 667.436,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "I will. See you, Jack.",
+   "start_s": 667.436,
+   "end_s": 668.956,
+   "chapter": 3
+  }
+ ],
+ "cost": {
+  "real_usd": 0.8777,
+  "api_usd": 8.2015,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 71,
+    "input_tokens": 142,
+    "output_tokens": 102244,
+    "cache_write": 1066529,
+    "api_usd": 5.3136,
+    "cache_read": 248011,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 7,
+    "input_tokens": 14,
+    "output_tokens": 45297,
+    "cache_write": 137464,
+    "api_usd": 2.0102,
+    "cache_read": 22306,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 8,
+    "chars": 10971,
+    "real_usd": 0.8777,
+    "api_usd": 0.8777
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-18T09:25:28Z",
+    "until": "2026-12-20T09:22:17Z"
+   }
+  ]
+ }
+}
