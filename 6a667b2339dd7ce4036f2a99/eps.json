@@ -829,5 +829,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261220.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261221",
+    "title": "Builder: Mon Dec 21. Skills over MCP, Duplex voice + Trivia, Guardrails for deletes, Anthropic research limits, Astra 6.3 + Skydive, Gemini Helium, Claude Conjectures",
+    "description": "Builder (Christina and Bea): Skills over MCP, Duplex voice + Trivia, Guardrails for deletes, Anthropic research limits, Astra 6.3 + Skydive, Gemini Helium and Claude Conjectures.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221.mp3",
+    "audio_bytes": 16181960,
+    "duration_s": 1348,
+    "published_utc": "2026-12-21T09:42:22.137612Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221.episode.json"
   }
 ]

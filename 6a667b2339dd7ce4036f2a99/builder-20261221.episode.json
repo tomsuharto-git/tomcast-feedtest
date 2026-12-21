@@ -1,0 +1,1131 @@
+{
+ "schema": 1,
+ "guid": "tomcast-builder-20261221",
+ "show": "builder",
+ "title": "Claude Code can now load skills from an MCP server, which gives Tom a way to ship his skills to the team",
+ "date": "2026-12-21",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221-art1.png",
+ "duration_s": 1348,
+ "published_utc": "2026-12-21T09:42:22.137612Z",
+ "hosts": [
+  "christina",
+  "bea"
+ ],
+ "speech_start_s": 9.425,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "b1-skills-over-mcp",
+   "tag": "Skills over MCP",
+   "headline": "Claude Code can now load skills from an MCP server, which gives Tom a way to ship his skills to the team",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "b2-duplex-voice-trivia",
+   "tag": "Duplex voice + Trivia",
+   "headline": "Voice models that listen while they talk, and what that could mean for Trivia's quiz host",
+   "start_s": 355.437
+  },
+  {
+   "n": 3,
+   "story_id": "b3-delete-guardrails",
+   "tag": "Guardrails for deletes",
+   "headline": "Claude Code now refuses the worst deletes; Repair Shop's 'explain before delete' can be a rule, not just an instruction",
+   "start_s": 581.566
+  },
+  {
+   "n": 4,
+   "story_id": "n1-anthropic-research-safeguards",
+   "tag": "Anthropic research limits",
+   "headline": "Anthropic will block pretraining research on its next Opus, and Hacker News pushes back hard",
+   "start_s": 824.575
+  },
+  {
+   "n": 5,
+   "story_id": "n2-astra-skydive",
+   "tag": "Astra 6.3 + Skydive",
+   "headline": "OpenAI's big week: Astra 6.3 wins over the skeptics, and Skydive runs your Mac from live video",
+   "start_s": 949.541
+  },
+  {
+   "n": 6,
+   "story_id": "n3-gemini-helium-agent",
+   "tag": "Gemini Helium",
+   "headline": "Google's Gemini Helium goes after cost, and Gemini Agent is free and messages you first",
+   "start_s": 1058.064
+  },
+  {
+   "n": 7,
+   "story_id": "n4-claude-conjectures",
+   "tag": "Claude Conjectures",
+   "headline": "Claude Conjectures: 2.3 million AI-generated research leads cut down to 270, with up to $100M in grants to test them",
+   "start_s": 1177.467
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi Bea. Hi Tom. Before we start, I have a confession.",
+   "start_s": 9.425,
+   "end_s": 14.145,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Oh no. Okay. Go.",
+   "start_s": 14.145,
+   "end_s": 16.945,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "I ran out of tape at eleven last night wrapping my brother's present. So I finished it with the return-address stickers left over from a newsletter mailing I did years ago. Dev is getting a sweater held together by forty little copies of my own name.",
+   "start_s": 16.945,
+   "end_s": 31.825,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Ha! A gift with a byline. That's the most you thing that has ever happened.",
+   "start_s": 31.825,
+   "end_s": 38.065,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "He's going to keep the paper and never wear the sweater, I know him. How are you? Is LA cold?",
+   "start_s": 38.065,
+   "end_s": 44.225,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "It's sixty-one degrees and everyone's in a puffer. But I have news. You have to be nice about it.",
+   "start_s": 44.225,
+   "end_s": 50.865,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "I'm always nice.",
+   "start_s": 50.865,
+   "end_s": 52.465,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "You're nice with a clipboard. Okay. The photo sorter for my mom. Forty years of family pictures, sorted by who's in them. Last time I ran it, my laptop fell asleep two hundred photos in, and I had to start from zero. I've been too scared to touch it since. Saturday, I pressed go. One folder. The one called Fresno summers.",
+   "start_s": 52.465,
+   "end_s": 75.505,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Bea! Did it finish?",
+   "start_s": 75.505,
+   "end_s": 77.185,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "It finished! It put my aunt in two piles, because she had a perm for one whole decade. But it finished. I sent my mom one screenshot. She sent back a four-minute voice note. About three minutes of it were about the perm.",
+   "start_s": 77.185,
+   "end_s": 91.345,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "That's a real review. I'm proud of you. And I'm writing folder two on my clipboard.",
+   "start_s": 91.345,
+   "end_s": 97.625,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Folder two is January's problem. But sending it to her is where I want to start, because it's your problem this week too, Tom. You make a thing. You hand it to other people. How do you keep it from falling apart on their computer?",
+   "start_s": 97.625,
+   "end_s": 110.865,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Okay, start me at the beginning, though. When you say Tom's skills, what's a skill? In words my brother would accept.",
+   "start_s": 110.865,
+   "end_s": 118.545,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "A skill is a saved recipe Claude follows. Tom has one called moon deck that makes slides the way his agency likes them. Until now, a recipe like that lived as a folder on one person's computer. If you wanted a colleague to have it, you copied the folder onto their machine, walked them through the setup, and prayed. This week Claude Code made it official that a skill can live on a shared server instead. A week ago that was a test version an admin had to switch on. Now it's just available.",
+   "start_s": 118.508,
+   "end_s": 148.028,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "So it's emailing everyone an attachment, versus sending one link to the same doc.",
+   "start_s": 148.028,
+   "end_s": 153.468,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "That's the picture. One shelf, and everybody's Claude walks up to the same shelf. Tom, you've got a plan called CC Teams. Teaching four to eight of your colleagues at moon to use Claude Code, people who don't code. One box you haven't checked says, more or less, package my skills so the team can have them. That box just got a lot smaller.",
+   "start_s": 153.468,
+   "end_s": 175.148,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "How much smaller are we talking?",
+   "start_s": 175.148,
+   "end_s": 176.908,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Here's what I'd build with it. One moon skills shelf. It serves the three your strategy class covered on December ninth: moon deck, moon firefly and plain-english. You fix one on Tuesday. Wednesday, everybody has the fix. Nobody re-copies anything. And your plan has a list of the top ten mistakes beginners make. A folder plus install steps? That's mistake number eleven, waiting to happen. To be fair, the plan is still a plan. Nothing says a lesson has actually run with colleagues. So this is the thing to set up before lesson one.",
+   "start_s": 176.908,
+   "end_s": 211.228,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "I love it. And I'm going to say the mean thing, lovingly. Building the delivery truck is your favorite part of any project. You keep a whole folder of half-finished things. One of them is the app that was going to remind you to water your plants. Gorgeous reminders. No plant.",
+   "start_s": 211.228,
+   "end_s": 229.708,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "There was a plant! The plant died during development. But fair. That's why I'd keep this boring. One skill first. One colleague calls it, it works, then you add the rest.",
+   "start_s": 229.671,
+   "end_s": 242.391,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "I'm going to push on that. Three skills is already a tiny shelf. Say you only serve one. The colleague who needs plain-english that week opens it, finds nothing, and decides the whole thing is broken. People who are nervous about a tool give it one first impression, and it's brutal. Serve all three. Teach one.",
+   "start_s": 242.391,
+   "end_s": 262.471,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "bea",
+   "text": "Hm. Except if one of the three has a bug, that same nervous person hits it. And decides it's broken anyway.",
+   "start_s": 262.471,
+   "end_s": 269.831,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "Then I'll say the mean thing less lovingly: Tom tests all three himself first. He's the one holding the mistakes list. But here's what I actually wanted to ask. Does Claude even go to the shelf on its own? Or does somebody have to point at it?",
+   "start_s": 269.831,
+   "end_s": 284.991,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "bea",
+   "text": "Great question, and sometimes it won't. You can leave a little note at the start of every session that says check the shelf first. But that's a request, and Claude can skip it when a job looks simple. What helps is wording. Say why the rule matters, and leave out escape hatches like skip this for obvious stuff. But the surest move is a person saying the skill's name out loud.",
+   "start_s": 284.991,
+   "end_s": 307.871,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "So the shelf is only as good as the moment somebody reaches for it. Which makes me think the lesson matters more than the server. Teach people to say the skill's name. Like calling a colleague over by name, instead of waving at the whole room. Three names on one card. Everyone says one out loud before they leave.",
+   "start_s": 307.871,
+   "end_s": 326.791,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "bea",
+   "text": "Okay, you've moved me. Serve all three. Tom, you test them first. And the first ten minutes of the lesson is just learning three names. If you call it by name, the whole Reddit problem goes away.",
+   "start_s": 326.791,
+   "end_s": 339.671,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "One more, because it's me. Eight people use Tom's deck skill every week. Does anyone know it's his?",
+   "start_s": 339.634,
+   "end_s": 346.594,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "bea",
+   "text": "Put his name in the skill's own description. The shelf should say who built it.",
+   "start_s": 346.594,
+   "end_s": 350.754,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "christina",
+   "text": "A byline. I'm very on brand today.",
+   "start_s": 350.754,
+   "end_s": 354.674,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Speaking of calling someone over. Did you see the one where Claude phoned a restaurant?",
+   "start_s": 355.437,
+   "end_s": 360.157,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "christina",
+   "text": "I watched that video three times. A couple of developers built a free tool called Smitline. It lets Claude make real phone calls. First Claude writes a little brief. Here's the goal. Here's what you're allowed to agree to. Here's what you keep private. Then a fast voice model does the actual talking on the line, and Claude follows the call live and reports back in the chat. The first thing it says is that it's an AI and the call is recorded. They had it order dinner.",
+   "start_s": 360.157,
+   "end_s": 390.557,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Eleven cents is less than the dinner.",
+   "start_s": 390.557,
+   "end_s": 392.717,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Ha. The one that got me was the plumber. They gave it one rule: don't approve any purchases. The plumber quoted a price. Then said they had to agree to a minimum right then, on the phone. It politely passed. And Claude came back and suggested they try a different plumber.",
+   "start_s": 392.717,
+   "end_s": 410.957,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "That's better boundaries than I have with my landlord.",
+   "start_s": 410.957,
+   "end_s": 413.757,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Okay, help me with the word everyone's using for the voice part. Full-duplex. What does that actually mean?",
+   "start_s": 413.757,
+   "end_s": 420.557,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Think of the old voice assistants as walkie-talkies. You talk. You stop. It thinks. It talks. You wait. Full-duplex means it hears you while it's talking. Like people at a pub table, talking over each other. And the Smitline split is the part I'd steal. Claude is the brain. The fast voice is the mouth and ears.",
+   "start_s": 420.557,
+   "end_s": 442.797,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "christina",
+   "text": "Which is kind of how you already work, right, Tom? You're Claude all the way down.",
+   "start_s": 442.797,
+   "end_s": 447.517,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Right, he'd only be adding a voice on top. So, Trivia, Tom's pub-quiz game. The host is called Alastair. He reads questions aloud, listens for spoken answers and rules on them. And a lot of Tom's open to-do list in that app is about taking turns and dropped connections. Okay, picture this. Table mode. A team's arguing, someone goes no, wait, it was Poseidon, the whole table groans, somebody yells we're ready over everyone, and Alastair just hears it. No waiting for his turn. Claude still does the judging.",
+   "start_s": 447.48,
+   "end_s": 483.72,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "christina",
+   "text": "I can hear it. The groan when a team realizes they had it right a second ago, that's the whole pub quiz. But Bea, Trivia is a family game. A host who can always hear the table can always hear the family. Grandma muttering about her knee isn't an answer. The cousin on his second drink is saying things he'd never say into a microphone.",
+   "start_s": 483.72,
+   "end_s": 506.12,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Yeah. You're right. I'd build the off switch before the fun part. A light on screen whenever it's listening. A big mute button a ten-year-old can find. A plain rule: anything that isn't an answer gets thrown away and never saved. Alastair could even borrow the Smitline move and say it out loud. I'm listening to the table now.",
+   "start_s": 506.12,
+   "end_s": 527.48,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "christina",
+   "text": "I like that. But I'm curious about the people side. Six cousins are shouting. Does anyone actually want the host to hear all of it? A good pub quiz host hears the whole room and reacts to only a few things. The shout. The answer. The groan. So maybe the real design question, Tom, is what Alastair ignores on purpose.",
+   "start_s": 527.48,
+   "end_s": 549.88,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Huh. That changes what I'd build. I was going to have him hear everything, all game. Smaller: table mode only switches on for the countdown before answers are due. That's where the arguing and the we're ready live anyway. One family game night tells you whether the groans make it better, or just make it noisy.",
+   "start_s": 549.843,
+   "end_s": 568.883,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "christina",
+   "text": "And the way Alastair listens today, that stays put?",
+   "start_s": 568.883,
+   "end_s": 572.163,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "bea",
+   "text": "Stays put. This is a weekend experiment. I haven't seen anything comparing these voice models to what he uses now, so nobody's ripping anything out.",
+   "start_s": 572.163,
+   "end_s": 580.723,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Your off switch is a good bridge, actually. The next one is about Claude refusing to do things.",
+   "start_s": 581.566,
+   "end_s": 587.766,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "bea",
+   "text": "My favorite kind of update. Claude Code now flat out refuses the worst deletes. It won't wipe your home folder, the whole disk, or a main system folder. Even if the command's buried inside a script. And a later update refuses one specific kind of search-and-delete command. That came after a bug where it was deleting files inside a folder it had been told to skip.",
+   "start_s": 587.766,
+   "end_s": 610.446,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "christina",
+   "text": "That second one moves me a little. Somebody lost files, so now there's a refusal. Most safety rules get written the week after somebody gets burned.",
+   "start_s": 610.446,
+   "end_s": 620.126,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Every lock has a story like that. But those only stop catastrophes. Tom, your real risk lives in Repair Shop, your tool for clearing disk space on your Macs. Its whole personality is explain before delete. Green, yellow, red risk levels. Show me a preview first. Lovely rule. Right now it's a rule the way a sticky note on the fridge is a rule.",
+   "start_s": 620.126,
+   "end_s": 644.046,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Meaning what, exactly? Who's reading the sticky note?",
+   "start_s": 644.046,
+   "end_s": 647.406,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Claude reads it, and usually obeys. But a written instruction like that is only context. If you want something blocked no matter what Claude decides, you need a checkpoint. Something that runs before every single action and can say no. A lock on the fridge. And your Mac mini is full of judgment calls, Tom. Your December sixteenth cleanup took it from twenty-six gigs free to a hundred and ten. Then it stopped partway. There's a hundred and sixty-eight gigs of iCloud copies. There's an eighteen-gig folder nobody's identified yet. You included.",
+   "start_s": 647.406,
+   "end_s": 681.726,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "christina",
+   "text": "And no built-in check knows what that folder is.",
+   "start_s": 681.726,
+   "end_s": 684.926,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Here's the one that got me excited. A team wrote their rules in plain English, in one file. Like, never push to the main version, meaning the main copy of their code. Then a checker judges what each action actually does, instead of how it's spelled. Same intention, different spelling. And there are a hundred ways to say delete this folder. But a model is making that call, so it'll be wrong sometimes.",
+   "start_s": 685.129,
+   "end_s": 710.609,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "christina",
+   "text": "That's every dress code ever. Ban jeans, and someone shows up in leggings. Okay, my non-coder question. Whatever is guarding the deletes, doesn't it need the same keys as the thing doing the deleting?",
+   "start_s": 710.609,
+   "end_s": 725.489,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Yes. That's the catch. A checker like that runs with your full permissions, Tom. Nothing walls it off. So the safety tool needs the same trust as the deletions it's guarding.",
+   "start_s": 725.489,
+   "end_s": 736.089,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "christina",
+   "text": "The locksmith has the key. So I'd lean toward Tom building his own small gate before installing a stranger's. And only for the three things he'd cry about losing. Make those unbreakable. Don't try to lock the whole house on day one.",
+   "start_s": 736.089,
+   "end_s": 751.129,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Agreed, with one push. Tom, when you build it by telling Claude what you want, it's still code you didn't read, running as you. So ask Claude to explain the gate back in plain English. Then test it on a decoy folder full of fake files. Make it try to delete the decoy. Watch it get refused. That's the demo I'd trust.",
+   "start_s": 751.129,
+   "end_s": 772.649,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "christina",
+   "text": "And can the gate's default be, I don't know this one, so I'm asking you? A list only protects what you've already thought of.",
+   "start_s": 772.649,
+   "end_s": 780.409,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Mm. That one makes me nervous. If it asks about every unknown folder on that mini, you get fifty prompts. By prompt twelve you're clicking yes without reading. Then the asking is worse than nothing.",
+   "start_s": 780.409,
+   "end_s": 793.289,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "christina",
+   "text": "So it only asks about the big unknowns. Anything over a few gigs that isn't on any list.",
+   "start_s": 793.289,
+   "end_s": 799.689,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Okay, that I'd build. Three locked doors. A question for the big mystery folders. A decoy to prove it works. And Tom, the backup drive is still sitting there, and a gate does nothing about it. That's the step where your notes say stopped here.",
+   "start_s": 799.652,
+   "end_s": 816.452,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 16,
+   "speaker": "christina",
+   "text": "The stuck step is always the one that needs you in the room with a password. Gate first. Then the drive.",
+   "start_s": 816.452,
+   "end_s": 823.812,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Okay. You've been dying to do the loud one.",
+   "start_s": 824.575,
+   "end_s": 827.535,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "christina",
+   "text": "I have. It was a loud one this week, and for you, Tom, it's a short beat. It's about Anthropic, the company behind Claude, and a limit on helping with research on pretraining.",
+   "start_s": 827.535,
+   "end_s": 839.055,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Which is what, for people who aren't you?",
+   "start_s": 839.055,
+   "end_s": 841.775,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Pretraining is the first stage of building a big language model. The training data. The model's design. How you scale it up. And it doesn't touch all AI research. A fraud detector or a recommendation system is a different thing entirely.",
+   "start_s": 841.775,
+   "end_s": 855.935,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "bea",
+   "text": "And the internet took it calmly, I assume.",
+   "start_s": 855.935,
+   "end_s": 858.815,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Okay, I'm too online, but I spent an hour in those threads. The top post on Hacker News, the site where programmers vote stories up, was titled Anthropic is becoming one of the greatest threats to scientific freedom. Nathan Lambert, an AI researcher with a big newsletter, has been writing about rules that could hurt open models. Same week, someone posted a standard open software license with no Claude tacked on. I won't say the post caused that. But it's a mood.",
+   "start_s": 858.815,
+   "end_s": 889.375,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "bea",
+   "text": "My gut flinches. I want tools to make more people makers, and this is a company deciding what you get to make. But I keep coming back to one thing. A block I can see is a block I can argue with.",
+   "start_s": 889.375,
+   "end_s": 903.695,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "christina",
+   "text": "That's the visible half, though. The other worry is a limit you can't see. So how would anyone notice? Say a model gets a little duller at something near what Tom builds. Does he get a message? Or just a slightly worse Tuesday?",
+   "start_s": 903.695,
+   "end_s": 918.255,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Honestly? I don't know. My guess is Tom's pages and voice apps are miles from building a language model, so he'd never feel it. But you're right that we only know because they told us. So Tom, keep your work portable. Don't build anything that only works on one version of one company's model.",
+   "start_s": 918.255,
+   "end_s": 938.975,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "christina",
+   "text": "Which is a funny thing to say about the company whose tools we've been gushing over for twenty minutes.",
+   "start_s": 938.938,
+   "end_s": 944.378,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "bea",
+   "text": "It's the healthy thing to say about any company. Even the ones we gush about.",
+   "start_s": 944.378,
+   "end_s": 948.778,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "christina",
+   "text": "And over at OpenAI, the skeptics spent the week quietly changing their minds.",
+   "start_s": 949.541,
+   "end_s": 954.741,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Give me the gossip.",
+   "start_s": 954.741,
+   "end_s": 955.941,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Their new model is Astra 6.3. One developer who builds a dictation app had actually cancelled ChatGPT. Astra came out, and he signed right back up. People switch when something feels good to be around.",
+   "start_s": 955.941,
+   "end_s": 969.541,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Somebody un-cancelling is the review I trust most. What's the catch?",
+   "start_s": 969.541,
+   "end_s": 974.101,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "christina",
+   "text": "One. The risk with a model people love is that it flatters you.",
+   "start_s": 974.101,
+   "end_s": 978.581,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "bea",
+   "text": "A yes-man.",
+   "start_s": 978.581,
+   "end_s": 979.621,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "christina",
+   "text": "A yes-man. And a thing people love spending time with that tells them what they want to hear is the oldest trap in entertainment. Feeds learned that one years ago.",
+   "start_s": 979.621,
+   "end_s": 989.221,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Every agency has a creative director who says love it, ship it, to everything. That person ruins the work. Taste is knowing what to cut, and a flatterer can't cut. So Tom, if you use it, ask it to argue against your idea first. Then ask for the nice version.",
+   "start_s": 989.221,
+   "end_s": 1006.581,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 8,
+   "speaker": "christina",
+   "text": "And the Mac one, Skydive? Explain it like I'm Dev.",
+   "start_s": 1006.581,
+   "end_s": 1010.341,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 9,
+   "speaker": "bea",
+   "text": "It's OpenAI's tool that runs your Mac while you talk to it. The old way is a guy who takes a photo of your screen after every click. Studies the photo. Clicks once. Takes another photo. Skydive watches the screen like a video call. So it sees the spinner, the pop-up, the thing that just moved. Mac only.",
+   "start_s": 1010.341,
+   "end_s": 1029.461,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 10,
+   "speaker": "christina",
+   "text": "Here's what sits in my stomach. Something that sees video this well can also see things you never meant to show it.",
+   "start_s": 1029.461,
+   "end_s": 1036.741,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Mixed means it sometimes works. That's plenty scary. And it's the same eyes that make it good at video.",
+   "start_s": 1036.741,
+   "end_s": 1043.141,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 12,
+   "speaker": "christina",
+   "text": "The exact same eyes. The delight and the unease come out of one ability. I'd want to know what something can see before I let it watch my screen.",
+   "start_s": 1043.141,
+   "end_s": 1052.581,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 13,
+   "speaker": "bea",
+   "text": "So Tom, give it a throwaway folder of junk files first. Every time.",
+   "start_s": 1052.581,
+   "end_s": 1057.301,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Google had the cheap week.",
+   "start_s": 1058.064,
+   "end_s": 1059.824,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Do the cheap part. Then I want the other one.",
+   "start_s": 1059.824,
+   "end_s": 1062.704,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "bea",
+   "text": "The new model is Gemini Helium, and it's the cheap one. Cheap is the headline. The part I love is what a price per task leaves out, which is how often you have to re-ask it.",
+   "start_s": 1062.704,
+   "end_s": 1073.744,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Which, for Tom...",
+   "start_s": 1073.744,
+   "end_s": 1075.184,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Is the whole job. You build by telling Claude what you want, Tom. If a model's a third of the price but takes three tries, you saved nothing and lost your afternoon. Pick one boring job you repeat. Run it both ways. Make a tick every time you have to nudge it. The ticks are the real price.",
+   "start_s": 1075.184,
+   "end_s": 1094.064,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "christina",
+   "text": "A cheap taxi that gets lost. Okay, mine. Google launched Gemini Agent. It's free. It's one long, continuous conversation. It lives in the Gemini app, your texts, iMessage and email. And it can message you first.",
+   "start_s": 1094.064,
+   "end_s": 1110.784,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "bea",
+   "text": "An assistant that texts first. That's either lovely or horrifying.",
+   "start_s": 1110.784,
+   "end_s": 1116.064,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "christina",
+   "text": "And the whole difference is who decides when. My brother's a nurse. Everything on earth pings him. His rule for any notification: only if it's something I'd have wanted to know. A company that gets graded on how often you open the app has a very different rule.",
+   "start_s": 1116.064,
+   "end_s": 1132.704,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Dev's rule is the best product spec I've heard all year. Writing the message is easy. Knowing when to shut up is taste.",
+   "start_s": 1132.704,
+   "end_s": 1140.304,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 9,
+   "speaker": "christina",
+   "text": "So you design it. What's the first-text rule?",
+   "start_s": 1140.304,
+   "end_s": 1143.184,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 10,
+   "speaker": "bea",
+   "text": "It only messages you about things you asked it to watch. You say, tell me if the client moves Thursday. It tells you. A text you set up feels like a favor. The same text out of nowhere feels like being watched.",
+   "start_s": 1143.184,
+   "end_s": 1156.624,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 11,
+   "speaker": "christina",
+   "text": "And somebody is paying for all that free clicking. An ad, a subscription later, or your attention. I'd watch what it starts suggesting around month three.",
+   "start_s": 1156.624,
+   "end_s": 1167.024,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Free also means a lot of people who've never paid for anything get to try this. That part makes me happy. But yeah. Month three. I'll be watching too.",
+   "start_s": 1167.024,
+   "end_s": 1176.704,
+   "chapter": 6
+  },
+  {
+   "seg": 6,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Okay, last one. It's the one I can't stop chewing on.",
+   "start_s": 1177.467,
+   "end_s": 1181.547,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 1,
+   "speaker": "bea",
+   "text": "The sticky notes.",
+   "start_s": 1181.547,
+   "end_s": 1182.827,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Explain the sticky notes.",
+   "start_s": 1182.827,
+   "end_s": 1184.667,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Okay. It's called Claude Conjectures. Anthropic had Claude agents, little Claude helpers working on their own, dig through public genetic and protein data and come up with a huge pile of possible discoveries. Then a funnel. Other agents narrowed the pile down, and scientists reviewed the top of it. What's left is a catalog of leads, with grant money for labs to go test them.",
+   "start_s": 1184.667,
+   "end_s": 1209.547,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 4,
+   "speaker": "christina",
+   "text": "Give me one of the two seventy. I want to push on that. Look at where the cutting happens. The first giant cut, millions down to a much smaller pile, is machines. Scientists touched about two thousand. And the top-rated score is a model grading how big a claim would be if it turned out true. So most of the judging is machines judging machines. Human taste shows up late, on a tiny slice.",
+   "start_s": 1209.547,
+   "end_s": 1235.307,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Huh. Yeah, that's fair. And that score is a very demo-friendly number, which is exactly the kind I fall for. Nobody knows the overall hit rate yet.",
+   "start_s": 1235.307,
+   "end_s": 1245.307,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 6,
+   "speaker": "christina",
+   "text": "And Tom, this is your shape. Claude makes a mountain, you decide what survives. If you only ever read the dozen that made it to the end, you're choosing among what the machines already liked. So now and then, look at a handful of what got killed early and ask whether you'd have kept any.",
+   "start_s": 1245.307,
+   "end_s": 1263.307,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 7,
+   "speaker": "bea",
+   "text": "And here's my add. Tom has no pile of scored examples to calibrate against. So before his next big run, he picks three finished things he loves and three he's embarrassed by, and hands them to Claude as the yardstick. Taste needs something to compare against, or it's just mood.",
+   "start_s": 1263.307,
+   "end_s": 1280.747,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 8,
+   "speaker": "christina",
+   "text": "And then, who gets paid? Labs get grant money plus Claude credits. They keep their results and the rights. They're asked to publish, even if it's inconclusive. And anyone can chase any idea in the catalog. That's better than I expected. But those credits get spent on Claude. And the postdoc, the young researcher doing two years at a lab bench, is doing the slow, expensive part of an idea a machine came up with overnight.",
+   "start_s": 1280.71,
+   "end_s": 1308.47,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 9,
+   "speaker": "bea",
+   "text": "The number I'm watching is how many of the two seventy other labs actually confirm. If it's high, this changes how science picks what to test. If it's low, it's a very expensive wall of sticky notes.",
+   "start_s": 1308.47,
+   "end_s": 1321.83,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 10,
+   "speaker": "christina",
+   "text": "I'm holding you to that one.",
+   "start_s": 1321.83,
+   "end_s": 1323.51,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Hold me to it. And hold me to folder two.",
+   "start_s": 1323.51,
+   "end_s": 1326.63,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Folder two. And I'm buying real tape. Tom, thanks for hanging out with us. Go say your three skill names out loud.",
+   "start_s": 1326.63,
+   "end_s": 1334.47,
+   "chapter": 7
+  },
+  {
+   "seg": 6,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Bye, Tom. And bye to all forty little Christinas on that sweater.",
+   "start_s": 1334.47,
+   "end_s": 1339.67,
+   "chapter": 7
+  }
+ ],
+ "cost": {
+  "real_usd": 1.619,
+  "api_usd": 14.044,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 112371,
+    "cache_write": 509233,
+    "api_usd": 6.3261,
+    "cache_read": 23805,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 146,
+    "input_tokens": 292,
+    "output_tokens": 139088,
+    "cache_write": 1088041,
+    "api_usd": 5.8359,
+    "cache_read": 922948,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 16,
+    "chars": 20238,
+    "real_usd": 1.619,
+    "api_usd": 1.619
+   },
+   {
+    "kind": "background",
+    "calls": 21,
+    "real_usd": 0.0,
+    "api_usd": 0.263,
+    "since": "2026-12-17T09:41:31Z",
+    "until": "2026-12-21T09:42:22Z"
+   }
+  ]
+ }
+}
