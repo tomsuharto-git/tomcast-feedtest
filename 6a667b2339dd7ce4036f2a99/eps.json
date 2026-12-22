@@ -841,5 +841,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261221.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261222",
+    "title": "Sports: Tue Dec 22. Blazers in Brooklyn, Scoot Henderson's night, Next up, Around the league",
+    "description": "Sports (Jack and Mikey): Blazers in Brooklyn, Scoot Henderson's night, Next up and Around the league.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222.mp3",
+    "audio_bytes": 7416729,
+    "duration_s": 618,
+    "published_utc": "2026-12-22T09:24:48.851832Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222.episode.json"
   }
 ]

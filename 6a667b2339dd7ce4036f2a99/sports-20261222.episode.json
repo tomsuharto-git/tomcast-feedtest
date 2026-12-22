@@ -1,0 +1,669 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261222",
+ "show": "sports",
+ "title": "Blazers fall 112-95 in Brooklyn",
+ "date": "2026-12-22",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222-art1.png",
+ "duration_s": 618,
+ "published_utc": "2026-12-22T09:24:48.851832Z",
+ "hosts": [
+  "jack",
+  "mikey"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "lead",
+   "tag": "Blazers in Brooklyn",
+   "headline": "Blazers fall 112-95 in Brooklyn: shooting variance or something real?",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "scoot",
+   "tag": "Scoot Henderson's night",
+   "headline": "Scoot Henderson's night and what it says about his future",
+   "start_s": 257.984
+  },
+  {
+   "n": 3,
+   "story_id": "celtics",
+   "tag": "Next up",
+   "headline": "Next up: Celtics at 10 straight wins",
+   "start_s": 391.11
+  },
+  {
+   "n": 4,
+   "story_id": "lightning",
+   "tag": "Around the league",
+   "headline": "Around the league",
+   "start_s": 509.996
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Mikey. Morning. You sound like a man who closed the bar.",
+   "start_s": 10.175,
+   "end_s": 13.935,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "I left in the third quarter, thank you. By then the only person still invested was Dale.",
+   "start_s": 13.935,
+   "end_s": 18.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Dale's the over/under guy?",
+   "start_s": 18.815,
+   "end_s": 20.895,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "Dale's the over/under guy. Has never once cared who wins. He had the over, and at the end he needed a couple more points. So Brooklyn's bench is dribbling out the clock, up seventeen, and Dale is the only man in Portland yelling 'shoot it.' At Brooklyn. He took it harder than I did.",
+   "start_s": 20.895,
+   "end_s": 38.495,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Dale might be the only guy in that bar with a coherent philosophy.",
+   "start_s": 38.495,
+   "end_s": 42.975,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Ha. Why are you whispering? Is she still asleep?",
+   "start_s": 42.975,
+   "end_s": 45.935,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Out cold. In her world, morning's more of a rumor. So I'm talking quietly. You may hear that as wisdom.",
+   "start_s": 45.935,
+   "end_s": 53.135,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "I'll take any wisdom I can get today.",
+   "start_s": 53.135,
+   "end_s": 55.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Okay. Give it to me straight. How bad?",
+   "start_s": 55.215,
+   "end_s": 57.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "We should've won that game. And walking home I kept landing in the same spot. Mostly the shooting. Ten for forty-three from three. And that first quarter, Brooklyn just kept rising up from deep with nobody near them, and it kept going in. I actually said out loud to the TV, 'somebody stand next to him.' Like the TV was going to pass it on. Some nights the rim just wins.",
+   "start_s": 57.855,
+   "end_s": 81.295,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "jack",
+   "text": "I'm mostly with you on the threes. Early on they owned the paint, Ja slipping by guys for layups, so the plan was working. But one thing nags me. Free throws. Brooklyn made twenty-nine of thirty-two. Portland made thirteen of twenty-five. That's sixteen points at the line, in a seventeen-point loss. You can call the threes luck. Nobody's guarding you at the line.",
+   "start_s": 81.295,
+   "end_s": 105.695,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Ugh. Yeah. I'd kind of been not looking at that one. And it's on us. Brooklyn making theirs, fine, credit Brooklyn. Us missing twelve? Deni missed five by himself. If you're asking what gets fixed before Christmas, it's that, before the threes. I came in this morning ready to blame the rim and you handed me a mirror.",
+   "start_s": 105.658,
+   "end_s": 125.578,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "jack",
+   "text": "It bugs me for a selfish reason too. Back on December sixth I said if this team kept taking forty-plus threes, wasn't getting to the line, and wasn't running, I'd worry out loud on the show.",
+   "start_s": 125.578,
+   "end_s": 137.098,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "Oh no. Forty-three last night.",
+   "start_s": 137.098,
+   "end_s": 139.818,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "jack",
+   "text": "Forty-three. Check. But they did get to the line, plenty. They just missed. And they ran, way more than Brooklyn did. So my big worry speech goes one for three.",
+   "start_s": 139.818,
+   "end_s": 150.858,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "mikey",
+   "text": "So are you worrying out loud or not?",
+   "start_s": 150.858,
+   "end_s": 153.178,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Call it clearing my throat. They won the turnover battle, Jrue had five steals by himself, and they still lost by seventeen. Nobody made them shoot forty-three threes.",
+   "start_s": 153.178,
+   "end_s": 164.618,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "mikey",
+   "text": "I'll push on that. A lot of those were good shots. Deni gets downhill, three guys collapse on him, he kicks it to an open corner. You take that every time. What actually got me was the other end. Everybody knows Brooklyn lives behind the line, they shoot about as many as we do. And early we just gave them room. Going under screens, closing out late. That's effort and attention, and you can fix that by Wednesday.",
+   "start_s": 164.618,
+   "end_s": 187.338,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "jack",
+   "text": "So, Deni. Real worry or bad night?",
+   "start_s": 187.338,
+   "end_s": 190.458,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "mikey",
+   "text": "Slump. It's been a few games now, and last night was the worst of them. He couldn't buy one from outside. But on a night nothing fell he still had six rebounds and six assists, and everything he made was at the rim. When the jumper goes, the rest of him stays. Okay, that's the optimism talking. If he's that cold again in Boston, I'll worry right next to you.",
+   "start_s": 190.458,
+   "end_s": 210.778,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "jack",
+   "text": "Fair. What I can't figure out is the minutes. Ja's one of the few guys who looked good, and he plays seventeen. Sidy plays twenty-four and doesn't make a shot. What did the staff see?",
+   "start_s": 210.821,
+   "end_s": 222.501,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "mikey",
+   "text": "Ja's dealing with a nose injury. He's listed day to day for Wednesday, so my guess is they were careful with him. But that's a guess. If it was a choice, I want the reason. Sidy, I get the idea, he's out there to guard people. You just can't play four on five on offense for twenty-four minutes on a night nothing's falling.",
+   "start_s": 222.501,
+   "end_s": 240.981,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "jack",
+   "text": "And then the kicker. Everybody figured Randle was the guy to stop. They stopped Randle. And Tyler Bilodeau, a kid who'd barely played, hits four threes.",
+   "start_s": 240.981,
+   "end_s": 251.061,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "mikey",
+   "text": "I had to look him up at the bar. Dale knew exactly who he was. Dale had a bet on his points.",
+   "start_s": 251.061,
+   "end_s": 257.221,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Can I say the thing about Scoot you're not going to like?",
+   "start_s": 257.984,
+   "end_s": 260.944,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "You're going to say it anyway.",
+   "start_s": 260.944,
+   "end_s": 262.464,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Thirty-two minutes. Zero assists. Never got to the line. Ja had five assists in about half the minutes. If Ja and Jrue are running the offense, what's Scoot for? The threes were fine. But a guard who doesn't pass and doesn't get fouled, waiting in the corner, that's a role player. And with the deadline coming, I think Portland's at least half looking at him as a trade chip.",
+   "start_s": 262.464,
+   "end_s": 284.464,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "One night, Jack. One night.",
+   "start_s": 284.464,
+   "end_s": 286.384,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "I know. I'm leaning on it too hard. And honestly, I get a little nervous saying it out loud.",
+   "start_s": 286.384,
+   "end_s": 292.704,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Nervous? You're never nervous.",
+   "start_s": 292.704,
+   "end_s": 294.864,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Long time ago. Conference room, sportswear client, big table, bad coffee. There's a young athlete everybody in the room wants to sign. I'm the one who says, 'He can't shoot, he turns it over, he's too raw. Come back in two years.' And the room listened to me. Another brand signed him that summer and built ten years of ads around his face. I walked past a billboard of him in an airport once and just stood there holding my bag.",
+   "start_s": 294.864,
+   "end_s": 319.584,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Who was it?",
+   "start_s": 319.584,
+   "end_s": 320.304,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Not telling you. Ever.",
+   "start_s": 320.304,
+   "end_s": 321.984,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Ha. Okay. But you see you just made my case, right? You were grading him on what he couldn't do yet. Zero assists is the last thing I'd look at with Scoot. He's next to Ja and Jrue, two guys who want the ball. Some nights your job is to swing it and get out of the way. Two turnovers in thirty-two minutes. That's a kid who isn't forcing anything, and I've waited a long time to say that about him.",
+   "start_s": 321.984,
+   "end_s": 345.024,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. Forget his reads. Think about whoever's on the other end of the phone. A team calling Portland this morning sees a guy who looks cheaper than he did yesterday. That's how a name ends up in deadline calls.",
+   "start_s": 345.024,
+   "end_s": 357.664,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Maybe. But thirty-two minutes in a blowout tells me the staff wants him out there. Teams shopping a guy hide him. They don't let him go four for fourteen in front of every front office in the league. Now, the part you've got right, and it stings. No free throws. A kid that fast should live at the line. That's what I need from him.",
+   "start_s": 357.627,
+   "end_s": 377.107,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Then that's my test too. If he's getting to the line regularly by the deadline, I take 'trade chip' back. On air.",
+   "start_s": 377.107,
+   "end_s": 384.347,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "Deal. And I'll be overrating him the whole way there. Hold it against me. Just don't walk past any billboards.",
+   "start_s": 384.347,
+   "end_s": 390.347,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "And from that, we fly to Boston. Ten straight wins, best record in the East. Great spot to go feel better about yourself.",
+   "start_s": 391.11,
+   "end_s": 397.99,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "And look at our injury list. No Dame, no Sharpe, no Krejci, Ja and Robert Williams day to day. So tell me how Portland wins this one, because I can't see it.",
+   "start_s": 397.99,
+   "end_s": 408.15,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "The glass. It's the one thing this team does that travels. Clingan on the boards doesn't need the threes to fall or Ja's nose to heal. Boston beats you by scoring and moving the ball. So every Boston miss ends in Clingan's hands, we steal some second shots, and suddenly a seven seed is making a good team uncomfortable.",
+   "start_s": 408.15,
+   "end_s": 426.39,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Okay, but here's my question. Extra possessions only matter if somebody scores on them. Last night they had extra possessions. Who finishes them Wednesday?",
+   "start_s": 426.39,
+   "end_s": 435.47,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Deni. Slump or no slump.",
+   "start_s": 435.47,
+   "end_s": 437.43,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "The guy who couldn't buy one last night.",
+   "start_s": 437.43,
+   "end_s": 439.75,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "The guy who's been a steady scorer all month. One bad week doesn't erase that. And he doesn't need the three to hurt Boston. He got downhill last night, he just missed at the line once he got there. Put him at the rim a dozen times, make the free throws, that's a different game. And Jrue had five steals in Brooklyn. He's exactly the guy who makes a hot team feel crowded.",
+   "start_s": 439.75,
+   "end_s": 459.55,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "So your whole plan is rebounds and free throws.",
+   "start_s": 459.55,
+   "end_s": 462.47,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Yes! That's what a plan looks like for a team missing its best scorer! You beat a ten-game streak by being annoying for the whole game. Make them work for every board, make them earn every shot.",
+   "start_s": 462.47,
+   "end_s": 473.51,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Ha. That's more fight than I expected this early. I'd still take Boston by double digits. What I want is one thing that looks planned. One fix on the three-point defense. One lineup that works.",
+   "start_s": 473.51,
+   "end_s": 485.99,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Watch one thing for me. At some point Wednesday we're down fifteen. Are they still crashing the glass at fifteen down? If they are, it's closer than you think, and I'll take a gritty loss over a limp one any day. I'm telling you.",
+   "start_s": 485.953,
+   "end_s": 499.073,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Noted. How are you holding up, by the way? Brooklyn, then Boston, back to back.",
+   "start_s": 499.073,
+   "end_s": 504.353,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Ask me Thursday morning. I'll be insufferable or very, very quiet.",
+   "start_s": 504.353,
+   "end_s": 509.153,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Quick lap. Denver trades for Rui Hachimura from the Clippers on Thursday. Monday he goes back to LA and drops twenty-three on his old team. Denver wins by thirty-eight.",
+   "start_s": 509.996,
+   "end_s": 520.636,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Brutal. And the Clippers got Aaron Gordon back in that deal. Who's that trade for?",
+   "start_s": 520.636,
+   "end_s": 525.756,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Right now? Nobody in that building. Then the Lakers. Luka scores thirty-nine, they edge Indiana by one, five in a row, and people are calling them contenders.",
+   "start_s": 525.756,
+   "end_s": 535.996,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Are they?",
+   "start_s": 535.996,
+   "end_s": 536.716,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Nobody made a field goal in the last two minutes, and Indiana didn't have Haliburton. They host Denver Wednesday. That's the real test.",
+   "start_s": 536.716,
+   "end_s": 544.156,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "jack",
+   "text": "And Milwaukee, after that league punishment, is basically looking at years of nothing.",
+   "start_s": 544.156,
+   "end_s": 549.516,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Rough. I'm saving what's left of my voice for Boston. Which leaves your team.",
+   "start_s": 549.516,
+   "end_s": 554.956,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Yeah. After losing in Cleveland, Josh Hart said, 'If you're not achieving, trades will be made.' Brunson sat out with a cortisone shot in his wrist. Eight losses in eleven. A year after a title.",
+   "start_s": 554.956,
+   "end_s": 567.756,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Was Hart talking about himself, though? He said he's the one not finishing at the rim.",
+   "start_s": 567.756,
+   "end_s": 572.236,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Both, I think. His extension talks stalled because the owner doesn't want to go over the top tax line, where the bill gets punishing. So it's a warning to the room and a reminder he'd like to get paid. But honestly? I found the Knicks in the cheap seats at the Garden, back when I needed one place where nobody asked how I was doing. Bad teams, every night. I thought the title meant I was done with those nights.",
+   "start_s": 572.236,
+   "end_s": 596.076,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "You're never done with those nights. That's the deal you sign.",
+   "start_s": 596.076,
+   "end_s": 599.116,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Apparently. Okay. Boston Wednesday. Get some sleep.",
+   "start_s": 599.116,
+   "end_s": 603.276,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "You too. Let Nora sleep. And I'll go tell Dale I'm sorry about the over. Later, Jack.",
+   "start_s": 603.276,
+   "end_s": 608.876,
+   "chapter": 4
+  }
+ ],
+ "cost": {
+  "real_usd": 0.7916,
+  "api_usd": 7.3667,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 76,
+    "input_tokens": 152,
+    "output_tokens": 85463,
+    "cache_write": 917927,
+    "api_usd": 4.5519,
+    "cache_read": 252524,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 51968,
+    "cache_write": 122084,
+    "api_usd": 2.0232,
+    "cache_read": 35429,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 8,
+    "chars": 9895,
+    "real_usd": 0.7916,
+    "api_usd": 0.7916
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-20T09:22:17Z",
+    "until": "2026-12-22T09:24:48Z"
+   }
+  ]
+ }
+}
