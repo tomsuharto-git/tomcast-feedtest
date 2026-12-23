@@ -853,5 +853,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261222.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261223",
+    "title": "Work: Wed Dec 23. Moon in ADWEEK, Polymarket's trust test, Strategists vs consumers",
+    "description": "Work (Bea and Jack): Moon in ADWEEK, Polymarket's trust test and Strategists vs consumers.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223.mp3",
+    "audio_bytes": 11168017,
+    "duration_s": 931,
+    "published_utc": "2026-12-23T09:35:37.839637Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223.episode.json"
   }
 ]

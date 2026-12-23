@@ -1,0 +1,704 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261223",
+ "show": "work",
+ "title": "ADWEEK names Today on the Moon 'Stagwell's latest AI-centric creative agency'",
+ "date": "2026-12-23",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223-art1.png",
+ "duration_s": 931,
+ "published_utc": "2026-12-23T09:35:37.839637Z",
+ "hosts": [
+  "bea",
+  "jack"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "industry-moon-adweek",
+   "tag": "Moon in ADWEEK",
+   "headline": "ADWEEK names Today on the Moon 'Stagwell's latest AI-centric creative agency'",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "clients-polymarket-integrity",
+   "tag": "Polymarket's trust test",
+   "headline": "Prediction markets' week: CFTC sues California over Kalshi, and Polymarket suspends a candidate who bet on his own race",
+   "start_s": 437.487
+  },
+  {
+   "n": 3,
+   "story_id": "lightning",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 700.256
+  },
+  {
+   "n": 4,
+   "story_id": "thinking-system1-gap",
+   "tag": "Strategists vs consumers",
+   "headline": "ON Strategy's holiday special: 225 strategists picked the best ads, then System1 had consumers rate them",
+   "start_s": 814.779
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Jack. Hold on. Is that a reindeer on your sweater?",
+   "start_s": 8.995,
+   "end_s": 13.035,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "It's a moose. Nora bought it at the airport as a joke. I've decided not to get the joke.",
+   "start_s": 13.035,
+   "end_s": 18.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Ha. That's very big of you.",
+   "start_s": 18.595,
+   "end_s": 21.555,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "It's warm. What's it like out there? Seventy-five and sad?",
+   "start_s": 21.555,
+   "end_s": 25.715,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Sixty-eight. I'm wearing a scarf indoors so I can feel something. How's it going with her home? Is the quiet apartment still quiet?",
+   "start_s": 25.715,
+   "end_s": 34.355,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Not very. Last night at dinner she asked what I actually do now. For when her friends ask. So I gave her the whole thing. Brands. Agencies. I've sat on both sides. I help people figure out what they're really trying to do. Four sentences, maybe five. She listened, very polite. Then she said, \"So, consultant.\" And went back to her phone.",
+   "start_s": 34.355,
+   "end_s": 56.915,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Oh no. Oh, Jack. How bad did that sting?",
+   "start_s": 56.915,
+   "end_s": 61.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Five sentences, and she got them down to the one word I'd never pick. So yes, I'm a little stung. I'm also a little impressed.",
+   "start_s": 61.475,
+   "end_s": 70.355,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "bea",
+   "text": "My mom's called my job \"the computer thing\" for about ten years. And honestly? It's held up better than anything I've come up with. Which is kind of your week, Tom. Somebody else wrote the one-word version of your agency.",
+   "start_s": 70.355,
+   "end_s": 84.115,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "The ADWEEK piece. I've seen the headline. Give me the whole thing. Okay. How much of that is a compliment, honestly? You read it as a maker. Does it help him?",
+   "start_s": 84.115,
+   "end_s": 94.275,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Mostly, I think? It's a cheap label, but it works. Everybody gets it in two seconds. And it stings for a specific reason. Tom's own narrative says AI is the nervous system and the agency makes culture. Nobody introduces a friend as \"centered on his nervous system.\" But the timing is kind of lucky. On January fifth he's got the discovery call with OpenAI about ChatGPT's marketing. A room of AI people who already read \"AI-centric\" on the way in? I wouldn't hate that start.",
+   "start_s": 94.275,
+   "end_s": 127.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Here's what jumps out at me. That headline has two labels in it. \"Offshoot\" describes Moon by its parent. \"AI-centric\" describes it by its tools. Neither one says what it makes or what it thinks. That's \"So, consultant.\" Accurate enough, and it fits a hundred other people. Every holding company has AI on the door this year. If the most public description of you fits six other shops, you've got a distinctiveness problem, and distinctiveness is most of the game.",
+   "start_s": 127.838,
+   "end_s": 157.198,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "bea",
+   "text": "Sure, but somebody had to write something. Look at what Moon has to fit in a headline. Polymarket going to number one in the App Store's finance category, Firefly, XRP and \"Crypto Responsibly,\" the 1969 moonshot behind the name, \"audacity in action,\" \"born modern.\" That's a lot of stuff.",
+   "start_s": 157.198,
+   "end_s": 179.318,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Right. And I think I know why the press reached for the easy word. Tom, you've got a document, the Agency Vision Framework. Your own blueprint. It puts belief first. Purpose, the agency's point of view, the enemy. Then the one-sentence pitch. All of those boxes are blank. The framework even says it: most agencies start with a logo and backfill the belief, and that's why they feel hollow. So there's a hole where the sentence goes. Reporters fill holes. That's the job.",
+   "start_s": 179.318,
+   "end_s": 210.798,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "bea",
+   "text": "And then there's the ChatGPT ad audit you just ran, Tom, which is almost funny. You put ChatGPT's ads up against the rivals. It came out strong on story-worthy and weak on well-branded. People remember the ad, and they can't tell you whose it was.",
+   "start_s": 210.798,
+   "end_s": 227.278,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "That's the one that got me. Lots of buzz, no name attached. That's exactly the risk for Moon with itself.",
+   "start_s": 227.278,
+   "end_s": 234.318,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "bea",
+   "text": "And okay, a small brag I've been sitting on. Back in November I bet that when your agency finally writes its sentence, it'll be about something it made. Look at the pile you gave the reporter. It's made things, plus one strong attitude. None of it is about AI.",
+   "start_s": 234.281,
+   "end_s": 252.961,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Let me play the other side for a second. Maybe he never writes the line. Polymarket at number one is real. It's public, people remember it. Results beat labels. Maybe the work carries the name and the headline fades. I don't buy it, though. Results belong to clients. The line belongs to Moon. So what's actually stopping him? He knows all this better than we do.",
+   "start_s": 252.961,
+   "end_s": 276.201,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. My guess? Same thing that stops me. The press piece is real. The line is hypothetical. And hypothetical loses every time. A document with empty boxes just sits there. \"Think harder about our belief\" is how January disappears. So make it real. There are already five candidate beliefs in your narrative. Pick one. Put it at the top of the new site and the OpenAI creds as a working headline, with the AI language underneath. Live with it for a week. One afternoon looking at a line on a real page teaches you more than a month of meetings about it.",
+   "start_s": 276.201,
+   "end_s": 316.761,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Okay. Which one would you put up?",
+   "start_s": 316.761,
+   "end_s": 318.881,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "bea",
+   "text": "\"Safe is the most expensive strategy.\" It's got teeth.",
+   "start_s": 318.881,
+   "end_s": 322.961,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "See, that's where I get nervous. Who wouldn't sign that? Every agency on earth thinks safe is expensive. It's the same problem as AI-centric in a nicer jacket. A generic belief won't fix a generic label. So here's my test. Could a client repeat it to their boss? And could a rival not say it with a straight face? If both are yes, you've got something.",
+   "start_s": 322.961,
+   "end_s": 346.361,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "bea",
+   "text": "Hm. Okay. That's a better test than mine. But let me push back a little. You said results belong to clients. Fine. But Polymarket at number one is work your team did, so the line can point at what the agency does to a brand, with the cases sitting underneath as proof. And it passes your rival test, because the rival doesn't have the cases.",
+   "start_s": 346.324,
+   "end_s": 368.804,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Okay. I'll take that. Line about the agency, proof from the work. I can live with that.",
+   "start_s": 368.804,
+   "end_s": 375.204,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "bea",
+   "text": "Write down the date.",
+   "start_s": 375.204,
+   "end_s": 376.244,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "Ha. One more gap, Tom, and it's the one I'd lose sleep over. In the interview, nobody owned the question of how Moon fits Stagwell's bigger goals. It just sat there. And that ADWEEK piece is now the only thing for the press section of the new site. The section's parked because there's one article. So to a stranger, that one article is the description of Moon. If you don't write the sentence for Stagwell, somebody at Stagwell will. And I'd bet a sweater they lift two words straight from that headline.",
+   "start_s": 376.244,
+   "end_s": 407.684,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "bea",
+   "text": "The moose sweater?",
+   "start_s": 407.684,
+   "end_s": 408.884,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "jack",
+   "text": "Not the moose. So, Tom. There's already time set aside the first week of January to talk about what a modern agency site looks like. I'd put the belief and the line at the top of that agenda. Before the site and the creds settle around AI-centric. A draft you could say on the OpenAI call without wincing.",
+   "start_s": 408.884,
+   "end_s": 428.324,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "bea",
+   "text": "And speaking of results that belong to clients. Polymarket's number one in the finance category is a good one to start with. Let's talk about it.",
+   "start_s": 428.324,
+   "end_s": 436.724,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "It did. There's a lot of lawyers in this one, so stop me.",
+   "start_s": 437.487,
+   "end_s": 441.167,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Oh, I will. Money and courts are your half. Go.",
+   "start_s": 441.167,
+   "end_s": 444.847,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Okay, quick setup. Prediction markets are apps where you buy a yes or a no on a real event. Will this team win. Will this candidate win. Polymarket's your client, Tom. Kalshi is its biggest rival. The CFTC is the federal regulator for futures trading. A lot of states say no, this is sports betting, and we license betting. This week the CFTC sued California to protect Kalshi's sports contracts.",
+   "start_s": 444.847,
+   "end_s": 471.407,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Wait. The federal government sued a state to protect one company?",
+   "start_s": 471.407,
+   "end_s": 475.727,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "To protect its own authority, mostly. Kalshi is just where the fight landed. California's attorney general sued Kalshi at the start of December. Kalshi moved it to federal court. Then the CFTC filed. It wants a ruling before a new CFTC rule takes effect on February eighth. And I genuinely don't know how this ends. Nobody does.",
+   "start_s": 475.727,
+   "end_s": 496.287,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "bea",
+   "text": "So the rules could move under a campaign while it's running?",
+   "start_s": 496.287,
+   "end_s": 499.407,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "They could. Then there's the Polymarket piece. A Republican nominee for a California House seat bet about three hundred and nine dollars on his own race. Polymarket fined him fourteen hundred twenty-seven dollars and suspended him for five years. And said no customer lost money.",
+   "start_s": 499.407,
+   "end_s": 516.207,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Five years, for a bet that small. I love that. That's a company policing its own house. You can't buy that with a launch film. Tom, I'd put the integrity story on slide one of anything you send. A coupon. For Christmas. That's so far from taste it's almost charming.",
+   "start_s": 516.207,
+   "end_s": 535.167,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Coupons get thought of, though. That's the annoying part.",
+   "start_s": 535.167,
+   "end_s": 538.207,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Sure. But Polymarket doesn't have to out-shout a coupon. It's already famous. The launch, \"Polymarket Headquarters,\" Peter Berg directing, LeBron in it, built real equity. The job is protecting that. And the ban's trickier than it looks. Polymarket did the same thing to an Arizona nominee earlier this month. Kalshi suspended three congressional candidates too. So the whole category's doing housekeeping. Brag about it in a big moment and it looks like a pat on the back for a rule everybody has.",
+   "start_s": 538.17,
+   "end_s": 570.25,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "So you'd keep it out of the creative. Good, because the thing I'm scared of is the losing number. Most people who bet on these apps lose money, I'd bet. Put a glamorous spot out there and that's the reply in the comments. It writes itself.",
+   "start_s": 570.25,
+   "end_s": 584.57,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Okay, picture this. The idea already on the table for the Super Bowl is real-time drops online, each quarter. Because the NFL put prediction markets on its banned-advertiser list for the broadcast. Right next to tobacco and firearms. Sportsbooks like FanDuel and DraftKings? Fine. So the idea lives in the feed. And what does this brand have that a sportsbook doesn't? A live number that moves. The crowd being wrong, in public, in real time. If the work is comfortable showing the market miss, nobody needs a disclaimer about seven in ten. Honest odds become the brief. The warning label just isn't needed.",
+   "start_s": 584.57,
+   "end_s": 624.89,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. I'd been treating the losing number as something to survive. You're saying the moving number is the distinctive asset. The thing only Polymarket looks like. And it happens to be honest.",
+   "start_s": 624.89,
+   "end_s": 638.97,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Yes! Thank you.",
+   "start_s": 638.97,
+   "end_s": 640.25,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "jack",
+   "text": "I mean it. That's a better answer than mine. It does the reach job and the trust job with one thing. But I'm keeping the other half. Tom, the disruptive treatment your team has? I like it. It could be great. But if the quarter drops look like a way around the NFL ban, that's the headline, a betting app sneaking past the Super Bowl ban. No idea survives that.",
+   "start_s": 640.213,
+   "end_s": 662.933,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Agreed. Disruptive works when the audience is in on it. When it looks like it's dodging the ref, it's dangerous.",
+   "start_s": 662.933,
+   "end_s": 670.413,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "jack",
+   "text": "So, Tom, before the proactive Super Bowl concept goes anywhere, I'd want two sentences in your pocket. One: what Polymarket thinks good regulation looks like. Two: why the way it treats its own rules proves it can be trusted while the law's still moving. And don't make either one depend on who wins in court.",
+   "start_s": 670.413,
+   "end_s": 689.013,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "bea",
+   "text": "And honestly, I'd ask your team. What do you think good regulation looks like? If you don't have an answer, the client will smell it in about four minutes.",
+   "start_s": 689.013,
+   "end_s": 698.053,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 18,
+   "speaker": "jack",
+   "text": "Okay. Quick ones?",
+   "start_s": 698.053,
+   "end_s": 699.493,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Quick ones. Fetch, the shopping rewards app, made a holiday microdrama. That's a tiny soap opera in short vertical episodes. And it beat the reach of its last Super Bowl campaign for a fraction of the cost.",
+   "start_s": 700.256,
+   "end_s": 713.456,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "A fraction of the cost. Tom, that goes in the folder for every client who thinks the Super Bowl is the only big stage.",
+   "start_s": 713.456,
+   "end_s": 720.976,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Ha. Next. Meta's AI assistant, Muse, is going to use what people say in their chats with it to shape the ads they see on Facebook and Instagram.",
+   "start_s": 720.976,
+   "end_s": 730.736,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Your conversations become targeting. That's a good question to bring to the OpenAI call on the fifth: what would ChatGPT do with the same idea, and would its users stand for it?",
+   "start_s": 730.736,
+   "end_s": 741.696,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Oof. I'd love to hear that answer. Next. Dentsu, the big Japanese holding company, cut more than two hundred jobs in the Americas.",
+   "start_s": 741.696,
+   "end_s": 751.696,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Two days before Christmas. I've always hated the timing on these. Those are people who did the work. And the email always calls it efficiency.",
+   "start_s": 751.696,
+   "end_s": 761.696,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Instagram and Canva, the easy design app, are fighting over where human design ends and AI begins. The labels depend on hidden data baked into the file.",
+   "start_s": 761.696,
+   "end_s": 772.256,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Which matters to anyone making stuff with Firefly. If you touch a piece of work with Firefly once, does it get stamped AI?",
+   "start_s": 772.256,
+   "end_s": 779.536,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "That's the fight. A designer who used it to fix a sky doesn't want the same tag as a fully generated image. Next. XRP is in the news again, and I'd love to know what Tom's team is hearing from that client.",
+   "start_s": 779.536,
+   "end_s": 792.496,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "If anyone's been floating a quantum-safe angle for XRP, the news just made it a conversation people are already having.",
+   "start_s": 792.496,
+   "end_s": 799.536,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "bea",
+   "text": "Last one. European governments are cutting back on foreign aid.",
+   "start_s": 799.536,
+   "end_s": 803.536,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "So European aid's shrinking. For the Gates work, whichever territory they land on, Fight for Five or Born and Raised, the case for why it matters just got easier to make.",
+   "start_s": 803.536,
+   "end_s": 814.016,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Okay, one I loved. It's all about who's judging. ON Strategy, a podcast for strategists, did a live holiday show at Leo Burnett in Chicago. A room full of strategists, holding paddles. They hold them up, like or don't like, on the best holiday ads. Then System1 shows how regular people scored the same ads.",
+   "start_s": 814.779,
+   "end_s": 836.699,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Wait. System1's the one with the stars? Fine. But my bet is the ads that win both rooms are the culturally hot ones. Indifference is the killer. An ad that leaves people cold is dead on arrival. Oh, and the top of the UK list? A tie. One of them was Coca-Cola's AI-made ad.",
+   "start_s": 836.699,
+   "end_s": 857.019,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Ha. Tom, there's your AI-centric headline again. Winning a Christmas chart. And decide what the read is for before you run it. A quick test can kill a weird idea, and your own beliefs are against approval-seeking, so be ready for that. If \"who made this\" comes back blank, fix that in the edit. Then when the strat-tools hub plugs into GWI, the audience research tool, make \"ask the audience\" the first thing the chat agent does. Prove it on one real question first.",
+   "start_s": 857.019,
+   "end_s": 888.139,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "So, for your week, Tom. Write Moon's line before somebody else's headline sets for good. Then run it past Jack's rule. A client could repeat it. A rival couldn't say it.",
+   "start_s": 888.139,
+   "end_s": 899.259,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "jack",
+   "text": "And on Polymarket, get your two sentences on regulation and trust ready before the Super Bowl idea leaves the building. The moving number might be the most honest thing that brand owns. That one's Bea's.",
+   "start_s": 899.259,
+   "end_s": 911.259,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "I'll take it. Merry Christmas, Tom. Jack, go let Nora call you a consultant one more time.",
+   "start_s": 911.259,
+   "end_s": 917.259,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "jack",
+   "text": "I'm getting it on a sweater. Happy holidays, Tom.",
+   "start_s": 917.259,
+   "end_s": 921.099,
+   "chapter": 4
+  }
+ ],
+ "cost": {
+  "real_usd": 1.1078,
+  "api_usd": 9.9011,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 82293,
+    "cache_write": 253262,
+    "api_usd": 3.6766,
+    "cache_read": 23062,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 93,
+    "input_tokens": 202,
+    "output_tokens": 121011,
+    "cache_read": 773168,
+    "cache_write": 844779,
+    "api_usd": 4.6669,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 174695,
+    "output_tokens": 12022,
+    "api_usd": 0.1335,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 9,
+    "chars": 13847,
+    "real_usd": 1.1078,
+    "api_usd": 1.1078
+   },
+   {
+    "kind": "background",
+    "calls": 5,
+    "real_usd": 0.0,
+    "api_usd": 0.3163,
+    "since": "2026-12-20T09:38:57Z",
+    "until": "2026-12-23T09:35:37Z"
+   }
+  ]
+ }
+}
