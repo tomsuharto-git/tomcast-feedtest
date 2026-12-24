@@ -865,5 +865,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261223.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261224",
+    "title": "Sports: Thu Dec 24. Blazers Blow It in Boston, Around the league lightning",
+    "description": "Sports (Mikey and Jack): Blazers Blow It in Boston and Around the league lightning.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224.mp3",
+    "audio_bytes": 7262502,
+    "duration_s": 605,
+    "published_utc": "2026-12-24T09:19:14.671025Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224.episode.json"
   }
 ]

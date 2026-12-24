@@ -1,0 +1,565 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261224",
+ "show": "sports",
+ "title": "Blazers blow a double-digit halftime lead and lose 107-104 in OT at Boston",
+ "date": "2026-12-24",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224-art1.png",
+ "duration_s": 605,
+ "published_utc": "2026-12-24T09:19:14.671025Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1",
+   "tag": "Blazers Blow It in Boston",
+   "headline": "Blazers blow a double-digit halftime lead and lose 107-104 in OT at Boston",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2",
+   "tag": "Around the league lightning",
+   "headline": "Around the league lightning round",
+   "start_s": 358.667
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. Merry Christmas Eve. Is Nora up yet?",
+   "start_s": 10.175,
+   "end_s": 13.375,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Mikey, it's six in the morning out there and nine here. Of course she's asleep. I'm two coffees in. I've walked past her door twice already, like a security guard.",
+   "start_s": 13.375,
+   "end_s": 22.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Ha. Did you make pancakes again?",
+   "start_s": 22.815,
+   "end_s": 25.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I did not. I learned. I bought a box of those little clementines and left them out in plain sight. Like I'm trapping a deer. What about you? What's your job tomorrow?",
+   "start_s": 25.615,
+   "end_s": 35.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "My mom assigned me rolls. Store-bought rolls. She doesn't trust me with anything that goes in an oven. And honestly, fair. The last time I baked something, I set off the smoke alarm in a Tokyo apartment the size of your closet.",
+   "start_s": 35.215,
+   "end_s": 47.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "So you're the rolls guy.",
+   "start_s": 47.855,
+   "end_s": 49.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "I'm the rolls guy. Forty-something years old, and I'm the rolls guy. Anyway. I barely slept. Because of last night.",
+   "start_s": 49.615,
+   "end_s": 57.935,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I figured. Before you get going, I owe you one thing. On Monday I said Boston would beat you by double digits. They won by three. In overtime. On the road. With your starting point guard out with a broken nose. I was wrong, and honestly, I'm glad I was.",
+   "start_s": 57.935,
+   "end_s": 75.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Thank you. I'll take it. No joy in it, but I'll take it. Okay, so here's where I am. We led by double digits at the half. And we lose. I keep going back and forth. Is that on the players, or on Nori, our coach? This morning my honest answer is mostly the players. We went sixteen for fifty-five from three. Scoot was two for twelve. No coach draws his way around that.",
+   "start_s": 75.215,
+   "end_s": 100.495,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "I came in thinking the same thing. Mostly the players missing shots. Then I looked at Boston's side of the box score, and that idea kind of fell apart on me. Boston shot thirteen for fifty from three. Worse than you. Portland shot forty percent overall. Boston shot thirty-five. Both teams were throwing bricks all night. So the bad shooting can't be what split them. Right?",
+   "start_s": 100.495,
+   "end_s": 123.455,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Huh. Okay, if it wasn't the shooting, what was it?",
+   "start_s": 123.418,
+   "end_s": 127.498,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Twenty-six offensive rebounds. Boston got twenty-six of their own misses back. Portland got seven. The boards went sixty-one to forty-five. Their center, Queta, the big Portuguese guy, had sixteen rebounds in twenty-seven minutes. When both teams miss everything, the team that gets the second try wins. Second-chance points were seventeen to six.",
+   "start_s": 127.498,
+   "end_s": 151.098,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Yeah, that's the part that makes me mad, because it's the part we control. Nobody's guaranteed a jumper. Everybody's allowed to put a body on somebody. And I'll tell you who else noticed. My dad sends one word after every loss. Last night, at eleven-something his time, which is way past his bedtime, I get a text. It says: Queta. Period.",
+   "start_s": 151.098,
+   "end_s": 171.818,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Just the name? Nothing else?",
+   "start_s": 171.818,
+   "end_s": 173.738,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Just the name. With a period! From him, that's a whole essay. That's, why is a Celtic standing under our basket all night and nobody's moving him. I'm going to ask him about it over the rolls.",
+   "start_s": 173.738,
+   "end_s": 184.458,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Your dad's doing film study by text message. Okay, but here's my question. If the rebounding decided it, is that on the coach or on the players? It can be both. Because who the coach puts on the floor matters a lot for rebounding.",
+   "start_s": 184.458,
+   "end_s": 199.178,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "And this is where it gets weird. Sidy Cissoko, the young wing off our bench, was minus thirty-three. That number is the score while he's on the floor. So in his twenty-seven minutes, Boston outscored us by thirty-three. Micah Potter, our backup big man, was plus twenty in fifteen minutes. And I'm not blaming Sidy. He hit three of five threes. He played with real energy. That minus thirty-three is about the four guys around him, and what that group couldn't do.",
+   "start_s": 199.178,
+   "end_s": 226.378,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Which was probably rebound. Cissoko's out there in a small lineup, Potter's sitting, so you've got fewer big bodies. And Queta's eating. That's what I'd ask Nori straight out. If Potter's minutes were going that well, why only fifteen of them?",
+   "start_s": 226.341,
+   "end_s": 240.821,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "And Jayson Kent, who's been starting, went zero for five in sixteen minutes. You could see it coming early. A few of those minutes I'd have handed to Potter. That one I'll put on Nori.",
+   "start_s": 240.821,
+   "end_s": 250.741,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "I'm with you on Kent. Now give me the last minute, play by play. I think that's where the coaching argument really lives.",
+   "start_s": 250.741,
+   "end_s": 257.061,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "mikey",
+   "text": "Ugh. Okay. We had a lead late and it just melted. Derrick White, maybe the most annoying defender in the league, in the best way, picks Deni's pocket. Then Tatum gets a layup. Then Paul George gets one. Nobody helps. And then Jrue, with us still ahead, throws up a long one with time left on the shot clock. It sails out of bounds.",
+   "start_s": 257.061,
+   "end_s": 277.621,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "That last one's the possession I'd want explained. A staff plans for that moment before it ever happens. You're protecting a lead late. You need a good shot, or you need to burn the clock. They got neither one.",
+   "start_s": 277.621,
+   "end_s": 289.701,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "mikey",
+   "text": "And here's the thing I didn't think about until about two in the morning. Deni played forty-four minutes. Camara played forty-one. Deni had a monster night, twenty-seven, twelve and nine, eight for eight at the line. Also six turnovers. By that pocket-pick he's been carrying the ball for almost the whole game. Those are tired arms. So when I say it's on Deni, part of it is on whoever never gave him a break.",
+   "start_s": 289.701,
+   "end_s": 313.301,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. So the forty-four minutes and that late turnover are the same story.",
+   "start_s": 313.301,
+   "end_s": 319.701,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "mikey",
+   "text": "I think so? Maybe. I'd give it, I don't know, fifty-fifty now. I walked in at sixty-forty players. Okay, that's the optimism talking, because I wanted to give Nori a pass and I'm not sure he's earned it.",
+   "start_s": 319.664,
+   "end_s": 333.584,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "I'll meet you about there. I still lean toward the players, because nobody drew up two for twelve. But the rebounding, the minutes and that last possession all have the coach's fingerprints on them. And for what it's worth, Camara hitting six of eleven threes on the road? That's what I'd still remember in a month.",
+   "start_s": 333.584,
+   "end_s": 351.704,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "mikey",
+   "text": "Thank you. Toumani's the one kid who got better last night. I'm holding onto that. That, and the rolls.",
+   "start_s": 351.704,
+   "end_s": 357.904,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Can we do the rest of the league quick? I need to get to the Knicks and get it over with.",
+   "start_s": 358.667,
+   "end_s": 362.827,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Oh, we're getting to the Knicks. We're going to take our time with the Knicks. But first, Luka. Doncic left with a right quad bruise. That's the front of the thigh. And the Lakers play the Sixers tomorrow, on Christmas. That was supposed to be one of the big games of the day.",
+   "start_s": 362.827,
+   "end_s": 377.467,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Bruise is one of those words that can mean anything. It's the word you use when you'd like people to stop asking. So the one thing I want to know is whether he plays Thursday. And I don't know.",
+   "start_s": 377.467,
+   "end_s": 389.147,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "Me neither. I'm not guessing on a thigh. I've been burned guessing on a thigh.",
+   "start_s": 389.147,
+   "end_s": 393.387,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "When were you ever burned on a thigh?",
+   "start_s": 393.387,
+   "end_s": 395.867,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "Every Blazers injury report for the last twenty years. Moving on before I get sad. Cooper Flagg, the Mavericks rookie. The thing I keep noticing is the passing.",
+   "start_s": 395.867,
+   "end_s": 405.227,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "The passing is the part I'd watch. I'll be honest, scoring is the first thing I look at, and it's usually the wrong thing. Lots of young guys can get hot once. A kid who makes the other four guys better, that tends to stick.",
+   "start_s": 405.227,
+   "end_s": 418.307,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Yes! Stay with me here. When I was writing about food in Tokyo, there was this little yakitori place, chicken skewers over charcoal, and the young guy on the grill spent his first year just fanning the coals for the old man. Never touched the chicken. And the day you knew he was going to be good was the day he started handing the old man the next skewer before he asked for it. He was reading the whole counter. That's the fifteen assists, the passes that set up a teammate's basket. He's reading the whole floor now, two steps ahead of the play.",
+   "start_s": 418.307,
+   "end_s": 446.68,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "So Flagg's handing over skewers.",
+   "start_s": 446.68,
+   "end_s": 449.387,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Flagg is handing over skewers. And yes, I know. I just did a nineteen-year-old in Dallas the way I do every Blazers kid.",
+   "start_s": 449.387,
+   "end_s": 456.507,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "You did. Difference is, this one's already there. You don't get to say two years away.",
+   "start_s": 456.47,
+   "end_s": 462.23,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Rude. Accurate, but rude. Okay. The Knicks.",
+   "start_s": 462.23,
+   "end_s": 467.35,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Here we go.",
+   "start_s": 467.35,
+   "end_s": 468.39,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "The Knicks are underachieving, twenty-nine games in. They host the Spurs on Christmas Day at the Garden, their home building. And Josh Hart, their do-everything guard, the guy who rebounds like a center, is out there saying the team needs to reflect.",
+   "start_s": 468.39,
+   "end_s": 481.91,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "jack",
+   "text": "And I can't just nod at that, because it's my team. Reflect on what? When a player says that out loud, he's usually pointing at one thing. Effort, rotations, who's getting the ball. I'd love to know which one he means. And saying it the day before Christmas, at home, against the Spurs, that's pressure on everybody. Himself included.",
+   "start_s": 481.91,
+   "end_s": 502.55,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "mikey",
+   "text": "I kind of like that he said it, though. What bugs me about a lot of teams is everybody says the right nothing. Hart's at least admitting something's wrong. That's the honest version.",
+   "start_s": 502.55,
+   "end_s": 511.59,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Sure. But a meeting won't fix it. A win will. If Christmas comes and goes and they lose to San Antonio, 'reflect' is going to look like a very long word.",
+   "start_s": 511.59,
+   "end_s": 521.67,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "mikey",
+   "text": "And it's the Spurs, Jack. The team that knocked us out of the playoffs last spring. I'm still mad about it, and I also think it was totally fair. They drafted kids and they waited. Patience. And now the patient team walks into the Garden on Christmas while the expensive one is busy reflecting.",
+   "start_s": 521.67,
+   "end_s": 538.47,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 18,
+   "speaker": "jack",
+   "text": "You're enjoying this way too much.",
+   "start_s": 538.47,
+   "end_s": 540.59,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 19,
+   "speaker": "mikey",
+   "text": "I'm enjoying this the exact right amount. I spent two years listening to your Knicks guys tell me I was naive about kids.",
+   "start_s": 540.59,
+   "end_s": 547.27,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 20,
+   "speaker": "jack",
+   "text": "Fair. Look, I'll admit something. Years ago I started going to that building, cheap seats, because it was the one place nobody asked how I was doing. So a bad Christmas there gets under my skin more than it should. I'll watch it with Nora. She'll root for San Antonio just to get at me.",
+   "start_s": 547.233,
+   "end_s": 564.433,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 21,
+   "speaker": "mikey",
+   "text": "Oh, she will. She's twenty-two hundred miles of revenge. Okay, here's what I want. You and Nora on your couch. Me and my dad in his living room, with the rolls. And after the game we text each other one word.",
+   "start_s": 564.433,
+   "end_s": 577.313,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 22,
+   "speaker": "jack",
+   "text": "One word? That's it?",
+   "start_s": 577.313,
+   "end_s": 578.913,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 23,
+   "speaker": "mikey",
+   "text": "One word. With a period. My dad's rules.",
+   "start_s": 578.913,
+   "end_s": 581.713,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 24,
+   "speaker": "jack",
+   "text": "Deal. I already know my word if they lose. I'm not saying it into a microphone on Christmas Eve.",
+   "start_s": 581.713,
+   "end_s": 587.153,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 25,
+   "speaker": "mikey",
+   "text": "Ha. Okay. Go guard your clementines. Merry Christmas, Jack.",
+   "start_s": 587.153,
+   "end_s": 591.713,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 26,
+   "speaker": "jack",
+   "text": "Merry Christmas, Mikey. Tell your dad Queta says hi. And get some sleep.",
+   "start_s": 591.713,
+   "end_s": 596.033,
+   "chapter": 2
+  }
+ ],
+ "cost": {
+  "real_usd": 0.7823,
+  "api_usd": 6.2839,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 56,
+    "input_tokens": 112,
+    "output_tokens": 70256,
+    "cache_write": 759598,
+    "api_usd": 3.7625,
+    "cache_read": 213508,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 39458,
+    "cache_write": 118137,
+    "api_usd": 1.7391,
+    "cache_read": 23854,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 7,
+    "chars": 9779,
+    "real_usd": 0.7823,
+    "api_usd": 0.7823
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-22T09:24:48Z",
+    "until": "2026-12-24T09:19:14Z"
+   }
+  ]
+ }
+}
