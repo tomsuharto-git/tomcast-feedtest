@@ -877,5 +877,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261224.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261224",
+    "title": "Builder: Thu Dec 24. Opus 5.6 + Agentcy, MCP skills + CC Teams, Datasette Edit + Cannes, #DeClaude backlash, GPT-Live-1.2, Agents off the leash, Dots + Muse Network",
+    "description": "Builder (Christina and Bea): Opus 5.6 + Agentcy, MCP skills + CC Teams, Datasette Edit + Cannes, #DeClaude backlash, GPT-Live-1.2, Agents off the leash and Dots + Muse Network.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261224.mp3",
+    "audio_bytes": 13059805,
+    "duration_s": 1088,
+    "published_utc": "2026-12-24T09:35:03.247428Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261224-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261224.episode.json"
   }
 ]
