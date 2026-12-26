@@ -1,0 +1,691 @@
+{
+ "schema": 1,
+ "guid": "tomcast-culture-20261226",
+ "show": "culture",
+ "title": "The tasteful default has lost its status",
+ "date": "2026-12-26",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261226.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261226-art1.png",
+ "duration_s": 1024,
+ "published_utc": "2026-12-26T09:31:05.469769Z",
+ "hosts": [
+  "christina",
+  "jack"
+ ],
+ "speech_start_s": 9.755,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "lead",
+   "tag": "The tasteful default has",
+   "headline": "The tasteful default has lost its status: from the AirSpace café to the white sneaker",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "closer",
+   "tag": "Christmas-week listen",
+   "headline": "Christmas-week listen: Tyler Cowen on how outsiders wrote the best Anglican church music",
+   "start_s": 717.016
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi Tom, it's Christina. It's the day after Christmas, and Jack Vernon is here. Which means somebody gets to explain to him what everyone under thirty got this year.",
+   "start_s": 9.755,
+   "end_s": 20.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Gift cards. I know that much. Hi. How was yours?",
+   "start_s": 20.475,
+   "end_s": 24.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "Good! Mostly good. I made a pavlova for a friend's dinner in Glen Ridge, which is the next town over, so a six-minute drive, and I carried it on my lap the whole way. Six minutes. It showed up as a meringue landslide. Cream on the box lid, a raspberry on my coat. Everybody ate it with spoons straight out of the box, standing around the counter. Best-tasting thing I made all year, and structurally the worst.",
+   "start_s": 24.155,
+   "end_s": 51.755,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "You call it a crumble. Walk in like you meant it. Nobody asks questions.",
+   "start_s": 51.755,
+   "end_s": 56.795,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "That's twenty years of brand meetings talking. \"It's rustic. We meant that.\" How's Nora? Is she still home?",
+   "start_s": 56.795,
+   "end_s": 64.555,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Till the fifth. First day back, she walks through my apartment, looks around, and says, \"Dad, it looks like a really nice hotel.\"",
+   "start_s": 64.555,
+   "end_s": 72.155,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "Oh no.",
+   "start_s": 72.155,
+   "end_s": 73.355,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "I took it as a compliment for about a day and a half. Then it hit me. She meant it the way you'd say it about a hotel. Very nice. Clean. Everything matches. Nobody lives there.",
+   "start_s": 73.355,
+   "end_s": 84.555,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "Jack, I say this with love, and please stay in your chair. Your apartment is today's topic.",
+   "start_s": 84.555,
+   "end_s": 90.795,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "My apartment? What did my apartment do? Coolnesswise.",
+   "start_s": 90.795,
+   "end_s": 95.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "One word. And the answer is careful, which I like. Jonah says they look fine. Tired, though. Unexciting. When he pictures some cool person getting dressed right now and tries to put white sneakers on them, a buzzer goes off in his head. He blames the mid-2010s. Everybody wore this very clean, very expensive white leather sneaker from a brand called Common Projects. Little gold numbers on the heel. It was so correct, and so many people bought it, that the whole category now carries, his phrase, a kind of nuclear half-life. And this used to be the shoe of Paul Newman on a boat in 1967, in beat-up white canvas. That photo is basically the definition of timeless.",
+   "start_s": 95.478,
+   "end_s": 143.078,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Okay, but a newsletter for people who think very hard about coats got bored with a shoe. Why is that a story and not a Tuesday?",
+   "start_s": 143.078,
+   "end_s": 151.638,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Because it happened the same week as two other things, and the three line up. First one. Kyle Chayka. He writes about culture and tech for the New Yorker. He wrote a book called Filterworld, about how the feeds that pick what you see next flatten everybody's taste into the same thing. His most famous essay is \"Welcome to AirSpace.\" He noticed that independent coffee shops in Kyoto, Berlin, Bali and Reykjavik all looked identical. Subway tile on the walls. A cortado with the little leaf drawn in the milk. Lo-fi beats playing. Avocado toast on the menu. Nobody coordinated it. There was no chain. They were all just looking at the same Instagram.",
+   "start_s": 151.638,
+   "end_s": 194.518,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "I've been in that café. In four cities. I thought it was the same guy.",
+   "start_s": 194.518,
+   "end_s": 199.158,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "Everyone has! He calls it his white whale. And his update is funny. The café look moved on. It's a wine bar now. Cardamom buns in the morning, tinned fish and natural wine at night, old samba records on nice speakers. And somehow the subway tile never left. The style changes. The sameness stays. And the new copying machine is the chatbot. Ask one to recommend a white T-shirt and it keeps saying Uniqlo. He calls AI \"a technology of averages.\" Ask it for something tasteful and it hands you the middle of everything.",
+   "start_s": 199.121,
+   "end_s": 234.241,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Huh. So the machine that's supposed to know me personally sends me to the same store as everybody else.",
+   "start_s": 234.241,
+   "end_s": 240.481,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "Same store, same novel, same shirt. Then the third thing. Dario Vitale is the new designer running Emporio Armani, Armani's younger, more casual line. He gets on stage at a fashion conference and says the quiet part. Every house basically sells \"a white shirt, a pair of jeans and a blue jumper.\" Jumper means sweater. So he's working on, quote, \"the energy behind the clothes rather than the clothes themselves.\"",
+   "start_s": 240.481,
+   "end_s": 267.721,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Wait, back up. Who is this guy? Why does he get the keys to Armani?",
+   "start_s": 267.721,
+   "end_s": 272.081,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "Good question, because he's had a strange career. He was the first designer from outside the Versace family to run Versace. Very loud, very colorful, people loved it. Then Versace got sold to Prada and he was out within months. Then they hand him Emporio. Two for two at being the stranger in the family house. And he's taking his time. First show isn't till next year. He says he wants to feel uncomfortable before he does anything.",
+   "start_s": 272.081,
+   "end_s": 299.721,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Okay. A shoe, a café and a sweater. Connect them for me.",
+   "start_s": 299.721,
+   "end_s": 304.001,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "These are the same story. When anybody can make the safe, tasteful choice for free, it stops proving you have taste. Ten years ago, knowing the subway-tile café, or the right white sneaker, meant you were paying attention. You'd done some work. Now the machine hands you the tasteful default the second you ask. So picking it says nothing about you. And that's old logic. The people at the top drop a style once it spreads down to everybody else. A style dies by becoming common. The twist now is what's spreading. Good taste itself. The whole idea of the correct choice got copied.",
+   "start_s": 303.964,
+   "end_s": 343.404,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "Okay. I buy the first half, honestly. I sat in a lot of rooms where the real question was \"why would anyone pick us over the other one that looks exactly the same?\" And the honest answer was nothing. Same bottle. Same shelf. Same price. Everybody in the room knew it. Nobody said it. So when a guy running a luxury house says out loud that the product doesn't set anybody apart anymore, I believe him. That's a real admission. Most people in his chair would never say it.",
+   "start_s": 343.404,
+   "end_s": 373.084,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "Thank you.",
+   "start_s": 373.084,
+   "end_s": 373.884,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Don't thank me yet. The second half. \"Energy.\" What does that actually mean? I'm a customer standing in the store holding a shirt. What do I do differently because of energy? Do I pay more? Do I come back? And here's the other thing. Every fashion house says energy. It's what you say when the job description is \"make people feel something.\" So of course the new guy says it. He's reading the job description back to them.",
+   "start_s": 373.884,
+   "end_s": 400.204,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "Ha. Okay, that's fair. He's partly saying the company line in a nicer accent.",
+   "start_s": 400.204,
+   "end_s": 405.884,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "And here's the one that fights you. The Row. The very quiet, very expensive label the Olsen twins started. They sell a plain white T-shirt with no logo, and people pay a luxury price for it. The most generic garment on earth, holding its status all on its own. So maybe the plain white thing kept its status. Maybe the cheap version lost it and the real one got more expensive. And you say the top drops what spreads. Fine. That doesn't mean they run toward energy. Maybe they run toward a better shirt that's harder to get. Sure, but that's scarcity. That's a velvet rope. Luxury's been selling that forever. Chanel does the smaller door and the bigger price. Hard times, and the answer is a more exclusive room. That's an old move. That's 1950.",
+   "start_s": 405.847,
+   "end_s": 452.967,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "Okay, but look at what Chanel sold there. A room. An invitation. Somebody who knows your name. They left the bag alone and made getting it feel like something. That's my point wearing your clothes.",
+   "start_s": 452.967,
+   "end_s": 465.767,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "jack",
+   "text": "Or it's my point. They raised the price on the same bag and put a nicer carpet down.",
+   "start_s": 465.767,
+   "end_s": 471.047,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "christina",
+   "text": "Ha. Okay. I think I overreached on \"energy\" anyway. Where I actually land: the premium is moving to things that are visibly someone's. A person. A point of view. A room you had to be in. I think status has moved from owning things to knowing things. Being early, having taste, having access. It's kind of my religion. The Row fits, sort of, because you have to know. The Uniqlo shirt doesn't, because a chatbot can know it for you.",
+   "start_s": 471.047,
+   "end_s": 500.847,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 29,
+   "speaker": "jack",
+   "text": "\"Visibly someone's.\" How is that different from energy? It sounds like the same word in a nicer coat.",
+   "start_s": 500.847,
+   "end_s": 506.887,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 30,
+   "speaker": "christina",
+   "text": "Ha! It might be. I don't know. Okay, here's my try. Energy is what the brand says about itself. You have to take their word for it. Visibly someone's is something you can check. Can you name the person behind it? Does it have an opinion a model would sand off? Take two cafés. One plays the samba playlist every wine bar on earth plays. In the other one, the owner plays her own weird records. Half of them you've never heard, and one is kind of bad. You remember the second one.",
+   "start_s": 506.85,
+   "end_s": 540.61,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 31,
+   "speaker": "jack",
+   "text": "Huh. Okay, \"can you name the person\" I can use. That's a real test. I could put that on a whiteboard. I still don't know that it changes what anybody buys at the mall.",
+   "start_s": 540.61,
+   "end_s": 550.85,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 32,
+   "speaker": "christina",
+   "text": "And that's my flaw, I know. Okay, I'm too online, but white sneakers look tired on every feed I check. My brother would wear them to a twelve-hour hospital shift and ask me what exactly the problem is.",
+   "start_s": 550.85,
+   "end_s": 565.53,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 33,
+   "speaker": "jack",
+   "text": "He'd be right. My hunch is those things are still one of the biggest businesses in shoes. I'd bet my house on it. Nobody at the outlet mall got the memo, and the outlet mall is most of America. A menswear newsletter getting bored is a mood. Before I call it a trend, I'd want to hear a shoe company say it on an earnings call.",
+   "start_s": 565.53,
+   "end_s": 584.77,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 34,
+   "speaker": "christina",
+   "text": "Maybe they never will. Maybe it stays a thing at the very top, and the rest of the country keeps buying white sneakers forever, happily. That's possible. But here's the part that's actually bugging me. My newsletter's been flat. You know this. You've teased me about it.",
+   "start_s": 584.77,
+   "end_s": 601.33,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 35,
+   "speaker": "jack",
+   "text": "Lovingly.",
+   "start_s": 601.33,
+   "end_s": 602.29,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 36,
+   "speaker": "christina",
+   "text": "Lovingly. And reading all this, I wondered if I've been writing the tasteful default. The safe, smart, correct take a feed rewards. Subway tile in paragraph form. Which would mean the fix is being more someone. That's scarier than it sounds. Anyway. How's the hotel?",
+   "start_s": 602.29,
+   "end_s": 623.09,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 37,
+   "speaker": "jack",
+   "text": "Ha. The hotel's fine. No, I'm not letting you off. Which of your pieces is the least average? The one you'd never write if you were watching the numbers.",
+   "start_s": 623.053,
+   "end_s": 632.733,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 38,
+   "speaker": "christina",
+   "text": "The one about the food court closing in the old mall off Route 3. How sad I was about a pretzel place. Nobody shared it. I still get emails about it. People telling me about their pretzel place.",
+   "start_s": 632.733,
+   "end_s": 645.053,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 39,
+   "speaker": "jack",
+   "text": "Then that's your answer. I'd bet it costs you some readers before it gets you any. But nobody else could've written that one.",
+   "start_s": 645.053,
+   "end_s": 651.613,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 40,
+   "speaker": "christina",
+   "text": "And Tom, that's the line for you, honestly. When a client asks for \"clean and modern,\" the neutral palette, the tidy sans-serif logo, they're asking for what any generator gives you by default. That used to be the safe choice. Now it's the invisible one. Ask whether the work could be the average of a thousand competitors' stuff. If it could, spend the money on the part nobody can average out. A voice, a person, a ritual that's yours.",
+   "start_s": 651.613,
+   "end_s": 681.893,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 41,
+   "speaker": "jack",
+   "text": "I'll sign that. Where I'm still off the boat is luxury. When a luxury house starts saying \"energy,\" I hear a company about to raise prices on a white shirt.",
+   "start_s": 681.893,
+   "end_s": 691.413,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 42,
+   "speaker": "christina",
+   "text": "And I hear a company admitting the white shirt can't carry the price by itself anymore. Same sentence. We're reading two different confessions.",
+   "start_s": 691.413,
+   "end_s": 699.613,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 43,
+   "speaker": "jack",
+   "text": "We are. And for the record, I'm keeping my bookshelves sorted by color.",
+   "start_s": 699.613,
+   "end_s": 704.133,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 44,
+   "speaker": "christina",
+   "text": "The shelves where you got up at midnight to move one teal book? Jack. Those are the subway tile of the living room.",
+   "start_s": 704.133,
+   "end_s": 712.293,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 45,
+   "speaker": "jack",
+   "text": "Nobody told me it was cooked. I'd like to keep it that way.",
+   "start_s": 712.293,
+   "end_s": 716.253,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Okay, I've got a Christmas one for you, and it's oddly the same question. Who gets to take over the family house? Rick Rubin, the record producer. Big white beard. Worked with everyone from the Beastie Boys to Johnny Cash. He has a podcast called Tetragrammaton. On Christmas Day he put out an episode with Tyler Cowen about Anglican church music.",
+   "start_s": 717.016,
+   "end_s": 737.576,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "christina",
+   "text": "I know Tyler Cowen as the economist with the blog. Why is he doing church music?",
+   "start_s": 737.576,
+   "end_s": 742.696,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "He's an economist at George Mason. Writes Marginal Revolution, a blog half the economists I know read every morning. And on the side he's a huge music guy. Rubin basically asked him to DJ the Church of England for a whole episode. Anglican just means the Church of England, the one Henry VIII split off from Rome. And Cowen's opening line is: \"One interesting thing about Anglican Church music is how much the best of it was not written by Anglicans at all.\"",
+   "start_s": 742.696,
+   "end_s": 769.896,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "christina",
+   "text": "Wait, really? Who wrote it, then?",
+   "start_s": 769.896,
+   "end_s": 772.296,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Start with Thomas Tallis, the big Tudor composer. He worked under Henry VIII, then his son Edward, then Mary, then Elizabeth. And the official religion flipped almost every time the crown changed hands. Catholic, Protestant, Catholic, Protestant. Cowen says that made him \"twice a Roman Catholic and twice an Anglican.\" Then his student, William Byrd, stayed openly Catholic in a Protestant country. Not a safe thing to be. And Handel, who wrote the Messiah, was a German Lutheran. To me Tallis reads as a pragmatist, true to his art. The music was the job. The flag over the door kept changing.",
+   "start_s": 772.296,
+   "end_s": 809.256,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "christina",
+   "text": "Okay, I love that, and I'm suspicious of how much I love it. Because it's Vitale again. The outsider handed the house. And \"outsiders see the building more clearly\" is such a flattering story for outsiders. Every new creative director in the world would like it to be true.",
+   "start_s": 809.256,
+   "end_s": 827.976,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "So you think it's too nice?",
+   "start_s": 828.179,
+   "end_s": 830.339,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "christina",
+   "text": "I think Tallis and Byrd were the paid staff, working for whoever held the keys that year. They weren't wandering in off the street. And plenty of outsiders inherit a house and just redecorate it badly. Maybe the real reason is boring. The church was where the steady work was, so whoever was good ended up in that room, whatever they believed at home.",
+   "start_s": 830.339,
+   "end_s": 851.379,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'd take the boring version too, actually. Most great stuff comes out of somebody's day job. But here's what I keep chewing on. \"Pragmatist\" can mean a guy who kept his head down and kept his job. Lots of people survive four bosses with nothing to show for it but a pension. Tallis survived them and we still have the music. Survival and craft can live in the same guy. You don't have to pick one.",
+   "start_s": 851.379,
+   "end_s": 875.459,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "christina",
+   "text": "That's better than mine, honestly. The keep-your-head-down guy and the genius are the same person, just on different days. Okay. What else is in there?",
+   "start_s": 875.459,
+   "end_s": 884.339,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Handel's Zadok the Priest. A coronation piece from 1727, written for a king being crowned. It's been played at British coronations ever since. It's grand, it's loud, it's a bit much. And I'm sitting there going, is that a flaw? Or is the piece just doing its job? It was built for one room and one day.",
+   "start_s": 884.339,
+   "end_s": 905.019,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "christina",
+   "text": "Doing its job. A coronation piece is supposed to make you feel small. That's the assignment. \"Too much\" is a verdict on the room you're hearing it in. Which is probably a kitchen, with headphones on. Hear it once where it belongs, or at least picture the room. Then leave it alone.",
+   "start_s": 905.019,
+   "end_s": 922.659,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "And then there's the tune story, which is the part I'm a sucker for. There's an old Scottish Gaelic melody, printed in a collection back in 1888. It wanders through hymn books for decades. In 1931 a writer named Eleanor Farjeon puts new words to it. And in 1971 it ends up as Cat Stevens's \"Morning Has Broken.\"",
+   "start_s": 922.622,
+   "end_s": 943.582,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "christina",
+   "text": "Stop. That's the best part. A tune goes from a Highland hymn to a seventies folk-pop single to somebody's kitchen radio, and nobody checks its papers on the way. And that's the opposite of the AirSpace cafés, by the way. Everybody copied it, and it got more particular, more someone's, every time.",
+   "start_s": 943.582,
+   "end_s": 963.502,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "jack",
+   "text": "Nobody checks its papers. I like that. The one thing I'd push on is the idea that the tradition went quiet for a long stretch after Handel. If the answer is that empire, wars and money kept everybody busy, I'm not convinced. Prosperity killing hymns doesn't sound right to me. Rich, busy people commission a lot of music.",
+   "start_s": 963.502,
+   "end_s": 984.302,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "christina",
+   "text": "Same. Busy and rich is a weak explanation for anything. If I wrote that in my newsletter, you'd be in the group chat within the hour.",
+   "start_s": 984.302,
+   "end_s": 992.089,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Within the minute. So that's the pick. Tyler Cowen with Rick Rubin on Anglican church music, out Christmas Day, on any podcast app. Put Zadok on after, loud, and put it on this weekend while the leftovers run out.",
+   "start_s": 992.089,
+   "end_s": 1006.062,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "christina",
+   "text": "And bring the pavlova spoons. Thanks, Jack. Tell Nora the hotel's lovely.",
+   "start_s": 1006.062,
+   "end_s": 1010.822,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 18,
+   "speaker": "jack",
+   "text": "She'll ask for the bill. Bye, Tom. Happy holidays.",
+   "start_s": 1010.822,
+   "end_s": 1013.982,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 19,
+   "speaker": "christina",
+   "text": "Bye, Tom. See you next week.",
+   "start_s": 1013.982,
+   "end_s": 1015.822,
+   "chapter": 2
+  }
+ ],
+ "cost": {
+  "real_usd": 1.2386,
+  "api_usd": 9.2577,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 11,
+    "input_tokens": 22,
+    "output_tokens": 91816,
+    "cache_write": 273473,
+    "api_usd": 4.0298,
+    "cache_read": 27889,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 62,
+    "input_tokens": 146,
+    "output_tokens": 92779,
+    "cache_read": 493251,
+    "cache_write": 637446,
+    "api_usd": 3.5272,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 446927,
+    "output_tokens": 35872,
+    "api_usd": 0.3038,
+    "calls": 1,
+    "cache_write": 6067,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "openai",
+    "model": "text-embedding-3-small",
+    "calls": 3,
+    "input_tokens": 56,
+    "real_usd": 0.0,
+    "api_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 10,
+    "chars": 15483,
+    "real_usd": 1.2386,
+    "api_usd": 1.2386
+   },
+   {
+    "kind": "background",
+    "calls": 18,
+    "real_usd": 0.0,
+    "api_usd": 0.1583,
+    "since": "2026-12-12T09:29:58Z",
+    "until": "2026-12-26T09:31:05Z"
+   }
+  ]
+ }
+}
