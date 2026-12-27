@@ -901,5 +901,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261226-art1.png",
     "show": "culture",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20261226.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261227",
+    "title": "Sports: Sun Dec 27. Ja's 35 not enough, Deni returns to D.C., Streak at Detroit, League lightning",
+    "description": "Sports (Mikey and Jack): Ja's 35 not enough, Deni returns to D.C., Streak at Detroit and League lightning.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261227.mp3",
+    "audio_bytes": 7500426,
+    "duration_s": 625,
+    "published_utc": "2026-12-27T09:24:35.461522Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261227-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261227.episode.json"
   }
 ]
