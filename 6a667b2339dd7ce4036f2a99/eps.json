@@ -913,5 +913,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261227-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261227.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261227",
+    "title": "Work: Sun Dec 27. Ads Inside the Chat, 74% Tune Out AI-Made, LeBron + Bronny, Coinbase Christmas Hack, CMO Lessons for 2027",
+    "description": "Work (Bea and Jack): Ads Inside the Chat, 74% Tune Out AI-Made, LeBron + Bronny, Coinbase Christmas Hack and CMO Lessons for 2027.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261227.mp3",
+    "audio_bytes": 11967364,
+    "duration_s": 997,
+    "published_utc": "2026-12-27T09:41:28.531293Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261227-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261227.episode.json"
   }
 ]
