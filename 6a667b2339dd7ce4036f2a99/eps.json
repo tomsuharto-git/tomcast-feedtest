@@ -937,5 +937,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261228",
+    "title": "Builder: Mon Dec 28. Opus 5.6 + Agentcy, OpenAI dots, Skills catalog + CC Teams, OpenAI agents' wedding, METR inside Anthropic, #DeClaude backlash",
+    "description": "Builder (Christina and Bea): Opus 5.6 + Agentcy, OpenAI dots, Skills catalog + CC Teams, OpenAI agents' wedding, METR inside Anthropic and #DeClaude backlash.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261228.mp3",
+    "audio_bytes": 13114976,
+    "duration_s": 1093,
+    "published_utc": "2026-12-28T09:32:00.514728Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261228-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261228.episode.json"
   }
 ]
