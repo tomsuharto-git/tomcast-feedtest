@@ -1,0 +1,572 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261228",
+ "show": "sports",
+ "title": "Blazers lose 104-97 in Detroit, the 4th straight, to end a 2-4 road trip",
+ "date": "2026-12-28",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228-art1.png",
+ "duration_s": 516,
+ "published_utc": "2026-12-28T09:17:31.059073Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1",
+   "tag": "Blazers fall in Detroit",
+   "headline": "Blazers lose 104-97 in Detroit, the 4th straight, to end a 2-4 road trip",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2",
+   "tag": "Deni's struggles",
+   "headline": "Deni Avdija's slump: 7 turnovers and 0-4 from three",
+   "start_s": 234.384
+  },
+  {
+   "n": 3,
+   "story_id": "s3",
+   "tag": "Trent Jr. returns",
+   "headline": "Gary Trent Jr. is back in Portland, and Brooklyn is next",
+   "start_s": 379.51
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. Morning. Did you sleep at all?",
+   "start_s": 10.175,
+   "end_s": 12.735,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Some. Second coffee. The place downstairs charges seven dollars for it, and they wrote my name on the cup as \"Jock.\"",
+   "start_s": 12.735,
+   "end_s": 20.095,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Jock! That's the most athletic anyone's called you in twenty years.",
+   "start_s": 20.095,
+   "end_s": 24.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I'm keeping the cup. Might frame it. You sound like you've been up a while.",
+   "start_s": 24.175,
+   "end_s": 28.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "Cold rice over the sink at six. Very glamorous. I watched at my folks' place last night, drove home, stared at the ceiling.",
+   "start_s": 28.175,
+   "end_s": 35.695,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "So you were sitting right next to your dad for that one. How'd he take it?",
+   "start_s": 35.695,
+   "end_s": 39.695,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "So normally he texts me one word after a loss. Last night there's no text, because I'm right there on the couch. First quarter, we're down twenty. My mom asks the score for the third time. He doesn't answer her. He doesn't even mutter at the refs, and that's his whole thing. He just holds both hands up at the TV, palms open, and says \"Hands.\" Then he goes to bed at halftime.",
+   "start_s": 39.695,
+   "end_s": 61.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Ha! At halftime. He didn't even stick around for the comeback.",
+   "start_s": 61.855,
+   "end_s": 65.775,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "He didn't trust it, and he was right. My mom says \"Hands\" means he's worried. I think it means catch the ball. Probably both.",
+   "start_s": 65.775,
+   "end_s": 73.535,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "So he missed the whole fourth quarter?",
+   "start_s": 73.535,
+   "end_s": 75.535,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "All of it. Which honestly did him a favor, because I'll call it what it was. We were down thirty-plus before halftime, to a Detroit team playing without Cade Cunningham, their best player. Fifteen turnovers in the first half. A seven-point final makes it look close. For three quarters we got pushed around.",
+   "start_s": 75.535,
+   "end_s": 93.135,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "I keep flipping on that, though. Detroit shot forty percent. That's a bad night for anybody, and they still won. So in the second half, when our shots finally started falling, did we play well enough to win? Knock down a few more free throws and maybe it's a different morning?",
+   "start_s": 93.135,
+   "end_s": 108.575,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Ehh. Maybe? Some of that's Detroit up twenty-something and coasting, though. Every team does that with a big lead. They stop running stuff and just eat clock.",
+   "start_s": 108.538,
+   "end_s": 118.218,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Yeah, probably. I can't prove it either way. Wait, the thing I actually wanted to ask you. Clingan. Our young center. Ten points, ten rebounds, three blocks in eighteen minutes. And he's minus sixteen, so we got outscored by sixteen while he was out there, in a game we lost by seven? Did the coaches see something in the smaller lineup?",
+   "start_s": 118.218,
+   "end_s": 139.338,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Oh, you missed it. Middle of the third, Paul Reed, one of Detroit's big men, throws up a floater, that soft one-handed shot from just outside the rim. Clingan goes up to block it, lands wrong, twists his right ankle. He leaves, comes back for about a minute, leaves again, and they rule him out. And in the first half he'd already been in foul trouble, picking up fouls so fast the coach had to sit him before he fouled out. He got hurt. That's the whole story of the lineup. And honestly, the ankle scares me more than the score does.",
+   "start_s": 139.338,
+   "end_s": 168.138,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. So the comeback was a small lineup that nobody planned, getting hot.",
+   "start_s": 168.138,
+   "end_s": 174.218,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "Mostly one guy getting hot. Toumani Camara, our forward, the guy we've always talked about as a defender first. Twenty-four points, six threes. Down twenty-something and he just kept letting it fly, like nobody told him the game was over. I love that so much. Okay, that's the optimism talking. He was still minus eight and we lost. But on a night like this, he's the one I'm looking for.",
+   "start_s": 174.218,
+   "end_s": 196.858,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Fair. And we owe something. Yesterday we said if the shooting was still cold by the end of this road trip, we'd stop calling it a slump and call it the real problem. Trip's over. Thirty percent from three, two wins and four losses, four losses in a row. It's cold.",
+   "start_s": 196.858,
+   "end_s": 213.578,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "It's cold. Fine, it's a problem. But Jock, look at the other number. Twenty-two turnovers. Thirty Detroit points off them. That's the game.",
+   "start_s": 213.541,
+   "end_s": 223.141,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "Yeah, I'm coming over to your side on that. You miss a shot, at least you jog back and get set. A turnover is a dunk the other way.",
+   "start_s": 223.141,
+   "end_s": 231.061,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "mikey",
+   "text": "Write that on your seven-dollar cup.",
+   "start_s": 231.061,
+   "end_s": 233.621,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "And seven of those turnovers were Deni's. Deni Avdija, our best forward. Oh for four from three, I don't care. It's four shots. The seven turnovers I can't stop thinking about.",
+   "start_s": 234.384,
+   "end_s": 246.224,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Why those more than the misses? Isn't this just a slump? Jumper goes cold, everything else stays.",
+   "start_s": 246.224,
+   "end_s": 251.984,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Because look at what he's doing. Thirty-five minutes. He's rebounding, he's passing, and he's starting a lot of our plays himself, off the dribble, from nothing. That's three jobs. When one guy does three jobs, his decisions slip first. My hunch is that's wear from the load. Change who has the ball and it might ease up.",
+   "start_s": 251.984,
+   "end_s": 271.504,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "Okay. And he's said there's some personal stuff weighing on him right now. I won't guess at what. That one belongs to him.",
+   "start_s": 271.504,
+   "end_s": 277.744,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Me neither. I'll just say I know what that does to the easy parts of a job. After my last job ended, the first thing to go was email. The hard stuff I still did. Write the big memo, show up to the meeting. But a two-line reply would sit there for a week.",
+   "start_s": 277.744,
+   "end_s": 292.864,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "A week? How long did that go on?",
+   "start_s": 292.864,
+   "end_s": 295.104,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "A while. Longer than I'd like. We're talking about Deni.",
+   "start_s": 295.104,
+   "end_s": 299.264,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "Ha. Fine. For now. So who takes the ball off him? Ja Morant, our point guard, played thirty-nine minutes, and that was the second night of a back-to-back, Washington Saturday, Detroit Sunday. Clean game, only two turnovers. But once we were down big he never tried to grab the thing and take it over. He kind of let it happen around him. I'd have Ja bring it up and hunt his own shot, and let Deni catch it when the defense is already moving.",
+   "start_s": 299.264,
+   "end_s": 324.224,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Maybe. Except one thing broke my whole theory this morning. With Deni on the floor we outscored them by three. With Ja on, we lost by six. We were better with the guy who kept turning it over.",
+   "start_s": 324.224,
+   "end_s": 336.624,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Wait, really? Plus three on a seven-turnover night?",
+   "start_s": 336.624,
+   "end_s": 339.984,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Plus three. So maybe we need the ball in his hands more than we want to admit, and the problem is the four guys standing around him. Honestly, his free throws bug me more than any of it. Five for eleven. Threes go in and out. A free throw is the same shot every single time, and nobody's guarding you. That's rhythm.",
+   "start_s": 339.947,
+   "end_s": 359.867,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Yeah. Six misses with nobody near you. That's the one that tells me his head's somewhere else. And I'd leave that part alone. You don't fix that from a podcast.",
+   "start_s": 359.867,
+   "end_s": 368.267,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Agreed. So if Deni keeps the ball, do you trust the guys around him to make the shots he sets up?",
+   "start_s": 368.267,
+   "end_s": 374.107,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "Camara, yes. After that I'm squinting. Which, funny you ask...",
+   "start_s": 374.107,
+   "end_s": 378.747,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Gary Trent Jr. Why do I know that name?",
+   "start_s": 379.51,
+   "end_s": 382.87,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Because he played here years ago. He's back in his old number two. He's a shooter, the kind who'll take any three at any time and makes enough of them that nobody stops him. He signed for one year. Two games so far, and he's made one shot. Total.",
+   "start_s": 382.87,
+   "end_s": 397.11,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Oof. And he was supposed to be the cheap fix for the shooting.",
+   "start_s": 397.11,
+   "end_s": 400.79,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "He was. But I'm not going to pile on a guy who's been here a day and a half. He got off a plane, he's learning the plays, and both games were that back-to-back. Shooters miss a bunch and then it starts going in. Give him five games.",
+   "start_s": 400.79,
+   "end_s": 413.19,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Five's generous. What's he doing for sixteen minutes when nothing goes in? Two turnovers. A shooter only makes room for Deni if the defense is scared of him, and nobody's scared yet. Plus a one-year minimum deal is cheap to sign and just as cheap to walk away from.",
+   "start_s": 413.19,
+   "end_s": 429.59,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "That's cold, Jock.",
+   "start_s": 429.59,
+   "end_s": 430.87,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Ha. I like the bet! I just don't think it saves this week.",
+   "start_s": 430.87,
+   "end_s": 434.47,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "No. And this week starts with Brooklyn at home Tuesday. That's what you'd call a get-right night, the bad team you play to get your confidence back. Except we've lost four straight on this road trip, so I don't trust it.",
+   "start_s": 434.47,
+   "end_s": 446.31,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "jack",
+   "text": "So is this a blip or a trend? Honestly asking.",
+   "start_s": 446.31,
+   "end_s": 449.99,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "A trend. I won't spin it. What I'm really watching is Clingan's ankle. They're listing him day to day, which means they'll decide the morning of each game. He's our best guy at grabbing our own misses and the steadiest player we've got, and Damian Lillard, our star, is still out with his calf. If Clingan plays and we keep it under fifteen turnovers, we win. I'm telling you. If he sits, I'm nervous.",
+   "start_s": 449.99,
+   "end_s": 472.15,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "jack",
+   "text": "You said it with total confidence. Now I'm nervous.",
+   "start_s": 472.15,
+   "end_s": 475.75,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "mikey",
+   "text": "Ha! I'd rather be loyal and wrong.",
+   "start_s": 475.75,
+   "end_s": 478.39,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "jack",
+   "text": "You're usually both. I do hope you're right, though. I like getting to be happy for you when this team wins. Hasn't been much of that lately.",
+   "start_s": 478.353,
+   "end_s": 486.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 13,
+   "speaker": "mikey",
+   "text": "Appreciate it. Hey, Jock. The email thing. Is that still going on?",
+   "start_s": 486.273,
+   "end_s": 490.593,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 14,
+   "speaker": "jack",
+   "text": "Some weeks. This is one of them.",
+   "start_s": 490.593,
+   "end_s": 492.513,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 15,
+   "speaker": "mikey",
+   "text": "Answer one today. One two-liner. That's all I'm asking.",
+   "start_s": 492.513,
+   "end_s": 495.873,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Yeah. Okay. One.",
+   "start_s": 495.873,
+   "end_s": 497.873,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 17,
+   "speaker": "mikey",
+   "text": "And I'm telling my dad Tuesday's a win, just to see what word I get back. If it's \"Hands\" again, I'm hiding in the kitchen. That's the show.",
+   "start_s": 497.873,
+   "end_s": 505.313,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 18,
+   "speaker": "jack",
+   "text": "Talk Tuesday.",
+   "start_s": 505.313,
+   "end_s": 506.513,
+   "chapter": 3
+  }
+ ],
+ "cost": {
+  "real_usd": 0.6663,
+  "api_usd": 6.2331,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 52,
+    "input_tokens": 104,
+    "output_tokens": 64990,
+    "cache_write": 759577,
+    "api_usd": 3.7079,
+    "cache_read": 194385,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 7,
+    "input_tokens": 14,
+    "output_tokens": 39473,
+    "cache_write": 133134,
+    "api_usd": 1.8589,
+    "cache_read": 21559,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 7,
+    "chars": 8329,
+    "real_usd": 0.6663,
+    "api_usd": 0.6663
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-27T09:24:35Z",
+    "until": "2026-12-28T09:17:31Z"
+   }
+  ]
+ }
+}

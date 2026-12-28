@@ -925,5 +925,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261227-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261227.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261228",
+    "title": "Sports: Mon Dec 28. Blazers fall in Detroit, Deni's struggles, Trent Jr. returns",
+    "description": "Sports (Mikey and Jack): Blazers fall in Detroit, Deni's struggles and Trent Jr. returns.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228.mp3",
+    "audio_bytes": 6188243,
+    "duration_s": 516,
+    "published_utc": "2026-12-28T09:17:31.059073Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261228.episode.json"
   }
 ]
