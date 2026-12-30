@@ -949,5 +949,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261228-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261228.episode.json"
+  },
+  {
+    "guid": "tomcast-sports-20261230",
+    "title": "Sports: Wed Dec 30. Dill is back, Paint over threes, Lightning round",
+    "description": "Sports (Mikey and Jack): Dill is back, Paint over threes and Lightning round.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230.mp3",
+    "audio_bytes": 7419550,
+    "duration_s": 618,
+    "published_utc": "2026-12-30T09:18:17.287222Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230-art1.png",
+    "show": "sports",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230.episode.json"
   }
 ]

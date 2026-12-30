@@ -1,0 +1,536 @@
+{
+ "schema": 1,
+ "guid": "tomcast-sports-20261230",
+ "show": "sports",
+ "title": "Lillard is back and Portland snaps a four-game skid, 132-118 over Brooklyn",
+ "date": "2026-12-30",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230-art1.png",
+ "duration_s": 618,
+ "published_utc": "2026-12-30T09:18:17.287222Z",
+ "hosts": [
+  "mikey",
+  "jack"
+ ],
+ "speech_start_s": 10.175,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "s1",
+   "tag": "Dill is back",
+   "headline": "Lillard is back and Portland snaps a four-game skid, 132-118 over Brooklyn",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "s2",
+   "tag": "Paint over threes",
+   "headline": "Nets shot 54% from three and still lost by 14: the paint and the pace decided it",
+   "start_s": 308.907
+  },
+  {
+   "n": 3,
+   "story_id": "s3",
+   "tag": "Lightning round",
+   "headline": "Lightning round: around the league",
+   "start_s": 486.673
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Jack. Jack. We won a basketball game.",
+   "start_s": 10.175,
+   "end_s": 13.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "jack",
+   "text": "I saw. I'm told it counts the same as the other ones. How'd you sleep?",
+   "start_s": 13.055,
+   "end_s": 17.535,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "Four hours. Six this morning I'm standing at the counter eating cold rice. I was too happy to make eggs.",
+   "start_s": 17.535,
+   "end_s": 23.615,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "jack",
+   "text": "That's the saddest celebration breakfast I've ever heard.",
+   "start_s": 23.615,
+   "end_s": 27.135,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "It was festive rice. You wouldn't understand. Hey, Monday you swore on this show you'd answer one email. One. Two lines. Did you?",
+   "start_s": 27.135,
+   "end_s": 36.175,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I did. Two lines. Then I reread it eleven times before I hit send. Which I think defeats the whole point of a two-liner.",
+   "start_s": 36.175,
+   "end_s": 44.495,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "Eleven! What were you checking, the commas?",
+   "start_s": 44.495,
+   "end_s": 47.215,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "jack",
+   "text": "There was one comma. It earned its place. Did your dad say anything?",
+   "start_s": 47.215,
+   "end_s": 51.695,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Okay. I watched at my place last night. Eleven-forty, my phone buzzes. One word from my dad. 'Again.' With a period. Thirty seconds later, my mom texts. My mom, who has never once texted me about basketball. 'Dad is standing up.' That's the whole message. I don't know if he stood up to go to bed or stood up for Dame. I've decided it's Dame.",
+   "start_s": 51.695,
+   "end_s": 73.855,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "jack",
+   "text": "Wait. 'Again.' Like, do it again? Or he's back again?",
+   "start_s": 73.855,
+   "end_s": 78.255,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "Both! One word, two meanings, no follow-up questions allowed. I'll ask Sunday and he'll just point at the TV.",
+   "start_s": 78.255,
+   "end_s": 85.055,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Ha. He'd have been dangerous writing headlines. Okay, Dame. I lost the thread of this whole month somewhere around the word 'panel.' What actually happened to him?",
+   "start_s": 85.055,
+   "end_s": 94.815,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "Late November, he feels tightness in his right calf. And that calf has a history. In 2025, in Milwaukee, he had blood clots in that same calf, then tore his Achilles in the playoffs and missed all of last season. So this time the first scan looks like maybe a clot. Everybody panics. Within a few days the scans are clear. But the league has a rule. Anything that could actually kill you, and a clot can, needs three doctors to sign off before you play. That's the panel. And the panel spent three more weeks running tests.",
+   "start_s": 94.858,
+   "end_s": 126.138,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "jack",
+   "text": "Three weeks? After the scans were already clean?",
+   "start_s": 126.138,
+   "end_s": 129.578,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "mikey",
+   "text": "Three weeks. They wanted to know what showed up on that first picture, and why. Meanwhile Dame's going out of his mind, telling everybody he's done the blood tests, the ultrasounds, the CT scans, he doesn't have a clot. Fourteen games he sat. We went five and nine. And remember, this is the guy who spent his first eleven years here, went to Milwaukee, and when Milwaukee paid him to leave, he came home. So last night, first shot of the game, he pulls up from way behind the line. Bang. I made a noise my neighbors definitely heard.",
+   "start_s": 129.578,
+   "end_s": 160.458,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "jack",
+   "text": "I get his frustration, though. A room full of smart people with clipboards telling you that you can't do the thing you know you can do? I've sat in that room. On the wrong side of the table, too.",
+   "start_s": 160.458,
+   "end_s": 171.258,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "mikey",
+   "text": "That's the most personal thing you've said all season.",
+   "start_s": 171.258,
+   "end_s": 173.978,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "jack",
+   "text": "Don't. Anyway. Plus-21. In twenty-six minutes. He's on a minutes limit, and plus-minus is just the score while you're on the floor. So in his minutes, Portland beat Brooklyn by twenty-one. They won the game by fourteen. Do that math.",
+   "start_s": 173.978,
+   "end_s": 190.218,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "mikey",
+   "text": "Oh no. I see where this is going.",
+   "start_s": 190.218,
+   "end_s": 192.778,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "jack",
+   "text": "The twenty-two minutes he sat, Portland lost by seven. To Brooklyn. And I'm half arguing this just to argue it, but that's your whole month in one number. Dame matters a ton, sure. Without him, this still looks a lot like the team that lost four straight. And how much of last night is just Brooklyn not being very good?",
+   "start_s": 192.741,
+   "end_s": 212.501,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "mikey",
+   "text": "Okay. The seven is real, I'm not going to pretend it away. But think about what Brooklyn did. They made twenty-two threes. When a team is raining it on you like that, the easy thing is to panic. You start trading threes, every miss feels like a disaster, each guy starts playing for himself. We didn't do any of that. Kept going to the rim. Kept moving the ball. All night. The other team catching fire is the night a young group usually cracks, and this one didn't.",
+   "start_s": 212.501,
+   "end_s": 238.741,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "jack",
+   "text": "Fair. Though 'didn't panic against Brooklyn' is a low bar for a trophy.",
+   "start_s": 238.741,
+   "end_s": 243.301,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "mikey",
+   "text": "Ha, sure. But look at Dame's own line. Three for eleven from three. He missed eight threes, and we were still plus-21 with him out there. Sit with that. Defenses guard him way out by the logo, the big Blazers pinwheel at center court, because he'll shoot from there. That drags a second defender out with him. Which opens a lane for Deni, our big forward who's turned into the main scorer. Thirty-four on thirteen of eighteen. Jrue Holiday, the veteran guard, twenty-three with five threes. Everybody got to do their normal job instead of trying to be the star. A good team can cool off a hot shooter. It can't make Dame stand closer.",
+   "start_s": 243.301,
+   "end_s": 279.621,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. The misses still counting, that's good. I'd still flag Deni, though. Seven assists, he looked freer, and he still had four turnovers.",
+   "start_s": 279.621,
+   "end_s": 289.541,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "mikey",
+   "text": "That's fair. He's carrying a lot. And, okay, that's the optimism talking, because I already want to say top four in the West. Top four means you start the playoffs at home.",
+   "start_s": 289.504,
+   "end_s": 300.464,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "jack",
+   "text": "Please don't. Say it after a good team comes to town and the minutes without Dame hold up.",
+   "start_s": 300.464,
+   "end_s": 305.744,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "mikey",
+   "text": "Fine. I'll whisper it to my rice.",
+   "start_s": 305.744,
+   "end_s": 308.144,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Brooklyn's side of the stat sheet is the weird one. Twenty-two threes. That's sixty-six points from deep. Portland scored sixty-four just in the paint, the painted box under the rim. Layups and dunks. Their best shooting night basically got matched by our layups.",
+   "start_s": 308.907,
+   "end_s": 325.947,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "mikey",
+   "text": "Sixty-six to sixty-four. I love that. But my gut still says, you shoot fifty-four percent from three, you win. Where'd the rest of it go?",
+   "start_s": 325.947,
+   "end_s": 334.747,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Running. Fast-break points, the buckets you get by sprinting the other way before their defense is set. Portland had twenty-six. Brooklyn had fifteen. That's the game. And I mean this as a compliment: it was a boring win. You can repeat boring. A hot shooting night is a coin flip.",
+   "start_s": 334.747,
+   "end_s": 352.827,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "mikey",
+   "text": "And the guy in the middle of boring is Clingan. Donovan Clingan, our young seven-footer. Sixteen rebounds in twenty-nine minutes, five of six shooting, two blocks. I don't usually care about plus-minus, but he was plus-22 and it matches the feel of it. Brooklyn misses, he's got it, their trip's over. Then he sits, Rob Williams, the backup big, comes in, and the paint still belonged to us. That's the part I want to keep.",
+   "start_s": 352.827,
+   "end_s": 377.227,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Here's something I honestly don't know. Is the paint stuff a system? Or is it Dame dragging two guys out to the logo on a good night? Because if it's Dame, it lasts exactly as long as his calf does.",
+   "start_s": 377.227,
+   "end_s": 389.227,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "mikey",
+   "text": "I'll give you half. Deni walking into the lane like it's his living room? That's Dame. Thirteen of eighteen doesn't happen without somebody pulling the defense apart. But Clingan? Nobody drew up sixteen rebounds around Dame's calf. A year ago Clingan looked like he was thinking on every possession. Now he just goes and gets it. That's a kid who got better over a summer. Nobody hands you that.",
+   "start_s": 389.227,
+   "end_s": 410.507,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Okay, then help me with the running. Those twenty-six fast-break points. Did they come from Clingan grabbing a miss and somebody taking off? Or from Brooklyn throwing it away? If it's rebounds, I believe that's who they are. If it's turnovers, that's a gift, and gifts don't show up every night.",
+   "start_s": 410.47,
+   "end_s": 428.03,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "mikey",
+   "text": "I didn't count, I was yelling at my TV. But my guess is more rebounds than gifts. Brooklyn only turned it over twelve times all night, and plenty of turnovers never turn into a sprint. A ball kicked out of bounds, you just walk it up. Clingan alone had sixteen rebounds. That's sixteen chances to throw it ahead. So I think the running starts with him. I'm telling you, if he stays healthy, that's the blueprint. Big bodies, drive it, own the rebounds, run.",
+   "start_s": 428.03,
+   "end_s": 455.23,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'll buy most of that. My church rec team once beat the youngest team in the league by thirty on a Tuesday. We ordered matching shorts that night. Lost the next four. I still have the shorts. Brooklyn lives on threes, so they're built to give you the inside. Ask me after the next couple at home, especially a night when the other team actually protects the rim and the paint still looks like that.",
+   "start_s": 455.23,
+   "end_s": 477.15,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "mikey",
+   "text": "Ha. The shorts. Okay, deal. And I'm writing down that you called it boring, so when it's still working in March I can play it back to you.",
+   "start_s": 477.15,
+   "end_s": 485.91,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "mikey",
+   "text": "Quick lap around the league, and I need you for the first one. Anthony Davis goes from Washington to Golden State, and Draymond Green goes the other way in the package? Draymond! The loud, chirping defensive heart of all those Warriors title teams. My gut just says, what is happening?",
+   "start_s": 486.673,
+   "end_s": 503.473,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "The tell is that Golden State expects to give Davis an extension at some point. That means locking him into a new, longer contract. You don't plan that for a rental, a guy you trade for knowing he might walk in the summer. My hunch, and it's only a hunch, is they think the old plan ran out and they want one more real swing. For us, that's a team in the West we're trying to climb past. Better? I don't know. That's a lot of miles on a lot of legs.",
+   "start_s": 503.473,
+   "end_s": 531.233,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "mikey",
+   "text": "And then LeBron James, the Lakers' forty-something king, gets asked about Draymond and says, 'We'll see what happens, but he could be an asset to any team that is trying to win a championship.'",
+   "start_s": 531.233,
+   "end_s": 541.633,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "That reads like buyout talk to me. A buyout is the same thing that happened to Dame in Milwaukee: the team pays a guy to leave so he can sign anywhere. If Draymond doesn't want to sit in Washington, that's LeBron leaving the door open.",
+   "start_s": 541.633,
+   "end_s": 554.753,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "mikey",
+   "text": "See, I think a guy got asked a question and gave a nice answer. 'We'll see what happens' is a shrug. Sometimes a compliment is just a compliment.",
+   "start_s": 554.753,
+   "end_s": 563.193,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "I once had a supplier tell me 'we'll see what happens' about next year. They'd signed with our competitor the week before.",
+   "start_s": 563.193,
+   "end_s": 569.673,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "mikey",
+   "text": "So everyone in your life is lying to you.",
+   "start_s": 569.673,
+   "end_s": 572.526,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Only the ones who say 'we'll see.'",
+   "start_s": 572.526,
+   "end_s": 574.753,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "mikey",
+   "text": "Last one. Luka's back for the Lakers after missing Christmas with a bruised quad and an illness, and he drops forty on Houston. Two stars came back the same night. And honestly? I'd trade his forty for a calf I trust. Give me Dame's twenty-four and a clean scan.",
+   "start_s": 574.753,
+   "end_s": 590.273,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 9,
+   "speaker": "jack",
+   "text": "That's the most Portland sentence you've ever said. The Lakers are second in the West, by the way, so that's the wall you're climbing toward with your clean scan.",
+   "start_s": 590.236,
+   "end_s": 598.876,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 10,
+   "speaker": "mikey",
+   "text": "One wall at a time. One win, a lot of questions, and a dad who stood up. That's a good Wednesday.",
+   "start_s": 598.876,
+   "end_s": 604.956,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 11,
+   "speaker": "jack",
+   "text": "Go tell your rice. Good win, Mikey.",
+   "start_s": 604.956,
+   "end_s": 607.276,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 12,
+   "speaker": "mikey",
+   "text": "See you next time. Again.",
+   "start_s": 607.276,
+   "end_s": 609.116,
+   "chapter": 3
+  }
+ ],
+ "cost": {
+  "real_usd": 0.801,
+  "api_usd": 6.4325,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 45,
+    "input_tokens": 90,
+    "output_tokens": 60228,
+    "cache_write": 677425,
+    "api_usd": 3.3261,
+    "cache_read": 139427,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 49131,
+    "cache_write": 164778,
+    "api_usd": 2.3054,
+    "cache_read": 22272,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 8,
+    "chars": 10012,
+    "real_usd": 0.801,
+    "api_usd": 0.801
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-28T09:17:31Z",
+    "until": "2026-12-30T09:18:17Z"
+   }
+  ]
+ }
+}
