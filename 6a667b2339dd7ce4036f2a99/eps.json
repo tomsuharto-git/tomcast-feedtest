@@ -961,5 +961,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230-art1.png",
     "show": "sports",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/sports-20261230.episode.json"
+  },
+  {
+    "guid": "tomcast-work-20261230",
+    "title": "Work: Wed Dec 30. LeBron + Bronny, AI agents buy ads, Gates' $10B nonprofit, XRP quantum test, Brand before AI",
+    "description": "Work (Jack and Bea): LeBron + Bronny, AI agents buy ads, Gates' $10B nonprofit, XRP quantum test and Brand before AI.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230.mp3",
+    "audio_bytes": 11311273,
+    "duration_s": 943,
+    "published_utc": "2026-12-30T09:40:19.555134Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230-art1.png",
+    "show": "work",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230.episode.json"
   }
 ]

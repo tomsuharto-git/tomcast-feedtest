@@ -1,0 +1,727 @@
+{
+ "schema": 1,
+ "guid": "tomcast-work-20261230",
+ "show": "work",
+ "title": "LeBron and Bronny James ponder the nature of odds in Polymarket's Christmas ad",
+ "date": "2026-12-30",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230-art1.png",
+ "duration_s": 943,
+ "published_utc": "2026-12-30T09:40:19.555134Z",
+ "hosts": [
+  "jack",
+  "bea"
+ ],
+ "speech_start_s": 8.995,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "polymarket-christmas-odds",
+   "tag": "LeBron + Bronny",
+   "headline": "LeBron and Bronny James ponder the nature of odds in Polymarket's Christmas ad",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "agents-buy-the-ads",
+   "tag": "AI agents buy ads",
+   "headline": "ADWEEK's year in review: AI agents moved into ad buying and shopping",
+   "start_s": 242.964
+  },
+  {
+   "n": 3,
+   "story_id": "gates-10b-lobby",
+   "tag": "Gates' $10B nonprofit",
+   "headline": "Bill Gates puts $10.2B into a new Kirkland nonprofit that can lobby more freely than the Foundation",
+   "start_s": 397.93
+  },
+  {
+   "n": 4,
+   "story_id": "xrp-quantum",
+   "tag": "XRP quantum test",
+   "headline": "XRP Ledger clears a quantum security test and awaits validator approval",
+   "start_s": 556.576
+  },
+  {
+   "n": 5,
+   "story_id": "lightning",
+   "tag": "Lightning round",
+   "headline": "Lightning round",
+   "start_s": 717.622
+  },
+  {
+   "n": 6,
+   "story_id": "brand-before-ai",
+   "tag": "Brand before AI",
+   "headline": "Ollie's Allison Stadd: AI should learn your brand before your brand learns AI",
+   "start_s": 822.785
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Bea. Hi.",
+   "start_s": 8.995,
+   "end_s": 10.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Hi, Jack. Big question first. What are you doing tomorrow night?",
+   "start_s": 10.595,
+   "end_s": 14.515,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Nora's going to a party with friends. I've been told, and this is a direct quote, \"don't wait up, but also don't be weird about it.\"",
+   "start_s": 14.515,
+   "end_s": 22.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Ha. Okay, what did you do that was weird?",
+   "start_s": 22.435,
+   "end_s": 25.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "jack",
+   "text": "I asked what time. That was the weird part, apparently. So I'll be on the couch with the Knicks and a bowl of something. Being extremely normal. She flies back on the fifth. I've already picked the shelf I'm reorganizing on the sixth. That's fine. That's a healthy man.",
+   "start_s": 25.875,
+   "end_s": 41.235,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "That's a man with a plan for his feelings. And the plan is a shelf.",
+   "start_s": 41.235,
+   "end_s": 45.555,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Okay, you owe me something. Last week you said you'd find out what your mom's friend Dolores's cat looks like to that photo sorter you built. The thing that sorts forty years of family pictures by who's in them.",
+   "start_s": 45.555,
+   "end_s": 56.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Uncle Ray.",
+   "start_s": 56.435,
+   "end_s": 57.395,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "jack",
+   "text": "Wait. The cat is Uncle Ray?",
+   "start_s": 57.395,
+   "end_s": 59.715,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Filed under Uncle Ray. Total confidence. Uncle Ray had a mustache. That's my only theory. My mom thinks it's the funniest thing I've ever made, which is humbling. Ten years of \"the computer thing,\" and my big hit is a cat.",
+   "start_s": 59.715,
+   "end_s": 74.835,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "jack",
+   "text": "Confident machines. Speaking of which. Everybody sent me the LeBron Christmas ad. Explain it like I haven't seen it. I want to hear what you think it actually is.",
+   "start_s": 74.835,
+   "end_s": 84.595,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Okay, Christmas Day, during the NBA games, Polymarket runs a spot called \"Against All Odds.\" Polymarket's the prediction market. It's the app where you put money on whether something happens. An election, a game, anything. In the spot, LeBron James and his son Bronny talk about odds. It's shot to look like LeBron's Nike films. And it never once says prediction market. Never says betting. Entertainment first, and the product rides along. Tom, that's exactly what your agency sells. It also builds on the launch, Polymarket Headquarters, the one the director Peter Berg made. That one got the app to number one in the finance category of the App Store. Oof. And what does Polymarket say? I hate that you're right. Never naming the product was the clever part. This week it turns on them, because the news names it for them. Fame was always rented. The landlord can change the terms any morning. And nobody asks the tenant.",
+   "start_s": 84.558,
+   "end_s": 144.158,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "jack",
+   "text": "Rented. I'll take that. Okay, but here's my question, and it's for you, Tom. Did your agency make the Christmas spot? I know you worked on the launch with Peter Berg. I don't know about the holiday one. If it isn't yours, the sentence is \"we made the launch.\" And you stop there.",
+   "start_s": 144.158,
+   "end_s": 161.198,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "And the creds keep saying what the work did. Number one in finance, which is public. A launch people actually watched. The trading is the client's fight, so leave it with them. You just need one short sentence ready for when a prospect brings up Cuba. And it can't grow into a paragraph.",
+   "start_s": 161.198,
+   "end_s": 179.198,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "jack",
+   "text": "One more push on the creds. Number one is a ranking on a given day. Do you have anything showing people stuck around? If not, say the rank and stop. And Tom, think about where that question shows up. FanDuel is likely a pitch after the new year. That's a betting brand. Somebody in that room will ask about Polymarket.",
+   "start_s": 179.161,
+   "end_s": 199.001,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Oh. That's the room. Okay. So what does Polymarket's brand do next?",
+   "start_s": 199.001,
+   "end_s": 206.041,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "jack",
+   "text": "Very little about odds. Nothing cute. First, a plain statement on what they do about insider trading. Then ads.",
+   "start_s": 206.041,
+   "end_s": 214.041,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Yes to the statement. In their own voice, though, not a lawyer's. But I don't want them to stop making things. If all they put out for a month is a rules page, the headline becomes the brand. After the statement, they need something good about something people love.",
+   "start_s": 214.041,
+   "end_s": 229.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "jack",
+   "text": "A brand can't walk away from its own category, though. A second family ad doesn't erase the headline. It just sits right next to it.",
+   "start_s": 229.561,
+   "end_s": 237.401,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "Then it better be good enough to win that comparison. We'll see who's right in March.",
+   "start_s": 237.401,
+   "end_s": 242.201,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Number one in the App Store makes me think of the other way people find things now. They ask a machine. Jack, this year-end agent story is yours. Amazon let the AI agents in, then kicked one out. Why? So everyone wants agents doing the choosing. As long as it happens on their turf. And meanwhile Meta goes off and signs up Walmart, Sephora, Expedia and Shopify.",
+   "start_s": 242.964,
+   "end_s": 268.484,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Which tells you not to build a brand plan around one gate. The gatekeeper can change its mind in a week.",
+   "start_s": 268.484,
+   "end_s": 274.564,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "But think about what an agent can't do. It can't be charmed. It doesn't get a crush. It reads, compares, picks. So the charm has to happen way upstream, out in culture, before anyone types the question. If people already say your name out loud, the agent has something to find.",
+   "start_s": 274.564,
+   "end_s": 293.604,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "jack",
+   "text": "I'll give you upstream. But most of the culture work I've sat through gets seen by people who already buy the brand. The agent is shopping for the person who's never said your name. And at the end, that person gets three options and has to recognize one. The colors. The shape. The name. That's what a machine reads and what a person spots. My bet is distinctive assets end up as the tiebreaker.",
+   "start_s": 293.604,
+   "end_s": 318.164,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Okay, the person squinting at three options is real. I can't argue with that. But reach with nothing in it is wallpaper. And a machine reads wallpaper as nothing. What an agent picks up is what people made and argued about. Something people shared leaves a trail. A logo on a bus leaves a logo on a bus.",
+   "start_s": 318.164,
+   "end_s": 338.724,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Ha. Unfair to buses, but fine. Okay, Tom, let me ask you one. I keep thinking about the ads the AI products run themselves, because most of the ones I see show a chat box and nothing else.",
+   "start_s": 338.724,
+   "end_s": 351.484,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "A chat box and a logo. That's the whole ad.",
+   "start_s": 351.484,
+   "end_s": 354.484,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "jack",
+   "text": "So what does \"born modern\" mean in practice? You build AI sites as briefs. What does a brand do differently on Monday because of that? Show me the thing a person could see an AI actually doing for someone, not just a line in a pitch.",
+   "start_s": 354.447,
+   "end_s": 369.087,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "That's a good question and I hate it. Let me try. Make one of the five pages a working thing. Pick one brand. Show what an agent finds when it goes looking today. Then show what it finds after the team makes something people pick up and talk about. A tiny before and after. Then nobody at OpenAI has to believe you. They can just see it. And what do they want to be holding after page five? I'd write the last page first.",
+   "start_s": 369.087,
+   "end_s": 397.167,
+   "chapter": 2
+  },
+  {
+   "seg": 2,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Speaking of what people already believe. The Gates money. I read \"no employees, can lobby freely\" and thought, that's a strange sentence. What is this?",
+   "start_s": 397.93,
+   "end_s": 409.29,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Bill Gates put a pile of money into a group in Kirkland called Gates Global Philanthropy. It was set up in 2024. It's a different kind of nonprofit from the Foundation. The Foundation is the charity kind, and it can barely lobby. This one is the kind where lobbying can be the main job. It reported no employees and unpaid directors. Its own rules keep Gates off the board. My hunch? It mostly ends up writing checks.",
+   "start_s": 409.29,
+   "end_s": 436.81,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 2,
+   "speaker": "bea",
+   "text": "So the scary version is quieter in practice.",
+   "start_s": 436.81,
+   "end_s": 440.25,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Maybe. Doesn't really matter, because the name is loud. Elon Musk replies with one word. A talk radio segment asks why we pay for foreign aid when Americans are struggling. Nobody reads a filing before they react. And Tom, your Born and Raised campaign for new parents has a question sitting right there: how much the Foundation name shows, and whether it runs on the Foundation's own account. This is a good reason to keep that name small. Small print, never the headline. What does the client say?",
+   "start_s": 440.25,
+   "end_s": 471.77,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Small print only works if someone reads it. And who reads it? A reporter. The exact person you're worried about. That headline writes itself: Gates secretly behind a parenting campaign. And the job does change. You've got a campaign asking a mom to act, sitting next to a group whose legal job can be moving legislation. Nobody has to lobby for that to be a problem. A journalist just has to put the two side by side.",
+   "start_s": 471.77,
+   "end_s": 498.81,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 5,
+   "speaker": "jack",
+   "text": "So what's your answer? More Gates?",
+   "start_s": 498.81,
+   "end_s": 501.21,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 6,
+   "speaker": "bea",
+   "text": "No. The standalone brand needs a reason to exist that people can see in the work. If it's only there to hide a name, it reads as hiding. If it makes something parents actually want, nobody goes looking for who's behind it.",
+   "start_s": 501.21,
+   "end_s": 514.73,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Fair. Tom, here's what I'd pull apart. The client's note says boosting content with Bill Gates in it draws more negative conversation. That's about the man. In Germany, the Foundation brand is barely known and gets skepticism. That's about the institution. Those might be two different problems. Does the German research tell them apart? Germany's already the hard market. They need a couple of local faces as ambassadors.",
+   "start_s": 514.693,
+   "end_s": 540.853,
+   "chapter": 3
+  },
+  {
+   "seg": 2,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Oh, that's a good split. It changes who you put on camera. Tom, my question's simpler. Has the client said how the Foundation would answer if a reporter asks who's behind the campaign? I'd want that sentence before any revenue idea.",
+   "start_s": 540.853,
+   "end_s": 555.813,
+   "chapter": 3
+  },
+  {
+   "seg": 3,
+   "line": 0,
+   "speaker": "jack",
+   "text": "XRP has the opposite problem from Gates. Nobody knows the name. Okay, explain this quantum thing to me like I'm the guy at the end of the bar.",
+   "start_s": 556.576,
+   "end_s": 566.056,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 1,
+   "speaker": "bea",
+   "text": "Someday, quantum computers might crack the math that locks crypto wallets. So the XRP Ledger, the network XRP runs on, has been practicing changing the locks while people still live in the house. Six key swaps in nine days on a test network. Never had to reset it. That's a good demo, and you know I fall for demos. The catch: none of it is live. The code goes to the validators around the end of the first quarter. Those are the independent computers that vote on changes. It needs more than eighty percent of them to agree. And the full switch runs through 2027. So nobody can say \"quantum-secure\" yet. What they can say is \"getting ready, in public, ahead of everybody.\"",
+   "start_s": 566.056,
+   "end_s": 611.136,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 2,
+   "speaker": "jack",
+   "text": "And why do you like it for Tom? Here's my side. Who's it for? Awareness among crypto-interested people is low, and Bitcoin owns \"safe.\" Tell a story about key swaps to people who haven't decided XRP exists, and I think it lands as noise. Safety is Bitcoin's word anyway. I'd keep quantum in your pocket and wait for the January 19 read.",
+   "start_s": 611.136,
+   "end_s": 633.936,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Thirteen percent was the baseline from before launch, though. In the first month, the campaign reached just over a quarter of the crypto-curious. Three hundred sixty million impressions. The name is getting out. What's missing is a reason to remember it. And XRP can't win by saying \"safe\" louder than Bitcoin. \"Future potential\" is the empty lane.",
+   "start_s": 633.936,
+   "end_s": 656.576,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 4,
+   "speaker": "jack",
+   "text": "Huh. I hadn't thought of that. I was arguing from the old number. If a quarter of them have already seen the name, then yes, the next job is giving them something to remember it by. That moves me. I still want the order, though. The idea people can repeat comes first. The engineering sits underneath as the proof.",
+   "start_s": 656.539,
+   "end_s": 675.659,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 5,
+   "speaker": "bea",
+   "text": "You win the order, I win the territory. I'll take that deal.",
+   "start_s": 675.659,
+   "end_s": 680.699,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 6,
+   "speaker": "jack",
+   "text": "Tom, two things. First, quantum as a differentiator. Where did that come from? The client, with something behind it? Or from everyone nodding at a headline? Second, Q1 has nothing planned, so the first half of the year looks like maintenance mode. Cheap is good. Just don't let a cheap idea turn into six months of undefined work.",
+   "start_s": 680.699,
+   "end_s": 702.139,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 7,
+   "speaker": "bea",
+   "text": "So make a couple of rough versions before the nineteenth. Put them in front of real people. See if anyone can repeat it back. If they can, there's your cheap idea. If they can't, Jack wins, and I'll say so on air.",
+   "start_s": 702.139,
+   "end_s": 715.459,
+   "chapter": 4
+  },
+  {
+   "seg": 3,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'm writing that down.",
+   "start_s": 715.459,
+   "end_s": 716.859,
+   "chapter": 4
+  },
+  {
+   "seg": 4,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Lightning round. You go first.",
+   "start_s": 717.622,
+   "end_s": 719.782,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 1,
+   "speaker": "jack",
+   "text": "Adweek ran a piece on the agency deals that mattered this year. It's a map of the holding companies, the big groups like Stagwell that own the agencies. Tom, it's the same map the reporter who interviewed you will put you on next time.",
+   "start_s": 719.782,
+   "end_s": 732.582,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 2,
+   "speaker": "bea",
+   "text": "Read it like a seating chart and find your chair. Next one: creators became the media business this year. MrBeast is the biggest name on it, and there was a record run of agency deals for creator shops.",
+   "start_s": 732.582,
+   "end_s": 744.902,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 3,
+   "speaker": "jack",
+   "text": "Tom, your vision deck calls social a \"foundry.\" Fine. But the creators own the furnace now. So for the Gates work, my question is who your creators are in Germany, and how many of them there are.",
+   "start_s": 744.902,
+   "end_s": 756.702,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 4,
+   "speaker": "bea",
+   "text": "Nissan's doing a blind test drive. The hybrid Rogue against Toyota's RAV4. While Toyota's short on supply.",
+   "start_s": 756.702,
+   "end_s": 764.302,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 5,
+   "speaker": "jack",
+   "text": "Hit the leader while it can't keep cars on the lot. That's physical availability. Being easy to buy. My favorite boring idea.",
+   "start_s": 764.302,
+   "end_s": 771.902,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 6,
+   "speaker": "bea",
+   "text": "I knew you'd love it. You're glowing. Adobe's stock has been getting hit by the worry that AI eats software.",
+   "start_s": 771.902,
+   "end_s": 779.622,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 7,
+   "speaker": "jack",
+   "text": "Tom, that's the one to watch. Pressure like that can show up in how Adobe spends on its tools, and Firefly is one of them. Keep an eye on it in Q1.",
+   "start_s": 779.622,
+   "end_s": 788.262,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Ugh, yeah. Next.",
+   "start_s": 788.262,
+   "end_s": 790.382,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 9,
+   "speaker": "jack",
+   "text": "A federal judge blocked the commodities regulator from approving single-stock perpetuals on Kalshi and Coinbase. Those are bets on a stock's price with no end date. The regulator says it'll appeal.",
+   "start_s": 790.382,
+   "end_s": 801.822,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 10,
+   "speaker": "bea",
+   "text": "So one headline has Polymarket's main rival and the exchange the XRP team keeps circling as a partner. Last one: White Claw threw a party at a festival called Lost Paradise.",
+   "start_s": 801.822,
+   "end_s": 813.222,
+   "chapter": 5
+  },
+  {
+   "seg": 4,
+   "line": 11,
+   "speaker": "jack",
+   "text": "White Claw at a festival. Okay, but here's my question, Tom: does that change what anybody buys? I'd want to know before I got excited about it.",
+   "start_s": 813.222,
+   "end_s": 822.022,
+   "chapter": 5
+  },
+  {
+   "seg": 5,
+   "line": 0,
+   "speaker": "jack",
+   "text": "Last one. Who's Allison Stadd?",
+   "start_s": 822.785,
+   "end_s": 825.585,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 1,
+   "speaker": "bea",
+   "text": "She runs marketing at Ollie, the fresh dog food brand. Before that, Shake Shack, Target, a bunch of others. Her line is that AI should learn your brand before your brand learns AI. Her team uses it at the start, to spot clichés. And at the end, for grunt work like resizing. People keep the judgment in the middle.",
+   "start_s": 825.585,
+   "end_s": 845.745,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 2,
+   "speaker": "jack",
+   "text": "Tom, put that next to your strategy hub. That's the site with a chat agent, piloted on XRP, plugged into Mintel and GWI, the research and audience tools the agency already pays for. So what's the first thing that agent knows about XRP? If it's whatever GWI says about crypto people, you've built a very fast generic answer machine. Is \"future potential\" written down anywhere an agent can read it? Or does it live in people's heads?",
+   "start_s": 845.745,
+   "end_s": 873.185,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 3,
+   "speaker": "bea",
+   "text": "Okay, picture this. Two copies of the agent, side by side. One only has the data feeds. The other gets the brand first. The brand-health numbers, Crypto Responsibly, what they mean by future potential. Ask both the same question. In ten minutes, you know whether the order matters. Otherwise you get my cat problem. It knew the data and didn't know the family.",
+   "start_s": 873.185,
+   "end_s": 897.225,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 4,
+   "speaker": "jack",
+   "text": "And that's your OpenAI angle. Teach the agent the brand first, then plug in the data. Say it plainly. Just square your own files first. One says AI is the agency's nervous system. The other warns about slop.",
+   "start_s": 897.225,
+   "end_s": 911.665,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 5,
+   "speaker": "bea",
+   "text": "So, Tom, for your week. Get your one honest sentence about Polymarket ready before the FanDuel room asks for it.",
+   "start_s": 911.665,
+   "end_s": 919.185,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 6,
+   "speaker": "jack",
+   "text": "And ask your XRP agent something only XRP would get right. Before anybody writes a slide about it. Happy New Year, Tom.",
+   "start_s": 919.185,
+   "end_s": 926.945,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Happy New Year. Jack, don't be weird tomorrow.",
+   "start_s": 926.945,
+   "end_s": 930.025,
+   "chapter": 6
+  },
+  {
+   "seg": 5,
+   "line": 8,
+   "speaker": "jack",
+   "text": "I'll be a little weird. See you next year.",
+   "start_s": 930.025,
+   "end_s": 933.345,
+   "chapter": 6
+  }
+ ],
+ "cost": {
+  "real_usd": 1.144,
+  "api_usd": 11.862,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 8,
+    "input_tokens": 16,
+    "output_tokens": 89652,
+    "cache_write": 302025,
+    "api_usd": 4.2143,
+    "cache_read": 25034,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 137,
+    "input_tokens": 296,
+    "output_tokens": 162071,
+    "cache_read": 1183591,
+    "cache_write": 1153275,
+    "api_usd": 6.3528,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 224326,
+    "output_tokens": 16886,
+    "api_usd": 0.1509,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 11,
+    "chars": 14300,
+    "real_usd": 1.144,
+    "api_usd": 1.144
+   },
+   {
+    "kind": "background",
+    "calls": 0,
+    "real_usd": 0,
+    "api_usd": 0,
+    "since": "2026-12-27T09:41:28Z",
+    "until": "2026-12-30T09:40:19Z"
+   }
+  ]
+ }
+}
