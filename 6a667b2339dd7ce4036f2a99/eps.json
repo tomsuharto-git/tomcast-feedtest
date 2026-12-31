@@ -973,5 +973,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230-art1.png",
     "show": "work",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/work-20261230.episode.json"
+  },
+  {
+    "guid": "tomcast-builder-20261231",
+    "title": "Builder: Thu Dec 31. Eleven v4 vs Qwen Audio, Opus 5.6 and the rulebook, Sprite Forge on the Moon",
+    "description": "Builder (Bea and Christina): Eleven v4 vs Qwen Audio, Opus 5.6 and the rulebook and Sprite Forge on the Moon.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261231.mp3",
+    "audio_bytes": 12354186,
+    "duration_s": 1029,
+    "published_utc": "2026-12-31T09:28:20.825727Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261231-art1.png",
+    "show": "builder",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261231.episode.json"
   }
 ]
