@@ -985,5 +985,17 @@
     "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261231-art1.png",
     "show": "builder",
     "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/builder-20261231.episode.json"
+  },
+  {
+    "guid": "tomcast-culture-20270102",
+    "title": "Culture: Sat Jan 2. Willpower lost, Watch",
+    "description": "Culture (Christina and Bea): Willpower lost and Watch.",
+    "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20270102.mp3",
+    "audio_bytes": 13131276,
+    "duration_s": 1094,
+    "published_utc": "2027-01-02T09:27:56.705712Z",
+    "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20270102-art1.png",
+    "show": "culture",
+    "detail_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20270102.episode.json"
   }
 ]

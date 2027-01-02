@@ -1,0 +1,871 @@
+{
+ "schema": 1,
+ "guid": "tomcast-culture-20270102",
+ "show": "culture",
+ "title": "Willpower lost",
+ "date": "2027-01-02",
+ "audio_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20270102.mp3",
+ "image_url": "https://tomsuharto-git.github.io/tomcast-feedtest/6a667b2339dd7ce4036f2a99/culture-20270102-art1.png",
+ "duration_s": 1094,
+ "published_utc": "2027-01-02T09:27:56.705712Z",
+ "hosts": [
+  "christina",
+  "bea"
+ ],
+ "speech_start_s": 9.755,
+ "chapters": [
+  {
+   "n": 1,
+   "story_id": "lead",
+   "tag": "Willpower lost",
+   "headline": "Willpower lost: the fight against the feed is becoming a fight over what's worth paying attention to",
+   "start_s": 0
+  },
+  {
+   "n": 2,
+   "story_id": "closer",
+   "tag": "Watch",
+   "headline": "Watch: Mark Rober's Schooled, on Netflix with a game attached",
+   "start_s": 812.019
+  }
+ ],
+ "transcript": [
+  {
+   "seg": 0,
+   "line": 0,
+   "speaker": "christina",
+   "text": "Hi Tom, happy new year. This is the Culture show, I'm Christina Nolan, and Bea Ruben is here. She just got back from Fresno. Before anything else, I need a status report on the cooler. The one your mom sent you home with, full of soup.",
+   "start_s": 9.755,
+   "end_s": 24.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 1,
+   "speaker": "bea",
+   "text": "The cooler is in my back seat. It's wearing a seatbelt.",
+   "start_s": 24.955,
+   "end_s": 28.235,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 2,
+   "speaker": "christina",
+   "text": "You buckled in the cooler.",
+   "start_s": 28.235,
+   "end_s": 30.635,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 3,
+   "speaker": "bea",
+   "text": "It's my mom's cooler! It's older than I am. If it slides into the door on the freeway and cracks, I can never go home again. So yes. Seatbelt. It's a passenger now. It has opinions about my music.",
+   "start_s": 30.635,
+   "end_s": 44.235,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 4,
+   "speaker": "christina",
+   "text": "And when does the passenger go home?",
+   "start_s": 44.235,
+   "end_s": 46.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 5,
+   "speaker": "bea",
+   "text": "Next time I drive up. Which, realistically, means it lives with me now. It's my roommate. A roommate that smells faintly of lentils. How was your New Year's?",
+   "start_s": 46.475,
+   "end_s": 56.875,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 6,
+   "speaker": "christina",
+   "text": "I was in bed by eleven forty with a book. Then the fireworks started going off over Montclair, and I lay there feeling very superior. And also extremely left out.",
+   "start_s": 56.875,
+   "end_s": 67.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 7,
+   "speaker": "bea",
+   "text": "Both at once. That's your whole personality.",
+   "start_s": 67.475,
+   "end_s": 70.475,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 8,
+   "speaker": "christina",
+   "text": "That is my whole personality. And honestly, it's kind of today's argument. Over the break, a bunch of the smartest people I read ended the year on the same question. What are we supposed to do about the feed? The endless scroll on your phone. I want to fight about whether they got it right. But I want to start with one story, because it's the one that stuck with me.",
+   "start_s": 70.475,
+   "end_s": 92.435,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 9,
+   "speaker": "bea",
+   "text": "Go.",
+   "start_s": 92.435,
+   "end_s": 92.955,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 10,
+   "speaker": "christina",
+   "text": "So Ezra Klein, the New York Times columnist with the big interview podcast, had on Meghan O'Gieblyn. She's an essayist. Her new book is called Will and Attention, and it's partly a memoir. She got sober at twenty-eight. She stayed sober for eleven years. Then in her late thirties she relapsed, in secret, for about a year. Here's the part that got me. She says the relapse started months before she drank. She dropped the habits that kept her sober. She let herself daydream about it. So by the time the big moment of choice came, the moment willpower is supposed to show up and save you, the choice was already made.",
+   "start_s": 92.918,
+   "end_s": 132.998,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 11,
+   "speaker": "bea",
+   "text": "Oof. Okay. And the title, will and attention, that sounds like she's pitting them against each other. Who's she drawing on?",
+   "start_s": 132.998,
+   "end_s": 141.958,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 12,
+   "speaker": "christina",
+   "text": "Two women, basically. Simone Weil, a French philosopher from the thirties and forties, kind of a mystic, who wrote, quote, \"We have to try to cure our faults by attention and not by will.\" And Iris Murdoch, the novelist, who was also a serious philosopher, picked that up around 1970. Her line is that our ability to act well when the time comes depends, quote, \"partly, perhaps largely, upon the quality of our habitual objects of attention.\" Meaning what you look at all day is the real decision. The big dramatic moment of choice is mostly theater.",
+   "start_s": 141.958,
+   "end_s": 180.518,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 13,
+   "speaker": "bea",
+   "text": "Habitual objects of attention. That's a very elegant British way of saying your phone.",
+   "start_s": 180.518,
+   "end_s": 186.358,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 14,
+   "speaker": "christina",
+   "text": "Ha. Yes. And O'Gieblyn makes that exact move. A book or a newspaper stays what it is, she says. It sits outside you. A feed rebuilds itself around you. It hands back a funhouse version of you. That's the line that got me. It shows you a warped you, and you keep looking, because, well, it's you. The wasted time is the least of it.",
+   "start_s": 186.358,
+   "end_s": 211.958,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 15,
+   "speaker": "bea",
+   "text": "Ugh. That's really good. It's a little too good. I feel seen, and I didn't want to be.",
+   "start_s": 211.958,
+   "end_s": 218.598,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 16,
+   "speaker": "christina",
+   "text": "So here's where I land. The willpower approach to all this has failed. The screen-time report on Sunday. The gray-scale mode. The app timer you swipe past every night at eleven. Every one of those treats attention like a budget you police. And Weil and Murdoch explain why that doesn't work. You can't subtract your way out of a feed. The only thing that beats it is something that deserves your attention more. A book. A dinner. A room with people in it. A show you have to wait a week for.",
+   "start_s": 218.561,
+   "end_s": 250.241,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 17,
+   "speaker": "bea",
+   "text": "Okay. I'm with you so far. Mostly.",
+   "start_s": 250.241,
+   "end_s": 253.281,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 18,
+   "speaker": "christina",
+   "text": "And before you say it, I know the everyone-got-here-together story is too tidy. Robert Greene, the guy who wrote The 48 Laws of Power, had a stroke in 2018, and his new book is about awe. It's called The Law of the Sublime. He told Rick Rubin that what people are missing now is experiences, and he said it more sharply than that: \"They're missing experiences.\" That's a cousin of this. But he's talking about awe. Willpower never comes up. Okay, I'm too online, but I see three podcasts rhyme over Christmas and I want to call it a movement, and I'm flagging that myself before you do it for me.",
+   "start_s": 253.281,
+   "end_s": 291.761,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 19,
+   "speaker": "bea",
+   "text": "I was going to do it so gently.",
+   "start_s": 291.761,
+   "end_s": 294.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 20,
+   "speaker": "christina",
+   "text": "You were going to do it with a slide.",
+   "start_s": 294.561,
+   "end_s": 296.721,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 21,
+   "speaker": "bea",
+   "text": "A small slide! Okay. First, the core of it, I totally buy. That relapse story is exactly how I drop projects. I never decide to quit something. I just stop opening it. Six weeks later it's dead, and I'm at the funeral going, wait, when did this happen? Willpower shows up at the very end. Way too late to do anything.",
+   "start_s": 296.721,
+   "end_s": 320.561,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 22,
+   "speaker": "christina",
+   "text": "Is this about the photo sorter?",
+   "start_s": 320.561,
+   "end_s": 322.401,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 23,
+   "speaker": "bea",
+   "text": "The photo sorter is fine. The photo sorter is resting. And what gets it moving is never me being disciplined. It's my mom asking about it. A real person, with a face. Which, fine, is your point. Something better to pay attention to. But here's where I push. Did you see the Ted Gioia thing?",
+   "start_s": 322.364,
+   "end_s": 342.444,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 24,
+   "speaker": "christina",
+   "text": "I saw the headline. You tell it. You clearly want to.",
+   "start_s": 342.444,
+   "end_s": 346.204,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 25,
+   "speaker": "bea",
+   "text": "So Gioia is a music critic. He writes a newsletter called The Honest Broker. And he's one of the loudest critics of Google out there, and Google owns YouTube. He wrote a piece called How I Fought the YouTube Algorithm and Won. And he loves YouTube now! He recommends it to his readers. But okay, picture his routine. He wiped his entire watch history. He subscribed to channels he trusts. The London Review of Books. The Criterion Collection. Record labels. Concert venues. Every time he logs in, he scans for new channels to support. And when he wants to watch something dumb, basketball clips, a comedy bit a friend sent him, he signs out first. So the algorithm never finds out.",
+   "start_s": 346.204,
+   "end_s": 389.564,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 26,
+   "speaker": "christina",
+   "text": "Wait. He signs out to watch basketball?",
+   "start_s": 389.564,
+   "end_s": 392.764,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 27,
+   "speaker": "bea",
+   "text": "He signs out to watch basketball! He has a secret identity for his own bad taste. And I love him for it. But Christina. That's effort. That's vigilance, every single day. That's willpower in a nicer jacket.",
+   "start_s": 392.764,
+   "end_s": 408.364,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 28,
+   "speaker": "christina",
+   "text": "Hm. I'd call that a practice. He's tending a garden. Nobody gardens by gritting their teeth at the weeds. You plant what you want, over and over, until there's less room for the rest.",
+   "start_s": 408.364,
+   "end_s": 421.004,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 29,
+   "speaker": "bea",
+   "text": "A practice is just willpower you do on a schedule!",
+   "start_s": 421.004,
+   "end_s": 424.124,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 30,
+   "speaker": "christina",
+   "text": "Ha. Okay. I don't love how fair that is.",
+   "start_s": 424.124,
+   "end_s": 428.124,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 31,
+   "speaker": "bea",
+   "text": "Okay, but here's the big one. \"Cultivate better objects of attention\" is lovely advice for Ezra Klein. He has books. He has time. He has a producer. It's useless for a fourteen-year-old staring at a feed that a thousand very smart engineers built to keep her right there. What helps kids is the boring structural stuff. School phone bans. No phone from the first bell to the last. That's will! It's just will the school enforces. So the fourteen-year-old doesn't have to carry it alone.",
+   "start_s": 428.087,
+   "end_s": 461.287,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 32,
+   "speaker": "christina",
+   "text": "But the test scores barely moved, right?",
+   "start_s": 461.287,
+   "end_s": 463.687,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 33,
+   "speaker": "bea",
+   "text": "Barely, yeah. I'll give you that. But I'd take kids feeling better over a test score any day. And people keep building fences. Phones with no apps on them, little beautiful objects. Somebody clearly thinks fences sell.",
+   "start_s": 463.687,
+   "end_s": 478.487,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 34,
+   "speaker": "christina",
+   "text": "But does anybody buy those? Like, real people, outside Brooklyn?",
+   "start_s": 478.487,
+   "end_s": 483.287,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 35,
+   "speaker": "bea",
+   "text": "Honestly? I don't know. Nobody's put out numbers. So I can't tell you it's a wave. What I can tell you is people keep making them. Which means somebody thinks fences sell.",
+   "start_s": 483.287,
+   "end_s": 494.887,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 36,
+   "speaker": "christina",
+   "text": "Okay. The elite point is better than mine, and I have to sit with it for a second. Because I think it goes somewhere worse than you said. If everyone agrees attention is the moral center, the market prices it. The feed is free, because it's paid for by your divided attention. Anything that wants your whole attention has to charge you some other way. A ticket, a subscription, a quiet room, a Sunday with nowhere to be. So you get a split. People who can afford better things to look at, and people who get the feed.",
+   "start_s": 494.887,
+   "end_s": 528.407,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 37,
+   "speaker": "bea",
+   "text": "So attention turns into a luxury good. Like a handbag, except it's an empty afternoon.",
+   "start_s": 528.407,
+   "end_s": 534.327,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 38,
+   "speaker": "christina",
+   "text": "It lines up with an idea I keep coming back to, that status has moved from owning things to knowing things. Taste. Being early. W. David Marx wrote a book about status called Status and Culture, and it's the lens I keep using. And \"I'm not on TikTok\" is absolutely a flex now. At dinner parties in Montclair you hear it constantly.",
+   "start_s": 534.29,
+   "end_s": 558.53,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 39,
+   "speaker": "bea",
+   "text": "People say that out loud? At dinner?",
+   "start_s": 558.53,
+   "end_s": 561.25,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 40,
+   "speaker": "christina",
+   "text": "With their whole chest. Usually right before they tell you what they're reading. So yes, you're right that it's elite, and I'll say that out loud. Where I still disagree is the ban. The ban helps that fourteen-year-old from eight to three. Then the bell rings, and the feed is right there in her backpack. A fence holds until somebody opens the gate. After three o'clock, the only thing that holds is having something she'd rather be doing.",
+   "start_s": 561.25,
+   "end_s": 587.41,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 41,
+   "speaker": "bea",
+   "text": "Or a fence at home. Parents make rules.",
+   "start_s": 587.41,
+   "end_s": 590.37,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 42,
+   "speaker": "christina",
+   "text": "Sure. And that's will again, borrowed from somebody else. Which works right up until she's eighteen and it's her phone. And I'll be honest, this one's a little personal. My newsletter's been flat, you know that. And I keep asking myself whether to write for the feed, or write the thing I'd actually stay with. So this week I wrote one issue about a single record. No links. No trend. Nothing I'm predicting. Just the record. And I haven't sent it. It sits in drafts, and I keep opening it like it's going to change.",
+   "start_s": 590.37,
+   "end_s": 622.85,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 43,
+   "speaker": "bea",
+   "text": "Send it.",
+   "start_s": 622.85,
+   "end_s": 623.73,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 44,
+   "speaker": "christina",
+   "text": "It's so long, Bea. It's so long, and there are no jokes in the subject line.",
+   "start_s": 623.73,
+   "end_s": 629.49,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 45,
+   "speaker": "bea",
+   "text": "Send it! And then don't look at opens, look at how many people got to the bottom. That's your number. Whoever reaches the bottom of a long thing about one record chose to be there. That's the whole argument you just made, with a real number attached.",
+   "start_s": 629.49,
+   "end_s": 644.93,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 46,
+   "speaker": "christina",
+   "text": "I hate when you use my argument against me. Okay. How's your mom, by the way? Did she survive you leaving?",
+   "start_s": 644.893,
+   "end_s": 651.693,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 47,
+   "speaker": "bea",
+   "text": "She sent me a voice note before I even hit Bakersfield. So, she's thriving. And don't change the subject. You're sending it.",
+   "start_s": 651.693,
+   "end_s": 659.213,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 48,
+   "speaker": "christina",
+   "text": "I'm sending it. Probably. So, Tom, here's why this matters for the studio. It comes down to two promises a brand can make. One is control. Use us less. Here's a focus mode, here's a detox. That's selling will, and I think the argument is moving away from it. The other promise is, we're worth your attention. Which is terrifying. Because then you actually have to be.",
+   "start_s": 659.213,
+   "end_s": 686.493,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 49,
+   "speaker": "bea",
+   "text": "But how does a client prove that? A brand that writes \"worth your attention\" in a nice serif font is just a brand with a nice sentence. I have zero patience for that.",
+   "start_s": 686.493,
+   "end_s": 696.573,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 50,
+   "speaker": "christina",
+   "text": "Here's my test for a campaign. Would anyone still be looking at it if nobody made them?",
+   "start_s": 696.573,
+   "end_s": 702.013,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 51,
+   "speaker": "bea",
+   "text": "Good. I'd add one step. Make a rough version. Then watch whether a real person goes back to it on their own. A second time, with nobody nudging. Going back is the signal. Polish can't fake that.",
+   "start_s": 702.013,
+   "end_s": 715.293,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 52,
+   "speaker": "christina",
+   "text": "And the honest answer for most brands? People put up with them between the good stuff.",
+   "start_s": 715.293,
+   "end_s": 719.853,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 53,
+   "speaker": "bea",
+   "text": "Which, wait, is kind of fine? Plenty of brands should be useful and get out of the way. Your toothpaste doesn't need to be an object of attention. Please do not make my toothpaste sublime.",
+   "start_s": 719.853,
+   "end_s": 732.333,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 54,
+   "speaker": "christina",
+   "text": "Ha! Okay, fair. The toothpaste can stay boring. But anything that wants to matter to people, anything that wants loyalty, has to be the thing they'd choose. So I'll make a bet. By the end of this year, one of the giants, Apple or Netflix or Spotify, runs a big flagship campaign where the whole promise is presence. Being there. Worth your attention. And no feature list.",
+   "start_s": 732.333,
+   "end_s": 758.093,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 55,
+   "speaker": "bea",
+   "text": "Oh, I'll take that. I think you're right. I just think the ad will be beautiful, and the product will still have a feed in it.",
+   "start_s": 758.056,
+   "end_s": 765.416,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 56,
+   "speaker": "christina",
+   "text": "That's so bleak. And probably correct.",
+   "start_s": 765.416,
+   "end_s": 769.016,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 57,
+   "speaker": "bea",
+   "text": "So where are we? Because I don't think we agree.",
+   "start_s": 769.016,
+   "end_s": 772.616,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 58,
+   "speaker": "christina",
+   "text": "We don't. I think people get free of the feed by adding something better. A fence just buys you a few hours.",
+   "start_s": 772.616,
+   "end_s": 779.976,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 59,
+   "speaker": "bea",
+   "text": "And I think most people get free because somebody put up a wall. Then the better thing has room to grow behind it. Without the wall, the better thing never gets planted. You can't start a garden in the middle of a highway.",
+   "start_s": 779.976,
+   "end_s": 792.696,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 60,
+   "speaker": "christina",
+   "text": "And I'd say the garden is the whole game, and the wall is scaffolding. But you've got me on the fourteen-year-old. I'll say it out loud. She needs the wall first.",
+   "start_s": 792.696,
+   "end_s": 803.576,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 61,
+   "speaker": "bea",
+   "text": "Write that down. I'm putting it on a mug.",
+   "start_s": 803.576,
+   "end_s": 805.816,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 62,
+   "speaker": "christina",
+   "text": "It'll lose its handle.",
+   "start_s": 805.816,
+   "end_s": 807.016,
+   "chapter": 1
+  },
+  {
+   "seg": 0,
+   "line": 63,
+   "speaker": "bea",
+   "text": "Wow. Okay. Rude, and accurate.",
+   "start_s": 807.016,
+   "end_s": 811.256,
+   "chapter": 1
+  },
+  {
+   "seg": 1,
+   "line": 0,
+   "speaker": "bea",
+   "text": "Can I give you the opposite of a funhouse mirror? I read one interview over the break that made me happy for a whole day. Mark Rober.",
+   "start_s": 812.019,
+   "end_s": 820.979,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 1,
+   "speaker": "christina",
+   "text": "Oh, the science guy. Every nine-year-old in America loves him.",
+   "start_s": 820.979,
+   "end_s": 825.219,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 2,
+   "speaker": "bea",
+   "text": "That guy. He's a former NASA engineer. He makes these huge stunt experiment videos on YouTube, like the backyard squirrel Olympics. And on New Year's Day, Netflix launched his show. It's called Schooled. It's a science competition, and he's the principal of a school with trampolines in the hallways and secret passageways behind the walls. Same day, there's a mobile game on Netflix, made by a studio called Lab 42. One mini-game for each episode. Rocket building, say. And the chemistry episode is called Fartology.",
+   "start_s": 825.219,
+   "end_s": 858.659,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 3,
+   "speaker": "christina",
+   "text": "I'm sorry. Fartology?",
+   "start_s": 858.659,
+   "end_s": 860.899,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 4,
+   "speaker": "bea",
+   "text": "The kids design the worst smell possible. And Jimmy Kimmel sticks his head in a box to judge which one wins.",
+   "start_s": 860.899,
+   "end_s": 867.299,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 5,
+   "speaker": "christina",
+   "text": "That's the most honest use of Jimmy Kimmel anyone's found. Okay, but this is why I'm excited. It's my running bet that creators are the new studios. The next big franchises start on somebody's YouTube channel instead of a studio lot. And look at what Rober already has. He also runs Crunch Labs, a subscription that mails kids boxes of experiments. So now it's a show, a game and a box in the mail. That's a franchise kit. Run by one guy who got famous for a squirrel.",
+   "start_s": 867.299,
+   "end_s": 901.459,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 6,
+   "speaker": "bea",
+   "text": "Phat Gus. The squirrel has a name. It's Phat Gus.",
+   "start_s": 901.459,
+   "end_s": 905.459,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 7,
+   "speaker": "christina",
+   "text": "And here's what it tells us, and I think it's what parents feel. Netflix was supposed to be the safe space away from YouTube. And then Netflix went and hired YouTube.",
+   "start_s": 905.459,
+   "end_s": 916.419,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 8,
+   "speaker": "bea",
+   "text": "Because the trust comes pre-built. No pilot season buys that.",
+   "start_s": 916.419,
+   "end_s": 920.739,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 9,
+   "speaker": "christina",
+   "text": "And you can't manufacture it in a writers' room either. But wait, tell me about the game part, because that's where I'm lost. A pile of mini-games tied to episodes. Is that somewhere kids go back to? Or a thing you finish once?",
+   "start_s": 920.702,
+   "end_s": 935.982,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 10,
+   "speaker": "bea",
+   "text": "That's the real question, and I'm a little wary. A bundle of mini-games is easy to make and really easy to forget. Okay, picture this. A kid finishes the rocket episode, and then gets to go build a rocket. That could be great. Or it's a commercial with buttons. The show is the strong part. And I could be totally wrong, because nine-year-olds will happily replay a fart-smell game forty times.",
+   "start_s": 935.982,
+   "end_s": 962.702,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 11,
+   "speaker": "christina",
+   "text": "Forty is conservative.",
+   "start_s": 962.702,
+   "end_s": 964.542,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 12,
+   "speaker": "bea",
+   "text": "But here's what actually got me. Rober did a video call with a couple of kids, and he clocks that it's the middle of a school day. And he goes, \"Are you ditching school for this?\"",
+   "start_s": 964.542,
+   "end_s": 975.022,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 13,
+   "speaker": "christina",
+   "text": "Ha! Oh no.",
+   "start_s": 975.022,
+   "end_s": 976.942,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 14,
+   "speaker": "bea",
+   "text": "They had a half day! So he says, okay, I have to teach you something so this counts as school. How big is a shooting star? One kid guesses a limo. The other says bigger than a bus. And it's smaller than a grain of sand. That's the demo. One fact, a guess, a gasp. His whole brand in ten seconds. No trailer does it better.",
+   "start_s": 976.942,
+   "end_s": 1001.902,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 15,
+   "speaker": "christina",
+   "text": "Okay, that's the best argument for my thesis I've heard. It's better than mine, which was going to be about launch dates. The brand is the trust. He noticed it was a school day, made them feel a tiny bit guilty, and taught them something before they noticed. But I'll be careful. Franchise is a word for later. That's a great launch. The test is whether kids are still asking for it in March. And who gets paid? When the show, the game and the box all carry his face, does he get a fair slice? Or is Netflix renting his trust cheap? I honestly don't know.",
+   "start_s": 1001.902,
+   "end_s": 1041.182,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 16,
+   "speaker": "bea",
+   "text": "My bet is the kids who watch it will want to build something by February. That's worth more to me than any subscriber count.",
+   "start_s": 1041.225,
+   "end_s": 1048.185,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 17,
+   "speaker": "christina",
+   "text": "And for you, Tom, the lesson's pretty plain. If you want a brand to matter to kids, or to anyone, start with something people already trust. Let it show up in three places. Don't start with the ad. So that's the pick. Mark Rober's Schooled, on Netflix. Watch an episode, then open the game. And if you can, borrow a nine-year-old and ask them how big a shooting star is.",
+   "start_s": 1048.185,
+   "end_s": 1073.385,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 18,
+   "speaker": "bea",
+   "text": "And don't tell them the answer. Let them guess limo.",
+   "start_s": 1073.385,
+   "end_s": 1076.665,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 19,
+   "speaker": "christina",
+   "text": "Let them guess limo. Bea, go unbuckle your cooler.",
+   "start_s": 1076.665,
+   "end_s": 1080.905,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 20,
+   "speaker": "bea",
+   "text": "Never. Send your newsletter.",
+   "start_s": 1080.905,
+   "end_s": 1082.905,
+   "chapter": 2
+  },
+  {
+   "seg": 1,
+   "line": 21,
+   "speaker": "christina",
+   "text": "Ugh. Bye, Tom. Happy new year.",
+   "start_s": 1082.905,
+   "end_s": 1086.505,
+   "chapter": 2
+  }
+ ],
+ "cost": {
+  "real_usd": 1.2778,
+  "api_usd": 7.8647,
+  "prices_checked": "2026-10-06",
+  "lines": [
+   {
+    "kind": "claude",
+    "model": "claude-opus-5-5",
+    "calls": 10,
+    "input_tokens": 20,
+    "output_tokens": 75019,
+    "cache_write": 205717,
+    "api_usd": 3.1516,
+    "cache_read": 26927,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-sonnet-5-5",
+    "calls": 53,
+    "input_tokens": 128,
+    "output_tokens": 78307,
+    "cache_read": 449643,
+    "cache_write": 558493,
+    "api_usd": 3.0623,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "claude",
+    "model": "claude-haiku-5-5",
+    "input_tokens": 422487,
+    "output_tokens": 32938,
+    "api_usd": 0.3198,
+    "calls": 1,
+    "cache_write": 5600,
+    "real_usd": 0.0
+   },
+   {
+    "kind": "openai",
+    "model": "text-embedding-3-small",
+    "calls": 3,
+    "input_tokens": 51,
+    "real_usd": 0.0,
+    "api_usd": 0.0
+   },
+   {
+    "kind": "elevenlabs",
+    "model": "eleven_v4",
+    "calls": 11,
+    "chars": 15972,
+    "real_usd": 1.2778,
+    "api_usd": 1.2778
+   },
+   {
+    "kind": "background",
+    "calls": 6,
+    "real_usd": 0.0,
+    "api_usd": 0.0532,
+    "since": "2026-12-26T09:31:05Z",
+    "until": "2027-01-02T09:27:56Z"
+   }
+  ]
+ }
+}
